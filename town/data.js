@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T18:10:32-05:00",
+ "asOf": "2026-11-28T18:15:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T18:10:32-05:00",
+   "iso": "2026-11-28T18:15:32-05:00",
    "hour": 18,
-   "minute": 10,
+   "minute": 15,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -12.6,
+   "sun": -13.3,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,33 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    41.0,
-    7.0
+    9.63,
+    -5.42
    ],
-   "heading": -81.9,
-   "place": "heap",
-   "doing": "scavenge",
-   "target": "",
+   "heading": 119.4,
+   "place": null,
+   "doing": "walk_to",
+   "target": "shed",
    "asleep": false,
    "needs": {
-    "belly": 0.49,
-    "weariness": 0.53,
-    "company": 0.61,
+    "belly": 0.53,
+    "weariness": 0.57,
+    "company": 0.55,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.28
    },
    "feeling": {
-    "mood": 0.35,
-    "energy": -0.11
+    "mood": 0.3,
+    "energy": -0.07
    },
-   "thought": "to see what the ground holds before I speak again",
+   "thought": "the sound of leaves rustling and Pip's voice call my name; hunger is heavy but steady",
    "said": null,
    "wants_sleep": true,
-   "carrying": [
-    "a hand drum",
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "town"
   },
   "places": {
@@ -616,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Mabel: \"I saw the shift in the mud! But hey, nice of you to notice it, Gilbert.\"",
@@ -649,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     984.94,
+     0.23
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -660,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -671,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -682,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -716,6 +713,24 @@ export default {
     "pos": [
      36.68784289672787,
      -11.25298541414805
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o19-4553",
+    "name": "a hand drum",
+    "pos": [
+     40.80664398018905,
+     8.003772971121675
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     42.01545741116261,
+     8.191741004284564
     ],
     "state": "placed"
    }
@@ -806,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795907432.0,
+  "now": 1795907732.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2749,8 +2764,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.26312219284877003,
-    "energy": -0.07201633337840035
+    "mood": 0.36540056723696573,
+    "energy": -0.20364677428435032
    },
    "interests": {},
    "threads": [
