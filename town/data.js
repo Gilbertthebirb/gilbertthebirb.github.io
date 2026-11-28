@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T17:15:31-05:00",
+ "asOf": "2026-11-28T17:20:31-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T17:15:30-05:00",
+   "iso": "2026-11-28T17:20:30-05:00",
    "hour": 17,
-   "minute": 15,
+   "minute": 20,
    "phase": "dusk",
    "words": "dusk",
-   "sun": -5.0,
+   "sun": -5.6,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,7 +21,7 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": -39.7,
    "place": "kitchen",
    "doing": null,
    "target": null,
@@ -29,21 +29,19 @@ export default {
    "needs": {
     "belly": 1.0,
     "weariness": 0.83,
-    "company": 1.0,
+    "company": 0.86,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.14
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": -0.41,
-    "energy": -0.51
+    "mood": -0.51,
+    "energy": -0.28
    },
-   "thought": "The dark feels too big without food or friends. I need to tell them before I disappear into it.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1026.65,
+     -8.75
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -724,6 +722,15 @@ export default {
     "pos": [
      174.23955652563967,
      -11.158928911735352
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -998.4112962774124,
+     0.8596091662435806
     ],
     "state": "placed"
    }
@@ -814,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795904131.4,
+  "now": 1795904431.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2757,8 +2764,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.49012362656177666,
-    "energy": -0.42842435928316797
+    "mood": -0.5765733863206396,
+    "energy": -0.5764343762436345
    },
    "interests": {},
    "threads": [
