@@ -1,47 +1,49 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T18:15:32-05:00",
+ "asOf": "2026-11-28T18:20:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T18:15:32-05:00",
+   "iso": "2026-11-28T18:20:32-05:00",
    "hour": 18,
-   "minute": 15,
+   "minute": 20,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -13.3,
+   "sun": -14.0,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    9.63,
-    -5.42
+    2.0,
+    57.0
    ],
-   "heading": 119.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shed",
+   "heading": -12.0,
+   "place": "halt",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.53,
-    "weariness": 0.57,
-    "company": 0.55,
-    "itch": 1.0,
+    "belly": 0.57,
+    "weariness": 0.6,
+    "company": 0.48,
+    "itch": 0.92,
     "nerves": 0.0,
-    "thirst": 0.28
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": 0.3,
-    "energy": -0.07
+    "mood": 0.36,
+    "energy": -0.12
    },
-   "thought": "the sound of leaves rustling and Pip's voice call my name; hunger is heavy but steady",
+   "thought": "The dark is too heavy; I need a sound to hold until my legs rest again.",
    "said": null,
    "wants_sleep": true,
-   "carrying": [],
+   "carrying": [
+    "a jar lid"
+   ],
    "area": "town"
   },
   "places": {
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -6.34,
+     -10.27
     ],
     "said": {
      "text": "Pip said to you: \"Pip's tail spins faster! Dust? No, Gilbert, look at the shiny rocks! They sparkle in the sun.\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     984.94,
-     0.23
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -695,15 +697,6 @@ export default {
     "pos": [
      13.264430958494598,
      25.25494687811341
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     1.6406901957145492,
-     58.14199155305503
     ],
     "state": "placed"
    },
@@ -821,7 +814,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795907732.1,
+  "now": 1795908032.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2764,8 +2757,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.36540056723696573,
-    "energy": -0.20364677428435032
+    "mood": 0.3836003097968027,
+    "energy": -0.1285182934364546
    },
    "interests": {},
    "threads": [
