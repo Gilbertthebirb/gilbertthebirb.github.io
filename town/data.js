@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T00:05:36-05:00",
+ "asOf": "2026-11-29T00:10:36-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T00:05:34-05:00",
+   "iso": "2026-11-29T00:10:36-05:00",
    "hour": 0,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -58.5,
+   "sun": -58.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 45.0,
    "place": "moss",
-   "doing": "watch",
-   "target": "pip",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.15,
+    "belly": 0.19,
     "weariness": 1.0,
-    "company": 0.03,
+    "company": 0.12,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.41,
-    "energy": -0.11
+    "mood": 0.15,
+    "energy": -0.34
    },
-   "thought": "You feel the twitch of Pip's wings and think you need someone else moving before the silence takes hold.",
+   "thought": "I feel tired but my body wants to poke something. Let me see what is here first before I go anywhere.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
-     "t": 1795928676.8
+     "text": "Pip said to you: \"Yes Mabel! Did you see the bee? Wait no let's watch the clouds.\"",
+     "t": 1795928771.3
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795928736.0,
+  "now": 1795929036.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.0007035162903303721,
-    "energy": -0.7108190426380274
+    "mood": 0.23005745156426116,
+    "energy": -0.058257577896948964
    },
    "interests": {},
    "threads": [
