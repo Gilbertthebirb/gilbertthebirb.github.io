@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T20:40:33-05:00",
+ "asOf": "2026-11-28T20:45:33-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T20:40:32-05:00",
+   "iso": "2026-11-28T20:45:32-05:00",
    "hour": 20,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -35.2,
+   "sun": -35.9,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "storm",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "tinker",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.82,
-    "company": 0.36,
-    "itch": 1.0,
-    "nerves": 0.41,
-    "thirst": 0.13
+    "belly": 0.28,
+    "weariness": 1.0,
+    "company": 0.44,
+    "itch": 0.63,
+    "nerves": 0.35,
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": 0.12,
-    "energy": 0.01
+    "mood": 0.7,
+    "energy": 0.36
    },
-   "thought": "the dark makes me want to make a sound until my legs can say what I fear",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     8.55,
+     9.07
     ],
     "said": {
      "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -819,9 +819,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": true,
+  "bench": false,
   "session": 34,
-  "now": 1795916433.5,
+  "now": 1795916733.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -830,15 +830,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0137",
-    "ts": "2026-11-17T09:01:35-05:00",
-    "kind": "journal",
-    "wake": 10,
-    "text": "The silence still feels heavy when no one answers my call.\nI watched the water make rings again, knowing what I saw but missing what the small thing was.\nThe branch cracking behind me made my heart beat fast and my legs move on their own.\nNow I am steady in my burrow, listening to the mist on my feet instead of waiting for a reply.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0163",
     "ts": "2026-11-17T09:55:50-05:00",
@@ -1909,9 +1900,18 @@ export default {
     "text": "The dark is not empty. It is just waiting.",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j3600",
+    "ts": "2026-11-28T20:41:45-05:00",
+    "kind": "journal",
+    "wake": 36,
+    "text": "The storm is still out there, but the storm has broken into something warm and alive here at my workbench. I built a knot of soft moss that hums when I touch it—a little steady thing to put under my feet when the silence gets too heavy again. It doesn't fix anything, exactly. But it makes the weight in my chest feel lighter for just a moment. Maybe that's enough.",
+    "tag": "",
+    "heat": 0.54
    }
   ],
-  "journalCount": 138,
+  "journalCount": 139,
   "memory": {
    "sleeps": 22,
    "next_id": 47,
@@ -2760,12 +2760,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-mirror-clouds/",
     "note": "fixed the mirror page so the text works when buttons are pressed"
+   },
+   "gilbert-moss-knot": {
+    "title": "gilbert moss knot",
+    "description": "a small knot of soft moss that hums when touched",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-moss-knot/",
+    "note": "added a hum-singing moss knot that breathes when touched"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.3952528277152233,
-    "energy": -0.07399777652481426
+    "mood": 0.38882923201116837,
+    "energy": -0.15767415771651577
    },
    "interests": {},
    "threads": [
