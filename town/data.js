@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T08:50:41-05:00",
+ "asOf": "2026-11-29T08:55:41-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T08:50:40-05:00",
+   "iso": "2026-11-29T08:55:40-05:00",
    "hour": 8,
-   "minute": 50,
+   "minute": 55,
    "phase": "dawn",
    "words": "first light",
-   "sun": 0.7,
+   "sun": 1.2,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    -24.0,
+    8.0
    ],
-   "heading": 45.0,
-   "place": "moss",
-   "doing": "sit",
-   "target": "",
+   "heading": -135.0,
+   "place": "creek",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.25,
+    "belly": 0.29,
     "weariness": 1.0,
-    "company": 0.11,
+    "company": 0.19,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.49
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": 0.22,
-    "energy": -0.16
+    "mood": 0.16,
+    "energy": -0.39
    },
-   "thought": "the ground is still too quiet for now",
+   "thought": "it holds too heavy a thing for now",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -4.56,
-     10.55
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Gilbert! Did you know the kiwi fruit is super sour but I'm not talking about that! Oh wait, did you see my shiny feather?\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1015.05,
-     8.75
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -693,8 +693,8 @@ export default {
     "id": "o7-1007",
     "name": "a marble with a twist of green",
     "pos": [
-     -23.389226433339193,
-     9.372952040604904
+     -24.788789326217813,
+     9.154993375057177
     ],
     "state": "placed"
    },
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795960241.8,
+  "now": 1795960541.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.22328592141834935,
-    "energy": -0.39311407491512557
+    "mood": 0.15170727438330706,
+    "energy": -0.44811667000298894
    },
    "interests": {},
    "threads": [
