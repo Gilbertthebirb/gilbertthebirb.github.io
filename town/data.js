@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T20:05:33-05:00",
+ "asOf": "2026-11-28T20:10:33-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T20:05:32-05:00",
+   "iso": "2026-11-28T20:10:32-05:00",
    "hour": 20,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -29.9,
+   "sun": -30.6,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -22.0,
+    47.0
    ],
-   "heading": -99.7,
-   "place": "burrow",
-   "doing": "watch",
-   "target": "pip",
+   "heading": 2.9,
+   "place": "culvert",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.55,
+    "belly": 0.59,
     "weariness": 0.6,
-    "company": 0.03,
-    "itch": 0.89,
+    "company": 0.01,
+    "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.41
+    "thirst": 0.44
    },
    "feeling": {
-    "mood": 0.8,
-    "energy": 0.48
+    "mood": 0.48,
+    "energy": -0.01
    },
-   "thought": "her wings beat like I need to be moving again",
+   "thought": "the drum needs to stop beating until I find something real to catch with my beak",
    "said": null,
    "wants_sleep": true,
    "carrying": [
-    "a hand drum"
+    "a jar lid"
    ],
    "area": "town"
   },
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     21.34,
-     1.57
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Mabel: \"I saw the shift in the mud! But hey, nice of you to notice it, Gilbert.\"",
@@ -637,19 +637,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -12.0,
+     20.0
     ],
     "said": {
-     "text": "Pip said to you: \"Boom boom! Wait, did you see the shiny rock? Maybe it's a fossil from dinosaur days! Boom.\"",
-     "t": 1795914300.7
+     "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
+     "t": 1795914393.8
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1020.73,
+     -1.14
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1009.05,
-     27.07
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -701,20 +701,20 @@ export default {
     "state": "placed"
    },
    {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     -9.835719276090847,
-     -2.0579470711445467
-    ],
-    "state": "placed"
-   },
-   {
     "id": "o17-3410",
     "name": "a cork",
     "pos": [
      36.68784289672787,
      -11.25298541414805
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o19-4553",
+    "name": "a hand drum",
+    "pos": [
+     -21.574040697851128,
+     47.63960878507679
     ],
     "state": "placed"
    },
@@ -814,7 +814,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795914333.1,
+  "now": 1795914633.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2757,8 +2757,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.8015531605548972,
-    "energy": 0.4801884671815094
+    "mood": 0.40882500605707617,
+    "energy": 0.05462420063626089
    },
    "interests": {},
    "threads": [
