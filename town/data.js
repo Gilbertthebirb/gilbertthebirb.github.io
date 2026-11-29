@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T02:25:37-05:00",
+ "asOf": "2026-11-29T02:30:37-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T02:25:36-05:00",
+   "iso": "2026-11-29T02:30:36-05:00",
    "hour": 2,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -53.3,
+   "sun": -52.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,20 +23,20 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "drink",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.77,
+    "weariness": 0.8,
     "company": 1.0,
-    "itch": 0.95,
+    "itch": 0.93,
     "nerves": 0.1,
-    "thirst": 0.23
+    "thirst": 0.26
    },
    "feeling": {
-    "mood": -0.51,
-    "energy": -0.39
+    "mood": -0.44,
+    "energy": -0.57
    },
    "thought": "carrying on with what I came here for",
    "said": null,
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795937137.7,
+  "now": 1795937437.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5562510802499604,
-    "energy": -0.44671232561677315
+    "mood": -0.6233921387768082,
+    "energy": -0.4598397535045991
    },
    "interests": {},
    "threads": [
