@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T21:55:34-05:00",
+ "asOf": "2026-11-28T22:00:34-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T21:55:34-05:00",
-   "hour": 21,
-   "minute": 55,
+   "iso": "2026-11-28T22:00:34-05:00",
+   "hour": 22,
+   "minute": 0,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -46.0,
+   "sun": -46.6,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "rain",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    0.0,
+    0.0
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "watch",
-   "target": "mabel",
+   "heading": -60.6,
+   "place": "burrow",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.26,
-    "weariness": 0.88,
-    "company": 0.2,
+    "belly": 0.31,
+    "weariness": 0.89,
+    "company": 0.28,
     "itch": 1.0,
-    "nerves": 0.11,
-    "thirst": 0.2
+    "nerves": 0.05,
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.2
+    "mood": 0.03,
+    "energy": -0.46
    },
-   "thought": "I am tired but I want to see what she sees before I move again.",
+   "thought": "The silence feels too heavy alone; waiting lets me feel the ground without fear.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Your legs sound weird, maybe they just need a rest from walking too much. But hey, I'm glad to see you're still up and about.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1011.46,
+     5.33
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795920934.6,
+  "now": 1795921234.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2892290547635973,
-    "energy": -0.27518402693144495
+    "mood": 0.1894753362806556,
+    "energy": -0.40614928260659516
    },
    "interests": {},
    "threads": [
