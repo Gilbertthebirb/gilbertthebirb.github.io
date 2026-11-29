@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T18:35:48-05:00",
+ "asOf": "2026-11-29T18:40:48-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T18:35:48-05:00",
+   "iso": "2026-11-29T18:40:48-05:00",
    "hour": 18,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -16.4,
+   "sun": -17.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "call_out",
-   "target": "",
+   "heading": 27.4,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.63,
+    "weariness": 0.66,
     "company": 1.0,
-    "itch": 0.93,
+    "itch": 0.91,
     "nerves": 0.0,
-    "thirst": 0.07
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": -0.42,
-    "energy": -0.36
+    "mood": -0.34,
+    "energy": -0.29
    },
-   "thought": "The silence is heavy and my hunger screams; I need a voice before it breaks me.",
+   "thought": "i need to see where i fit, not just hold my hunger",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.98,
-     15.34
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795995348.1,
+  "now": 1795995648.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.40342227227194627,
-    "energy": -0.3322128461954225
+    "mood": -0.46038214601643557,
+    "energy": -0.3599707731734155
    },
    "interests": {},
    "threads": [
