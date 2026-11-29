@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T13:55:45-05:00",
+ "asOf": "2026-11-29T14:00:45-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T13:55:44-05:00",
-   "hour": 13,
-   "minute": 55,
+   "iso": "2026-11-29T14:00:44-05:00",
+   "hour": 14,
+   "minute": 0,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.1,
+   "sun": 13.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -997.12,
+    -3.78
    ],
-   "heading": -152.6,
-   "place": "hearth",
+   "heading": 122.7,
+   "place": "bed",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
+    "weariness": 0.45,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.65,
+    "mood": -0.68,
     "energy": -0.88
    },
-   "thought": "the sound of my own hunger is the only one that matches me right now.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795978545.1,
+  "now": 1795978845.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.6450118689512914,
-    "energy": -0.87281210990313
+    "mood": -0.4845872696229019,
+    "energy": -0.7244592058310407
    },
    "interests": {},
    "threads": [
