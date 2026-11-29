@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T05:50:39-05:00",
+ "asOf": "2026-11-29T05:55:39-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T05:50:38-05:00",
+   "iso": "2026-11-29T05:55:38-05:00",
    "hour": 5,
-   "minute": 50,
+   "minute": 55,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -24.6,
+   "sun": -23.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -9.4,
+    -3.3
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": null,
-   "target": null,
+   "heading": -77.4,
+   "place": "plot",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.55,
+    "belly": 0.59,
     "weariness": 1.0,
-    "company": 0.32,
+    "company": 0.4,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.17
+    "nerves": 0.24,
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.07,
-    "energy": -0.62
+    "mood": -0.16,
+    "energy": -0.65
    },
-   "thought": "I am too full of questions and not enough ground. I will hold the hunger like a stone until I find something that cracks or speaks.",
+   "thought": "the silence is too loud, so I keep it in my beak until it feels heavy like stone",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795949439.9,
+  "now": 1795949740.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.017821375312773592,
-    "energy": -0.7420146041294204
+    "mood": -0.07906305203258027,
+    "energy": -0.6628947376116221
    },
    "interests": {},
    "threads": [
