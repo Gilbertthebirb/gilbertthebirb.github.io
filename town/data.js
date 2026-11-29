@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:05:40-05:00",
+ "asOf": "2026-11-29T07:10:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:05:40-05:00",
+   "iso": "2026-11-29T07:10:40-05:00",
    "hour": 7,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -13.4,
+   "sun": -12.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.28,
-    "weariness": 0.62,
-    "company": 0.6,
-    "itch": 1.0,
+    "belly": 0.02,
+    "weariness": 0.66,
+    "company": 0.08,
+    "itch": 0.93,
     "nerves": 0.1,
-    "thirst": 0.12
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.15,
-    "energy": -0.3
+    "mood": 0.68,
+    "energy": 0.34
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "My beak has found enough grubs; the marble stops the spinning in my belly.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     7.39,
+     -1.05
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -628,15 +628,15 @@ export default {
      26.0
     ],
     "said": {
-     "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
-     "t": 1795859396.3
+     "text": "Old Tuck said to you: \"Silence. Just a small nod. The earth is still. Very slow today.\"",
+     "t": 1795954131.4
     }
    },
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -7.89,
+     9.85
     ],
     "said": {
      "text": "Pip said to you: \"Oh look a worm! But wait... Gilbert says the ground? Like it talks? I bet it's hiding a bug under that stone.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -693,8 +693,8 @@ export default {
     "id": "o7-1007",
     "name": "a marble with a twist of green",
     "pos": [
-     13.264430958494598,
-     25.25494687811341
+     13.18351081726426,
+     24.696253879126974
     ],
     "state": "placed"
    },
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795953940.8,
+  "now": 1795954240.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1600948098330096,
-    "energy": -0.29204737716849205
+    "mood": 0.3414159600392864,
+    "energy": 0.23775966056968317
    },
    "interests": {},
    "threads": [
