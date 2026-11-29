@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:45:41-05:00",
+ "asOf": "2026-11-29T07:50:41-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:45:40-05:00",
+   "iso": "2026-11-29T07:50:40-05:00",
    "hour": 7,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -7.7,
+   "sun": -7.0,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    16.0,
+    -9.0
    ],
-   "heading": -60.6,
-   "place": "round_door",
-   "doing": null,
-   "target": null,
+   "heading": 119.4,
+   "place": "shed",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.31,
+    "belly": 0.35,
     "weariness": 1.0,
-    "company": 0.25,
+    "company": 0.33,
     "itch": 1.0,
-    "nerves": 0.24,
-    "thirst": 0.05
+    "nerves": 0.0,
+    "thirst": 0.09
    },
    "feeling": {
     "mood": 0.06,
-    "energy": -0.58
+    "energy": -0.68
    },
-   "thought": "too tired to hunt again; Mabel's voice needs no noise to find me.",
+   "thought": "the heavy night needs nothing from me first.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
-   "area": "home"
+   "area": "town"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795956341.1,
+  "now": 1795956641.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1411183900169149,
-    "energy": -0.8347416334633476
+    "mood": 0.05733088791339901,
+    "energy": -0.678584382603518
    },
    "interests": {},
    "threads": [
