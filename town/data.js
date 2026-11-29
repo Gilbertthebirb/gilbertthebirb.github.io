@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T06:50:40-05:00",
+ "asOf": "2026-11-29T06:55:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T06:50:40-05:00",
+   "iso": "2026-11-29T06:55:40-05:00",
    "hour": 6,
-   "minute": 50,
+   "minute": 55,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -15.6,
+   "sun": -14.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "wind",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.45,
-    "weariness": 0.67,
-    "company": 0.35,
-    "itch": 0.95,
-    "nerves": 0.0,
-    "thirst": 0.02
+    "belly": 0.49,
+    "weariness": 0.7,
+    "company": 0.43,
+    "itch": 0.93,
+    "nerves": 0.1,
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": 0.58,
-    "energy": -0.37
+    "mood": 0.43,
+    "energy": -0.36
    },
-   "thought": "the fire makes the ground quiet and tells me where to stand",
+   "thought": "\"I am still here\". \"Not alone yet.\"",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh look a worm! But wait... Gilbert says the ground? Like it talks? I bet it's hiding a bug under that stone.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795953040.6,
+  "now": 1795953340.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.36358236073285755,
-    "energy": -0.5000918431326539
+    "mood": 0.42866619006890266,
+    "energy": -0.35785917674356704
    },
    "interests": {},
    "threads": [
