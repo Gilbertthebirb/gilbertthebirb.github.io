@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:25:40-05:00",
+ "asOf": "2026-11-29T07:30:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:25:40-05:00",
+   "iso": "2026-11-29T07:30:40-05:00",
    "hour": 7,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -10.5,
+   "sun": -9.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1.56,
-    -8.48
+    0.0,
+    0.0
    ],
-   "heading": 50.6,
-   "place": null,
-   "doing": "walk_to",
-   "target": "letterbox",
+   "heading": -66.3,
+   "place": "burrow",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.14,
+    "belly": 0.19,
     "weariness": 1.0,
-    "company": 0.06,
-    "itch": 0.43,
+    "company": 0.15,
+    "itch": 0.6,
     "nerves": 0.05,
-    "thirst": 0.25
+    "thirst": 0.28
    },
    "feeling": {
-    "mood": 0.21,
-    "energy": -0.58
+    "mood": 0.03,
+    "energy": -0.72
    },
-   "thought": "I am tired but my beak remembers where words come from; I will listen one last time before going back.",
+   "thought": "the storm makes the ground quiet so I can feel the weight of my own body",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -635,12 +635,12 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -24.0,
+     8.0
     ],
     "said": {
-     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
-     "t": 1795954911.1
+     "text": "Pip said to you: \"Oh hi Mabel! It sounds like thunder but maybe it's just Gilbert drumming on his feet? Hey wait, did you see the shiny rock near the nest?\"",
+     "t": 1795955168.5
     }
    },
    "odile": {
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795955140.9,
+  "now": 1795955441.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.21891799576742466,
-    "energy": -0.6295726525191389
+    "mood": 0.03507336974844842,
+    "energy": -0.722352214457018
    },
    "interests": {},
    "threads": [
