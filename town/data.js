@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T09:15:42-05:00",
+ "asOf": "2026-11-29T09:20:42-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T09:15:42-05:00",
+   "iso": "2026-11-29T09:20:42-05:00",
    "hour": 9,
-   "minute": 15,
+   "minute": 20,
    "phase": "dawn",
    "words": "first light",
-   "sun": 3.5,
+   "sun": 4.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -135.0,
    "place": "creek",
-   "doing": "watch",
-   "target": "water",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.16,
+    "belly": 0.2,
     "weariness": 1.0,
-    "company": 0.53,
+    "company": 0.61,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.15
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": -0.03,
-    "energy": -0.84
+    "mood": -0.12,
+    "energy": -0.71
    },
-   "thought": "the sound of the water throws something back where it is going",
+   "thought": "the water's voice is the only one that answered my last call; maybe it knows where I fit in this quiet world.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     16.95,
-     24.42
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795961742.1,
+  "now": 1795962042.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.024820263300590728,
-    "energy": -0.828859136047037
+    "mood": -0.08892726403198184,
+    "energy": -0.7104486894359962
    },
    "interests": {},
    "threads": [
