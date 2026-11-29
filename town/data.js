@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:00:40-05:00",
+ "asOf": "2026-11-29T07:05:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:00:40-05:00",
+   "iso": "2026-11-29T07:05:40-05:00",
    "hour": 7,
-   "minute": 0,
+   "minute": 5,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -14.1,
+   "sun": -13.4,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    14.0,
+    24.0
    ],
-   "heading": -8.7,
-   "place": "round_door",
+   "heading": 34.8,
+   "place": "log",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.54,
+    "belly": 0.28,
     "weariness": 0.62,
-    "company": 0.51,
-    "itch": 0.89,
-    "nerves": 0.14,
-    "thirst": 0.08
+    "company": 0.6,
+    "itch": 1.0,
+    "nerves": 0.1,
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": 0.27,
-    "energy": -0.06
+    "mood": 0.15,
+    "energy": -0.3
    },
-   "thought": "the wind is talking but no one answers, so I must find the clearing where the storm leaves its mark",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
-   "area": "home"
+   "area": "town"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh look a worm! But wait... Gilbert says the ground? Like it talks? I bet it's hiding a bug under that stone.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795953640.7,
+  "now": 1795953940.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.18099274469955137,
-    "energy": -0.3928646959484958
+    "mood": 0.1600948098330096,
+    "energy": -0.29204737716849205
    },
    "interests": {},
    "threads": [
