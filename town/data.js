@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T19:35:32-05:00",
+ "asOf": "2026-11-28T19:40:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T19:35:32-05:00",
+   "iso": "2026-11-28T19:40:32-05:00",
    "hour": 19,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -25.3,
+   "sun": -26.0,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -37.5,
+   "heading": -81.6,
    "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.3,
-    "weariness": 0.48,
-    "company": 0.37,
+    "belly": 0.34,
+    "weariness": 0.52,
+    "company": 0.45,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.21
+    "thirst": 0.24
    },
    "feeling": {
-    "mood": 0.27,
-    "energy": -0.34
+    "mood": 0.49,
+    "energy": -0.18
    },
-   "thought": "the rain is loud and I am still tired, so I will sit near the fire where the warmth makes my chest feel light",
+   "thought": "the fire keeps me warm while I feel my legs getting tired from dancing",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"The water tastes like ice cubes! I saw a beetle fly by there... Wait, let's look at the flowers instead! They are so pretty today!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1026.73,
+     -8.46
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     999.0,
-     18.42
+     1008.25,
+     13.78
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795912532.9,
+  "now": 1795912833.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2764,8 +2764,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3478268357906411,
-    "energy": -0.43058587405267973
+    "mood": 0.27146615158702386,
+    "energy": -0.32163843835421513
    },
    "interests": {},
    "threads": [
