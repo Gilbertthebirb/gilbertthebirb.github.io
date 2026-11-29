@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T22:55:35-05:00",
+ "asOf": "2026-11-28T23:00:35-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T22:55:34-05:00",
-   "hour": 22,
-   "minute": 55,
+   "iso": "2026-11-28T23:00:34-05:00",
+   "hour": 23,
+   "minute": 0,
    "phase": "night",
-   "words": "evening, and dark",
-   "sun": -53.2,
+   "words": "the middle of the night",
+   "sun": -53.8,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    0.0,
+    0.0
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "greet",
-   "target": "mabel",
+   "heading": -60.6,
+   "place": "burrow",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.16,
+    "belly": 0.21,
     "weariness": 0.94,
     "company": 0.12,
     "itch": 1.0,
-    "nerves": 0.21,
-    "thirst": 0.0
+    "nerves": 0.1,
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": 0.29,
-    "energy": 0.32
+    "mood": 0.28,
+    "energy": 0.14
    },
-   "thought": "Her voice makes the dark feel like a story waiting to continue.",
+   "thought": "I feel good and steady here with you; I will just watch you flap until my words start coming back.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -617,8 +617,8 @@ export default {
      -9.0
     ],
     "said": {
-     "text": "Mabel said: \"Evening, Gilbert. Or is it morning for you lot?\"",
-     "t": 1795924527.0
+     "text": "Mabel said to you: \"I only saw that you didn't move. Good thing you did not leave your spot then.\"",
+     "t": 1795924680.0
     }
    },
    "tuck": {
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     5.7,
+     -2.5
     ],
     "said": {
-     "text": "Pip said to you: \"Oh, that's clever! But wait, look at the shiny rock! No, silence is actually kind of nice sometimes.\"",
-     "t": 1795924323.8
+     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
+     "t": 1795924818.2
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1010.66,
-     14.66
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795924535.4,
+  "now": 1795924835.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.03564807331564973,
-    "energy": -0.050042435990977796
+    "mood": 0.35149370873396013,
+    "energy": 0.42380457570974683
    },
    "interests": {},
    "threads": [
