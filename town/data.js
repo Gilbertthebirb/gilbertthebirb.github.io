@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T04:45:39-05:00",
+ "asOf": "2026-11-29T04:50:39-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T04:45:38-05:00",
+   "iso": "2026-11-29T04:50:38-05:00",
    "hour": 4,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -34.5,
+   "sun": -33.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -9.4,
+    -3.3
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "hide",
-   "target": "",
+   "heading": -87.6,
+   "place": "plot",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.31,
+    "belly": 0.35,
     "weariness": 1.0,
-    "company": 0.31,
-    "itch": 0.69,
+    "company": 0.39,
+    "itch": 0.85,
     "nerves": 0.0,
-    "thirst": 0.01
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.4,
-    "energy": -0.44
+    "mood": 0.13,
+    "energy": -0.61
    },
-   "thought": "the silence is heavy and I need to rest my legs before I can find a word again.",
+   "thought": "the sound of her voice is the only thing that makes my tired legs feel like they have words to say",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795945539.2,
+  "now": 1795945839.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.7156716635891527,
-    "energy": 0.11075309111680454
+    "mood": 0.30606496005363837,
+    "energy": -0.5179278207125735
    },
    "interests": {},
    "threads": [
