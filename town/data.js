@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T15:35:46-05:00",
+ "asOf": "2026-11-29T15:40:46-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T15:35:46-05:00",
+   "iso": "2026-11-29T15:40:46-05:00",
    "hour": 15,
-   "minute": 35,
+   "minute": 40,
    "phase": "day",
    "words": "afternoon",
-   "sun": 6.6,
+   "sun": 6.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": 1.5,
    "place": "kitchen",
-   "doing": "sit",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.77,
+    "weariness": 0.81,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.09,
-    "thirst": 0.28
+    "itch": 0.99,
+    "nerves": 0.0,
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": -0.6,
-    "energy": -0.79
+    "mood": -0.5,
+    "energy": -0.78
    },
-   "thought": "let the hunger be quiet so my legs can start moving again",
+   "thought": "I need to feel something real in my belly so I don't forget where I stand",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1010.67,
+     14.3
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795984546.0,
+  "now": 1795984846.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5862808777169682,
-    "energy": -0.8067415832014221
+    "mood": -0.47572866515635903,
+    "energy": -0.7702082811816078
    },
    "interests": {},
    "threads": [
