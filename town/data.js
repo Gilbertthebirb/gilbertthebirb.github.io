@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T22:05:34-05:00",
+ "asOf": "2026-11-28T22:10:34-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T22:05:34-05:00",
+   "iso": "2026-11-28T22:10:34-05:00",
    "hour": 22,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -47.3,
+   "sun": -47.9,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 119.4,
    "place": "shed",
-   "doing": "sit",
-   "target": "",
+   "doing": "watch",
+   "target": "mabel",
    "asleep": false,
    "needs": {
-    "belly": 0.35,
-    "weariness": 0.89,
-    "company": 0.04,
+    "belly": 0.39,
+    "weariness": 0.9,
+    "company": 0.13,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.27
+    "thirst": 0.3
    },
    "feeling": {
-    "mood": 0.23,
-    "energy": -0.48
+    "mood": 0.39,
+    "energy": -0.14
    },
-   "thought": "your feet feel tired and the dark feels heavy; you need to just be still so the words can catch up with your wings",
+   "thought": "I need to know if I can stay still while finding my ground.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -617,15 +617,15 @@ export default {
      -9.0
     ],
     "said": {
-     "text": "Mabel said to you: \"Gilbert! I've been watching you all morning. Did you really need my help?\"",
-     "t": 1795921517.6
+     "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
+     "t": 1795921799.7
     }
    },
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     11.94,
-     23.68
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     990.76,
+     4.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795921534.7,
+  "now": 1795921834.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2485014820112863,
-    "energy": -0.4609185818757462
+    "mood": 0.31697901335905715,
+    "energy": -0.10070509890049262
    },
    "interests": {},
    "threads": [
