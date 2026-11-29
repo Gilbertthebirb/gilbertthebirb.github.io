@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T08:35:41-05:00",
+ "asOf": "2026-11-29T08:40:41-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T08:35:40-05:00",
+   "iso": "2026-11-29T08:40:40-05:00",
    "hour": 8,
-   "minute": 35,
+   "minute": 40,
    "phase": "dawn",
    "words": "first light",
-   "sun": -1.2,
+   "sun": -0.6,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -112.8,
    "place": "creek",
-   "doing": "watch",
-   "target": "water",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.13,
+    "belly": 0.17,
     "weariness": 1.0,
-    "company": 0.22,
+    "company": 0.3,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.39
+    "thirst": 0.42
    },
    "feeling": {
-    "mood": 0.19,
-    "energy": -0.5
+    "mood": 0.08,
+    "energy": -0.67
    },
-   "thought": "I am tired and heavy, so I will not move yet. Just watching the water might let me hear what it says before I try again.",
+   "thought": "I feel heavy and tired but my nose wants to find a crack in the water's edge.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     973.35,
-     23.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795959341.7,
+  "now": 1795959641.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.24824940457452208,
-    "energy": -0.6014985524671546
+    "mood": 0.10972916595023453,
+    "energy": -0.6134125437875252
    },
    "interests": {},
    "threads": [
