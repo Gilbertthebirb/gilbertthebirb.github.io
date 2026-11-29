@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T03:40:38-05:00",
+ "asOf": "2026-11-29T03:45:38-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T03:40:38-05:00",
+   "iso": "2026-11-29T03:45:38-05:00",
    "hour": 3,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -44.0,
+   "sun": -43.3,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1002.88,
+    3.15
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": -118.0,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.75,
-    "company": 0.95,
-    "itch": 1.0,
+    "weariness": 0.78,
+    "company": 1.0,
+    "itch": 0.97,
     "nerves": 0.0,
-    "thirst": 0.17
+    "thirst": 0.2
    },
    "feeling": {
     "mood": -0.54,
-    "energy": -0.51
+    "energy": -0.54
    },
-   "thought": "the hunger is heavy; I need the ground to feel like it is mine before I move again.",
+   "thought": "the empty beak feels too sharp; I will make it heavy with my own silence.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795941638.6,
+  "now": 1795941938.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4685051405540309,
-    "energy": -0.4509499570496128
+    "mood": -0.3972305763893117,
+    "energy": -0.5844928873543322
    },
    "interests": {},
    "threads": [
