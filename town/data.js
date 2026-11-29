@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T02:35:37-05:00",
+ "asOf": "2026-11-29T02:40:37-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T02:35:36-05:00",
+   "iso": "2026-11-29T02:40:36-05:00",
    "hour": 2,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -52.3,
+   "sun": -51.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1004.14,
+    0.72
    ],
-   "heading": 131.2,
-   "place": "table",
-   "doing": "sit",
-   "target": "",
+   "heading": -81.6,
+   "place": "hearth",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.78,
-    "company": 1.0,
-    "itch": 0.91,
+    "weariness": 0.75,
+    "company": 0.92,
+    "itch": 0.9,
     "nerves": 0.05,
-    "thirst": 0.03
+    "thirst": 0.07
    },
    "feeling": {
     "mood": -0.4,
-    "energy": -0.46
+    "energy": -0.62
    },
-   "thought": "the hunger is too heavy to fly yet; i must feel the table under my feet",
+   "thought": "to make my legs say what my head forgot",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     19.99,
+     24.86
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795937737.8,
+  "now": 1795938037.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.29648626731219335,
-    "energy": -0.6003668200017296
+    "mood": -0.39859637442907986,
+    "energy": -0.5951915079589813
    },
    "interests": {},
    "threads": [
