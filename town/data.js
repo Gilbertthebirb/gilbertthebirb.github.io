@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T09:05:41-05:00",
+ "asOf": "2026-11-29T09:10:42-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T09:05:40-05:00",
+   "iso": "2026-11-29T09:10:42-05:00",
    "hour": 9,
-   "minute": 5,
+   "minute": 10,
    "phase": "dawn",
    "words": "first light",
-   "sun": 2.4,
+   "sun": 3.0,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.08,
+    "belly": 0.12,
     "weariness": 1.0,
-    "company": 0.36,
+    "company": 0.44,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.08
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": 0.09,
-    "energy": -0.72
+    "mood": 0.11,
+    "energy": -0.82
    },
-   "thought": "I am tired, but the way the water moves feels like it holds my name.",
+   "thought": "I want to let my beak feel something other than water or silence.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.92,
-     24.13
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     989.39,
-     27.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.33,
-     8.32
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -693,8 +693,8 @@ export default {
     "id": "o7-1007",
     "name": "a marble with a twist of green",
     "pos": [
-     -24.788789326217813,
-     9.154993375057177
+     -23.45088654194024,
+     8.810185413374727
     ],
     "state": "placed"
    },
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795961142.0,
+  "now": 1795961442.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.16328835961651061,
-    "energy": -0.843533753279163
+    "mood": 0.1097574835716957,
+    "energy": -0.830587246575472
    },
    "interests": {},
    "threads": [
