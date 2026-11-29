@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T00:30:36-05:00",
+ "asOf": "2026-11-29T00:35:36-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T00:30:36-05:00",
+   "iso": "2026-11-29T00:35:36-05:00",
    "hour": 0,
-   "minute": 30,
+   "minute": 35,
    "phase": "night",
    "words": "the middle of the night",
    "sun": -59.2,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    -24.0,
+    8.0
    ],
-   "heading": 45.0,
-   "place": "moss",
-   "doing": "probe",
+   "heading": -135.0,
+   "place": "creek",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.36,
+    "belly": 0.1,
     "weariness": 1.0,
-    "company": 0.16,
+    "company": 0.24,
     "itch": 1.0,
     "nerves": 0.1,
-    "thirst": 0.33
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": 0.18,
-    "energy": -0.01
+    "mood": 0.12,
+    "energy": -0.58
    },
-   "thought": "my body wants to eat and the wind makes me feel like I am already in my burrow if i just find a thing",
+   "thought": "the tiredness is too heavy to carry, so I will just rest while the wind stills.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -2.0,
-     0.22
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh hi! Yeah you totally saw the weird shadow thing, wait was that a butterfly or a bird? Anyway I think I heard something else coming!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795930236.2,
+  "now": 1795930536.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.16456282960600166,
-    "energy": -0.07078105188607309
+    "mood": 0.1835615652725264,
+    "energy": -0.5384130908558419
    },
    "interests": {},
    "threads": [
