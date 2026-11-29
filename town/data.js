@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T15:45:46-05:00",
+ "asOf": "2026-11-29T15:50:46-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T15:45:46-05:00",
+   "iso": "2026-11-29T15:50:46-05:00",
    "hour": 15,
-   "minute": 45,
+   "minute": 50,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 5.6,
+   "sun": 5.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -81.6,
+   "heading": -152.6,
    "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.81,
+    "weariness": 0.82,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.06
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": -0.53,
-    "energy": -0.85
+    "mood": -0.61,
+    "energy": -0.62
    },
-   "thought": "the fire is a place where I can be warm without moving",
+   "thought": "the heat might make the floor stop shaking under my feet",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Yes, that gnat flew off but look at the bee! Wait, I forgot my wing feather there.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1009.42,
+     15.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795985146.2,
+  "now": 1795985446.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5410779792638135,
-    "energy": -0.8171285797166219
+    "mood": -0.6085005996753118,
+    "energy": -0.63269383505273
    },
    "interests": {},
    "threads": [
