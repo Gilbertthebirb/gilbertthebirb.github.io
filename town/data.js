@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T20:50:33-05:00",
+ "asOf": "2026-11-28T20:55:33-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T20:50:32-05:00",
+   "iso": "2026-11-28T20:55:32-05:00",
    "hour": 20,
-   "minute": 50,
+   "minute": 55,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -36.7,
+   "sun": -37.4,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "storm",
   "bird": {
    "pos": [
-    -1003.06,
-    -3.6
+    -1002.88,
+    3.15
    ],
-   "heading": -159.7,
-   "place": "shelves",
-   "doing": "hide",
-   "target": "",
+   "heading": 27.4,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.32,
-    "weariness": 0.63,
-    "company": 0.53,
-    "itch": 0.67,
-    "nerves": 0.35,
-    "thirst": 0.2
+    "belly": 0.36,
+    "weariness": 0.67,
+    "company": 0.61,
+    "itch": 0.72,
+    "nerves": 0.17,
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": 0.2,
-    "energy": -0.21
+    "mood": 0.4,
+    "energy": -0.32
    },
-   "thought": "the storm makes noise and I fear the silence more; here the floor holds me tight while the others run away",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     994.6,
+     18.11
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795917033.7,
+  "now": 1795917333.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2772,8 +2772,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.37903095207174886,
-    "energy": -0.2638690489480226
+    "mood": 0.5228734123976473,
+    "energy": -0.08494938058339802
    },
    "interests": {},
    "threads": [
