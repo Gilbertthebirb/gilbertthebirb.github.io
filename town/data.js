@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T19:55:33-05:00",
+ "asOf": "2026-11-28T20:00:33-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T19:55:32-05:00",
-   "hour": 19,
-   "minute": 55,
+   "iso": "2026-11-28T20:00:32-05:00",
+   "hour": 20,
+   "minute": 0,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.3,
+   "sun": -29.1,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,32 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    9.0,
-    13.0
+    25.09,
+    4.28
    ],
-   "heading": 171.0,
-   "place": "board",
-   "doing": null,
-   "target": null,
+   "heading": -99.7,
+   "place": null,
+   "doing": "walk_to",
+   "target": "burrow",
    "asleep": false,
    "needs": {
-    "belly": 0.46,
-    "weariness": 0.53,
-    "company": 0.4,
+    "belly": 0.51,
+    "weariness": 0.56,
+    "company": 0.49,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.34
+    "thirst": 0.37
    },
    "feeling": {
-    "mood": 0.32,
-    "energy": -0.44
+    "mood": 0.46,
+    "energy": -0.25
    },
-   "thought": "the silence is waiting to answer me",
+   "thought": "I want to be quiet so I can hear Mabel again.",
    "said": null,
    "wants_sleep": true,
-   "carrying": [],
+   "carrying": [
+    "a hand drum"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Mabel: \"I saw the shift in the mud! But hey, nice of you to notice it, Gilbert.\"",
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"The water tastes like ice cubes! I saw a beetle fly by there... Wait, let's look at the flowers instead! They are so pretty today!\"",
@@ -657,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -713,15 +715,6 @@ export default {
     "pos": [
      36.68784289672787,
      -11.25298541414805
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o19-4553",
-    "name": "a hand drum",
-    "pos": [
-     41.75018857193616,
-     7.656934152571642
     ],
     "state": "placed"
    },
@@ -821,7 +814,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795913733.1,
+  "now": 1795914033.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2764,8 +2757,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.25088193813624143,
-    "energy": -0.2946680631839957
+    "mood": 0.4607666958192564,
+    "energy": -0.280047478772385
    },
    "interests": {},
    "threads": [
