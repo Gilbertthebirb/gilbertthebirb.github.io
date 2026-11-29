@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T05:05:39-05:00",
+ "asOf": "2026-11-29T05:10:39-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T05:05:38-05:00",
+   "iso": "2026-11-29T05:10:38-05:00",
    "hour": 5,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -31.4,
+   "sun": -30.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    2.33,
-    -1.31
+    -24.0,
+    8.0
    ],
-   "heading": 119.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shed",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.48,
+    "belly": 0.52,
     "weariness": 1.0,
-    "company": 0.34,
+    "company": 0.07,
     "itch": 1.0,
-    "nerves": 0.33,
-    "thirst": 0.14
+    "nerves": 0.0,
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": -0.05,
-    "energy": -0.48
+    "mood": 0.17,
+    "energy": -0.59
    },
-   "thought": "the dog bark told me the dark is not finished yet, I need to see if Mabel will be there to make the ground quiet again",
+   "thought": "I feel heavy and hungry, but the noise of Pip feels like ground. I need to know if he is still here before I move.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,19 +613,19 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
-     "text": "Mabel said to you: \"Silence is good since he did not move, but I will check the roots anyway.\"",
-     "t": 1795945217.4
+     "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
+     "t": 1795946789.2
     }
    },
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Yes! I did, but oh look, there's a blue bird singing way over there! Can we go watch that? Sure, let's skip the rock and check it out right now!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795946739.4,
+  "now": 1795947039.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2788,8 +2788,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.013805073563814399,
-    "energy": -0.6344319804205519
+    "mood": 0.162035016217958,
+    "energy": -0.6043356766340264
    },
    "interests": {},
    "threads": [
