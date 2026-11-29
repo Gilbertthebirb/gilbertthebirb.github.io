@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-28T21:35:34-05:00",
+ "asOf": "2026-11-28T21:40:34-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-28T21:35:34-05:00",
+   "iso": "2026-11-28T21:40:34-05:00",
    "hour": 21,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -43.2,
+   "sun": -43.9,
    "date": "2026-11-28",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "rain",
+  "weather": "drizzle",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -12.0,
+    20.0
    ],
-   "heading": -71.6,
-   "place": "creek",
+   "heading": 45.0,
+   "place": "moss",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.1,
+    "belly": 0.14,
     "weariness": 0.87,
-    "company": 0.41,
+    "company": 0.49,
     "itch": 1.0,
-    "nerves": 0.05,
-    "thirst": 0.07
+    "nerves": 0.0,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": 0.11,
+    "mood": 0.03,
     "energy": -0.61
    },
-   "thought": "the heavy tiredness feels better when wet",
+   "thought": "waiting for the ground to speak back",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Gilbert, you sound suspiciously like a parrot today; I think that's odd since we haven't heard it speak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -7.53,
-     8.96
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip zooms around saying hi but forgets why before shouting about the blue sky! Did you see that bird? Oh look, a bug!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795919734.3,
+  "now": 1795920034.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.15422935555926603,
-    "energy": -0.5033752064212108
+    "mood": 0.08639800300101078,
+    "energy": -0.6229241990353089
    },
    "interests": {},
    "threads": [
