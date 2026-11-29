@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T14:55:45-05:00",
+ "asOf": "2026-11-29T15:00:45-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T14:55:44-05:00",
-   "hour": 14,
-   "minute": 55,
+   "iso": "2026-11-29T15:00:44-05:00",
+   "hour": 15,
+   "minute": 0,
    "phase": "day",
-   "words": "the middle of the day",
-   "sun": 10.2,
+   "words": "afternoon",
+   "sun": 9.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1001.23,
-    1.7
+    -999.28,
+    0.0
    ],
-   "heading": 131.2,
-   "place": null,
-   "doing": "walk_to",
-   "target": "table",
+   "heading": -52.1,
+   "place": "table",
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.62,
+    "weariness": 0.56,
     "company": 1.0,
-    "itch": 0.89,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.01
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": -0.21,
-    "energy": -0.55
+    "mood": -0.47,
+    "energy": -0.65
    },
-   "thought": "the hunger needs something sharp to hold, not just in my beak",
+   "thought": "the hunger is too heavy to sit; my legs must speak first before I can look for a word",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -11.35,
-     -5.09
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Yes, that gnat flew off but look at the bee! Wait, I forgot my wing feather there.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1001.87,
+     -3.4
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795982145.5,
+  "now": 1795982445.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.32753652894966984,
-    "energy": -0.63071177509702
+    "mood": -0.4726434563474044,
+    "energy": -0.6548671008836557
    },
    "interests": {},
    "threads": [
