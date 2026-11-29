@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:30:40-05:00",
+ "asOf": "2026-11-29T07:35:41-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:30:40-05:00",
+   "iso": "2026-11-29T07:35:40-05:00",
    "hour": 7,
-   "minute": 30,
+   "minute": 35,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -9.8,
+   "sun": -9.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     0.0,
     0.0
    ],
-   "heading": -66.3,
+   "heading": 108.4,
    "place": "burrow",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.19,
+    "belly": 0.23,
     "weariness": 1.0,
-    "company": 0.15,
-    "itch": 0.6,
+    "company": 0.23,
+    "itch": 0.76,
     "nerves": 0.05,
-    "thirst": 0.28
+    "thirst": 0.32
    },
    "feeling": {
-    "mood": 0.03,
-    "energy": -0.72
+    "mood": -0.01,
+    "energy": -0.5
    },
-   "thought": "the storm makes the ground quiet so I can feel the weight of my own body",
+   "thought": "I am tired but I need to know who Gilbert is before I sleep.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     979.87,
+     8.48
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795955441.0,
+  "now": 1795955741.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.03507336974844842,
-    "energy": -0.722352214457018
+    "mood": -0.0132189920413392,
+    "energy": -0.5039367404850247
    },
    "interests": {},
    "threads": [
