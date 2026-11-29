@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:20:40-05:00",
+ "asOf": "2026-11-29T07:25:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:20:40-05:00",
+   "iso": "2026-11-29T07:25:40-05:00",
    "hour": 7,
-   "minute": 20,
+   "minute": 25,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -11.2,
+   "sun": -10.5,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -1.56,
+    -8.48
    ],
-   "heading": -60.6,
-   "place": "burrow",
-   "doing": null,
-   "target": null,
+   "heading": 50.6,
+   "place": null,
+   "doing": "walk_to",
+   "target": "letterbox",
    "asleep": false,
    "needs": {
-    "belly": 0.1,
+    "belly": 0.14,
     "weariness": 1.0,
-    "company": 0.25,
-    "itch": 0.26,
+    "company": 0.06,
+    "itch": 0.43,
     "nerves": 0.05,
-    "thirst": 0.22
+    "thirst": 0.25
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.65
+    "mood": 0.21,
+    "energy": -0.58
    },
-   "thought": "my head is full of empty things; i must make room before i can stand up straight again",
+   "thought": "I am tired but my beak remembers where words come from; I will listen one last time before going back.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You're always right, but don't let the damp fool you, Gilbert. I saw a shadow move near that bush while we were talking.\"",
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -11.73,
-     19.66
+     5.7,
+     -2.5
     ],
     "said": {
-     "text": "Pip said to you: \"Oh look a worm! But wait... Gilbert says the ground? Like it talks? I bet it's hiding a bug under that stone.\"",
-     "t": 1795952149.6
+     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
+     "t": 1795954911.1
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795954840.9,
+  "now": 1795955140.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3369481941369826,
-    "energy": -0.22939795480162584
+    "mood": 0.21891799576742466,
+    "energy": -0.6295726525191389
    },
    "interests": {},
    "threads": [
