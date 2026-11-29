@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T07:55:41-05:00",
+ "asOf": "2026-11-29T08:00:41-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T07:55:40-05:00",
-   "hour": 7,
-   "minute": 55,
-   "phase": "night",
-   "words": "the last of the night",
-   "sun": -6.4,
+   "iso": "2026-11-29T08:00:40-05:00",
+   "hour": 8,
+   "minute": 0,
+   "phase": "dawn",
+   "words": "first light",
+   "sun": -5.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,32 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    9.0,
-    13.0
+    14.0,
+    24.0
    ],
-   "heading": -17.7,
-   "place": "board",
-   "doing": "watch",
-   "target": "mabel",
+   "heading": 24.4,
+   "place": "log",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.39,
+    "belly": 0.44,
     "weariness": 1.0,
-    "company": 0.21,
+    "company": 0.17,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.15,
-    "energy": -0.44
+    "mood": 0.28,
+    "energy": 0.12
    },
-   "thought": "Mabel looks at me. I don't know what to say yet.",
+   "thought": "the marble has a twist, just like the world I don't understand yet",
    "said": null,
    "wants_sleep": true,
-   "carrying": [],
+   "carrying": [
+    "a marble with a twist of green"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,30 +626,30 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
-     "text": "Old Tuck said to you: \"Silence. Just a small nod. The earth is still. Very slow today.\"",
-     "t": 1795954131.4
+     "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
+     "t": 1795957176.8
     }
    },
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12.0,
+     20.0
     ],
     "said": {
-     "text": "Pip said to you: \"Oh hi Mabel! It sounds like thunder but maybe it's just Gilbert drumming on his feet? Hey wait, did you see the shiny rock near the nest?\"",
-     "t": 1795955168.5
+     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
+     "t": 1795957116.7
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1010.63,
-     0.74
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     958.15,
+     27.36
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -689,15 +691,6 @@ export default {
    }
   },
   "objects": [
-   {
-    "id": "o7-1007",
-    "name": "a marble with a twist of green",
-    "pos": [
-     13.18351081726426,
-     24.696253879126974
-    ],
-    "state": "placed"
-   },
    {
     "id": "o12-2069",
     "name": "a jar lid",
@@ -779,8 +772,8 @@ export default {
    "a scrap of sailcloth"
   ],
   "board": {
-   "text": "I am Gilbert. The wind is sharp here.",
-   "ts": 1795925469.8614855
+   "text": "\"Nothing moved. Only the ground remembered me.\"",
+   "ts": 1795957037.8014169
   },
   "shelves": [
    "a domino",
@@ -821,7 +814,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795956941.2,
+  "now": 1795957241.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -830,15 +823,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0219",
-    "ts": "2026-11-17T12:32:33-05:00",
-    "kind": "journal",
-    "wake": 12,
-    "text": "The water went round the same stone over and over again, different every time.\nPip found me and said my name in the dark.\nI danced until my legs told them what they wanted to say.\nA blue bottle cap sits at the creek, lying where I put it.\nMy own voice came back smaller from the hollow when I called out.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0238",
     "ts": "2026-11-17T13:49:37-05:00",
@@ -1909,9 +1893,18 @@ export default {
     "text": "The wind was still loud, but when I hit the reed drum, it didn't feel like nothing happened. The hollow sound came back at me—like the dark listening when no one answers. I pressed the button and heard the wind sing, then the hum settled under my feet like a ground that remembers how to hold you steady.",
     "tag": "",
     "heat": 0.63
+   },
+   {
+    "id": "j3943",
+    "ts": "2026-11-29T07:57:07-05:00",
+    "kind": "journal",
+    "wake": 36,
+    "text": "\"Nothing moved. Only the ground remembered me.\"",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 144,
+  "journalCount": 145,
   "memory": {
    "sleeps": 22,
    "next_id": 47,
@@ -2804,8 +2797,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.16937206600713695,
-    "energy": -0.3633211393124461
+    "mood": 0.33221442690558667,
+    "energy": 0.22189339166433553
    },
    "interests": {},
    "threads": [
