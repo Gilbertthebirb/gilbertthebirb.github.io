@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T04:35:39-05:00",
+ "asOf": "2026-11-29T04:40:39-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T04:35:38-05:00",
+   "iso": "2026-11-29T04:40:38-05:00",
    "hour": 4,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -36.0,
+   "sun": -35.2,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    16.0,
+    -9.0
    ],
-   "heading": -135.0,
-   "place": "creek",
-   "doing": "watch",
-   "target": "water",
+   "heading": 119.4,
+   "place": "shed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.23,
-    "weariness": 0.83,
-    "company": 0.28,
-    "itch": 1.0,
+    "belly": 0.27,
+    "weariness": 1.0,
+    "company": 0.22,
+    "itch": 0.52,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.28
    },
    "feeling": {
-    "mood": 0.2,
-    "energy": -0.35
+    "mood": 0.91,
+    "energy": 0.16
    },
-   "thought": "the sound still tells me where to stand",
+   "thought": "her voice is a crack in the dark that tells me where the ground ends",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,19 +613,19 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
-     "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
-     "t": 1795927106.2
+     "text": "Mabel said to you: \"Silence is good since he did not move, but I will check the roots anyway.\"",
+     "t": 1795945217.4
     }
    },
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Yes! I did, but oh look, there's a blue bird singing way over there! Can we go watch that? Sure, let's skip the rock and check it out right now!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795944939.1,
+  "now": 1795945239.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -830,15 +830,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0177",
-    "ts": "2026-11-17T11:27:02-05:00",
-    "kind": "journal",
-    "wake": 12,
-    "text": "I sat at the workbench and listened to the water rushing over the stone. It goes round and round, never changing its way, yet it feels new every time. This is what makes me feel alive when nothing else is happening. I am Gilbert, who walks through the town stirring up good insects, but here I just watch. When the silence feels heavy, I listen to this rushing instead of calling out into the dark. The water tells me I am not alone.",
-    "tag": "",
-    "heat": 0.36
-   },
    {
     "id": "j0202",
     "ts": "2026-11-17T12:04:39-05:00",
@@ -1909,9 +1900,18 @@ export default {
     "text": "I am Gilbert. The wind is sharp here.",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j3832",
+    "ts": "2026-11-29T04:40:02-05:00",
+    "kind": "journal",
+    "wake": 36,
+    "text": "I sat at the workbench and built a jar that holds the sound of leaves rustling. I wanted to carry it in my pocket when the dark feels too heavy, when no one answers back and the silence gets loud. The code made the glass shimmer when you press open the jar, and little lights float up inside like dust caught by light. I am tired but it feels right to build something that catches sound so I can put it somewhere safe when Pip forgets where he came from.",
+    "tag": "",
+    "heat": 0.41
    }
   ],
-  "journalCount": 141,
+  "journalCount": 142,
   "memory": {
    "sleeps": 22,
    "next_id": 47,
@@ -2776,12 +2776,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-hole/",
     "note": "digging a small hole near the rain-slicked floor and dropping my long beak inside"
+   },
+   "gilbert-leaves-sound": {
+    "title": "gilbert leaves sound",
+    "description": "a small jar that holds the sound of leaves rustling",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-leaves-sound/",
+    "note": "a jar that holds the sound of leaves rustling, so I can put it in my pocket when the dark feels too "
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.044281896000637366,
-    "energy": -0.07444732513382457
+    "mood": 1.0,
+    "energy": 0.26476547440667275
    },
    "interests": {},
    "threads": [
