@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T18:20:47-05:00",
+ "asOf": "2026-11-29T18:25:47-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T18:20:46-05:00",
+   "iso": "2026-11-29T18:25:46-05:00",
    "hour": 18,
-   "minute": 20,
+   "minute": 25,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -14.2,
+   "sun": -14.9,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "hold_hunger",
-   "target": "",
+   "heading": -48.8,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.52,
+    "weariness": 0.56,
     "company": 1.0,
-    "itch": 0.97,
+    "itch": 0.96,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.01
    },
    "feeling": {
-    "mood": -0.44,
-    "energy": -0.36
+    "mood": -0.21,
+    "energy": -0.2
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the map feels like a song waiting for my wings, and hunger makes the path clearer than the dark",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     16.29,
-     24.33
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Yes, that gnat flew off but look at the bee! Wait, I forgot my wing feather there.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795994447.9,
+  "now": 1795994747.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4349333701432821,
-    "energy": -0.35982001521258833
+    "mood": -0.1934413189233034,
+    "energy": -0.18976842046285194
    },
    "interests": {},
    "threads": [
