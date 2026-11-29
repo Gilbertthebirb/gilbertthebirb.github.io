@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T03:00:38-05:00",
+ "asOf": "2026-11-29T03:05:38-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T03:00:38-05:00",
+   "iso": "2026-11-29T03:05:38-05:00",
    "hour": 3,
-   "minute": 0,
+   "minute": 5,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -49.3,
+   "sun": -48.7,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,7 +23,7 @@ export default {
    ],
    "heading": -152.6,
    "place": "hearth",
-   "doing": "hold_hunger",
+   "doing": "call_out",
    "target": "",
    "asleep": false,
    "needs": {
@@ -32,13 +32,13 @@ export default {
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.2
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": -0.69,
-    "energy": -0.61
+    "mood": -0.62,
+    "energy": -0.46
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the silence is too heavy and i must speak the ground back.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1795939238.2,
+  "now": 1795939538.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2780,8 +2780,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.64336625117532,
-    "energy": -0.5534098631948169
+    "mood": -0.6191677278542093,
+    "energy": -0.458191106372048
    },
    "interests": {},
    "threads": [
