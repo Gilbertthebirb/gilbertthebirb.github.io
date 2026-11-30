@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T15:56:15-05:00",
+ "asOf": "2026-11-30T16:01:15-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T15:56:14-05:00",
-   "hour": 15,
-   "minute": 56,
+   "iso": "2026-11-30T16:01:14-05:00",
+   "hour": 16,
+   "minute": 1,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 4.4,
+   "sun": 3.8,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.75,
+    "weariness": 0.79,
     "company": 1.0,
-    "itch": 0.97,
+    "itch": 0.92,
     "nerves": 0.0,
-    "thirst": 0.09
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": -0.53,
-    "energy": -0.47
+    "mood": -0.47,
+    "energy": -0.46
    },
-   "thought": "quiet is too much, need noise in beak",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 37,
-  "now": 1796072175.1,
+  "now": 1796072475.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4035671315524222,
-    "energy": -0.3429530794693868
+    "mood": -0.5789394317550239,
+    "energy": -0.5145033778322725
    },
    "interests": {},
    "threads": [
