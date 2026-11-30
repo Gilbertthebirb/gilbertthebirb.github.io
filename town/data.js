@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T18:31:16-05:00",
+ "asOf": "2026-11-30T18:36:16-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T18:31:16-05:00",
+   "iso": "2026-11-30T18:36:16-05:00",
    "hour": 18,
-   "minute": 31,
+   "minute": 36,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -15.9,
+   "sun": -16.6,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
     -1004.14,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.64,
+    "weariness": 0.68,
     "company": 1.0,
-    "itch": 0.99,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.32
+    "thirst": 0.35
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.48
+    "mood": -0.32,
+    "energy": -0.5
    },
-   "thought": "the fire makes the ground quiet enough for me to stand",
+   "thought": "the dark is too heavy until my feet can push it away again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.84,
-     -14.67
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 37,
-  "now": 1796081476.8,
+  "now": 1796081776.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4552022956928667,
-    "energy": -0.4791209432227887
+    "mood": -0.5256458244293414,
+    "energy": -0.470600235135304
    },
    "interests": {},
    "threads": [
