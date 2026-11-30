@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T02:05:53-05:00",
+ "asOf": "2026-11-30T02:10:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T02:05:52-05:00",
+   "iso": "2026-11-30T02:10:52-05:00",
    "hour": 2,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -55.4,
+   "sun": -54.9,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    0.0,
+    0.0
    ],
-   "heading": -7.3,
-   "place": "moss",
-   "doing": null,
-   "target": null,
+   "heading": 149.0,
+   "place": "burrow",
+   "doing": "watch",
+   "target": "pip",
    "asleep": false,
    "needs": {
-    "belly": 0.49,
-    "weariness": 0.95,
-    "company": 0.3,
+    "belly": 0.53,
+    "weariness": 0.96,
+    "company": 0.02,
     "itch": 1.0,
     "nerves": 0.1,
-    "thirst": 0.09
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": -0.29,
-    "energy": -0.3
+    "mood": 0.32,
+    "energy": 0.29
    },
-   "thought": "the dark is too still; I need to feel something with my beak until the ground speaks back.",
+   "thought": "I need to know what makes a little body like yours move without going anywhere.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
-     "text": "Pip said to you: \"Hi! Did you eat your morning worm? I'm so excited about the blue sky today! Maybe we could fly later... oh wait, look at that red flower!\"",
-     "t": 1796021449.6
+     "text": "Pip said to you: \"Oh yeah! It's because the wind is blowing weirdly today! Wait, did you see a shiny pebble? No no, forget that! The kiwi needs seeds!\"",
+     "t": 1796022602.9
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796022352.9,
+  "now": 1796022653.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.2545558262982115,
-    "energy": -0.4182278412223255
+    "mood": -0.05936517380068289,
+    "energy": -0.5117546995643449
    },
    "interests": {},
    "threads": [
