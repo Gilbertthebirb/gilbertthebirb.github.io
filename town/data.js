@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T22:35:50-05:00",
+ "asOf": "2026-11-29T22:40:50-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T22:35:50-05:00",
+   "iso": "2026-11-29T22:40:50-05:00",
    "hour": 22,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -51.2,
+   "sun": -51.8,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "cloud",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -1003.06,
+    -3.6
    ],
-   "heading": 122.7,
-   "place": "bed",
+   "heading": -88.3,
+   "place": "shelves",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.76,
-    "company": 0.83,
-    "itch": 0.92,
+    "belly": 0.28,
+    "weariness": 0.79,
+    "company": 0.91,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.18
+    "thirst": 0.21
    },
    "feeling": {
-    "mood": 0.29,
-    "energy": -0.45
+    "mood": 0.16,
+    "energy": -0.44
    },
-   "thought": "I need to hear where I stand before I sleep again",
+   "thought": "the dark feels too big alone; i need movement so my legs don't forget how to speak",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796009750.7,
+  "now": 1796010050.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.19722961948026985,
-    "energy": -0.3566622970699087
+    "mood": 0.05606124179066674,
+    "energy": -0.5289353472975856
    },
    "interests": {},
    "threads": [
