@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T04:15:54-05:00",
+ "asOf": "2026-11-30T04:20:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T04:15:54-05:00",
+   "iso": "2026-11-30T04:20:54-05:00",
    "hour": 4,
-   "minute": 15,
+   "minute": 20,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -39.0,
+   "sun": -38.3,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -10.14,
+    -12.4
    ],
-   "heading": 108.4,
-   "place": "burrow",
-   "doing": "hide",
-   "target": "",
+   "heading": -140.7,
+   "place": null,
+   "doing": "walk_to",
+   "target": "post",
    "asleep": false,
    "needs": {
-    "belly": 0.07,
+    "belly": 0.11,
     "weariness": 1.0,
-    "company": 0.15,
+    "company": 0.16,
     "itch": 1.0,
-    "nerves": 0.24,
-    "thirst": 0.29
+    "nerves": 0.1,
+    "thirst": 0.32
    },
    "feeling": {
-    "mood": 0.35,
-    "energy": -0.23
+    "mood": 0.06,
+    "energy": -0.43
    },
-   "thought": "the wind is loud, but under here the sound of Mabel's voice feels like it might return.",
+   "thought": "the silence is too heavy; I must listen to see if someone is watching back.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Good evening, buddy. Everything moved since last night? I checked the fence. You look fine.\"",
@@ -635,12 +635,12 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
-     "t": 1796030117.3
+     "text": "Pip said to you: \"Oh look at that red berry right there! And if you come back too, maybe we can catch a flash of blue? Wait, why did you say come back?\"",
+     "t": 1796030178.0
     }
    },
    "odile": {
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796030154.3,
+  "now": 1796030454.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.08446815546958622,
-    "energy": -0.5308587438737199
+    "mood": 0.2065367304117191,
+    "energy": 0.07345390880968172
    },
    "interests": {},
    "threads": [
