@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T15:31:14-05:00",
+ "asOf": "2026-11-30T15:36:14-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T15:31:14-05:00",
+   "iso": "2026-11-30T15:36:14-05:00",
    "hour": 15,
-   "minute": 31,
+   "minute": 36,
    "phase": "day",
    "words": "afternoon",
-   "sun": 6.9,
+   "sun": 6.4,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "drizzle",
   "bird": {
    "pos": [
     -1004.14,
     0.72
    ],
-   "heading": -152.6,
+   "heading": -14.0,
    "place": "hearth",
-   "doing": "stoke_stove",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.61,
+    "weariness": 0.64,
     "company": 1.0,
-    "itch": 0.93,
-    "nerves": 0.1,
-    "thirst": 0.19
+    "itch": 0.92,
+    "nerves": 0.0,
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.45,
-    "energy": -0.62
+    "mood": -0.36,
+    "energy": -0.52
    },
-   "thought": "the heat might make the ground stop shaking so I know where to stand",
+   "thought": "the drizzle sounds like something waiting for me to join it.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 37,
-  "now": 1796070674.7,
+  "now": 1796070974.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3742670809743798,
-    "energy": -0.5611462868673219
+    "mood": -0.46550371974833793,
+    "energy": -0.5440932110122849
    },
    "interests": {},
    "threads": [
