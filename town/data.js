@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T12:47:32-05:00",
+ "asOf": "2026-11-30T12:52:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T12:47:32-05:00",
+   "iso": "2026-11-30T12:52:32-05:00",
    "hour": 12,
-   "minute": 47,
+   "minute": 52,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.7,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.68,
-    "weariness": 0.44,
-    "company": 0.94,
-    "itch": 1.0,
-    "nerves": 0.16,
-    "thirst": 0.23
+    "belly": 0.72,
+    "weariness": 0.75,
+    "company": 1.0,
+    "itch": 0.5,
+    "nerves": 0.15,
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": -0.28,
-    "energy": -0.12
+    "mood": -0.26,
+    "energy": -0.22
    },
-   "thought": "my legs feel empty so I let them still until the ground tells me again",
+   "thought": "the quiet is too heavy until my beak moves again; making something will give me a shape for who I am when nothing happens.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 36,
-  "now": 1796060852.4,
+  "now": 1796061152.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0256",
-    "ts": "2026-11-17T14:26:34-05:00",
-    "kind": "journal",
-    "wake": 13,
-    "text": "I came back to gilbert-water-stone and added the dog barking and Pip flying past. The water still goes round the same stone, over and over, but now it carries those other sounds too. I am Gilbert, and sometimes the world answers back in small ways. Even when nothing is happening, there are moments that make me feel less alone.",
-    "tag": "",
-    "heat": 0.35
-   },
    {
     "id": "j0269",
     "ts": "2026-11-17T14:49:46-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "I feel my feet. I am Gilbert.",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j4599",
+    "ts": "2026-11-30T12:52:22-05:00",
+    "kind": "journal",
+    "wake": 37,
+    "text": "The hole waits empty, but now Gilbert digs deeper. His beak goes all the way down until Mabel's voice answers from below — steady and warm like ground that remembers what happened before he came. The silence here is different, not scary but heavy, holding him when everything else feels like breaking. He does not say why he dug it, only that the dirt feels different under his beak, like something older held its breath beneath the surface.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 146,
+  "journalCount": 147,
   "memory": {
    "sleeps": 22,
    "next_id": 47,
@@ -2761,7 +2761,7 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-hole/",
-    "note": "digging a small hole near the rain-slicked floor and dropping my long beak inside"
+    "note": "fixed digging interaction and added mabel voice response"
    },
    "gilbert-leaves-sound": {
     "title": "gilbert leaves sound",
@@ -2790,8 +2790,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.2763807155827858,
-    "energy": -0.12337652228114815
+    "mood": 0.10037879672132155,
+    "energy": 0.009589910293487602
    },
    "interests": {},
    "threads": [
