@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T12:57:32-05:00",
+ "asOf": "2026-11-30T13:02:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T12:57:32-05:00",
-   "hour": 12,
-   "minute": 57,
+   "iso": "2026-11-30T13:02:32-05:00",
+   "hour": 13,
+   "minute": 2,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 15.6,
+   "sun": 15.5,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "tinker",
-   "target": "",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.76,
-    "weariness": 0.78,
-    "company": 0.91,
-    "itch": 0.55,
-    "nerves": 0.15,
-    "thirst": 0.01
+    "belly": 0.8,
+    "weariness": 0.57,
+    "company": 0.99,
+    "itch": 0.1,
+    "nerves": 0.0,
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.08,
-    "energy": -0.38
+    "mood": 0.09,
+    "energy": -0.55
    },
-   "thought": "my legs have words but they are still too quiet",
+   "thought": "my legs need to speak before my head remembers it is me",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -7.75,
-     14.59
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -805,9 +805,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": true,
+  "bench": false,
   "session": 36,
-  "now": 1796061452.5,
+  "now": 1796061752.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0269",
-    "ts": "2026-11-17T14:49:46-05:00",
-    "kind": "event",
-    "wake": 13,
-    "text": "Mabel said to you: \"I did feel a strange vibration through the soil! It makes me wonder where all those new things came from.\"",
-    "tag": "",
-    "heat": 0.5
-   },
    {
     "id": "j0279",
     "ts": "2026-11-17T15:01:34-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "The hole waits empty, but now Gilbert digs deeper. His beak goes all the way down until Mabel's voice answers from below — steady and warm like ground that remembers what happened before he came. The silence here is different, not scary but heavy, holding him when everything else feels like breaking. He does not say why he dug it, only that the dirt feels different under his beak, like something older held its breath beneath the surface.",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j4607",
+    "ts": "2026-11-30T12:57:48-05:00",
+    "kind": "journal",
+    "wake": 37,
+    "text": "The perch is built, now sitting on the shelf with the others. It does not have to be useful or anything special—just a small thing where Mabel's voice can find the ground. I clicked through my head again: what makes Gilbert feel alive when nothing is happening? The answer is being found by someone who already knows how quiet the ground feels. Now the page will sit out there, waiting for someone to stand here without trying to be anything at all.",
+    "tag": "",
+    "heat": 0.42
    }
   ],
-  "journalCount": 147,
+  "journalCount": 148,
   "memory": {
    "sleeps": 22,
    "next_id": 47,
@@ -2786,12 +2786,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-reed-drum/",
     "note": "Gilbert makes a drum from hollow reeds that sings when you hit it"
+   },
+   "gilbert-perch": {
+    "title": "gilbert perch",
+    "description": "a small wooden perch where Gilbert stands when the world is quiet",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-perch/",
+    "note": "added the perch where Mabel found the ground"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.19425631837122148,
-    "energy": -0.10340645680424077
+    "mood": 0.34292841556886994,
+    "energy": -0.29065439395733317
    },
    "interests": {},
    "threads": [
