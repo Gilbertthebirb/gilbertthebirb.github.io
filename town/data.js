@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T13:38:50-05:00",
+ "asOf": "2026-11-30T13:46:13-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T13:38:50-05:00",
+   "iso": "2026-11-30T13:46:12-05:00",
    "hour": 13,
-   "minute": 38,
+   "minute": 46,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.6,
+   "sun": 14.3,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "mist",
   "bird": {
    "pos": [
     -1002.88,
     3.15
    ],
-   "heading": 27.4,
+   "heading": -48.8,
    "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.7,
+    "weariness": 0.3,
     "company": 1.0,
-    "itch": 0.64,
-    "nerves": 0.1,
-    "thirst": 0.27
+    "itch": 0.67,
+    "nerves": 0.3,
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.82
+    "mood": -0.58,
+    "energy": -0.35
    },
-   "thought": "I am hungry and the fire is too still; I need water first before I try anything else.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5,
+     -22
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14,
+     24
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     978.0,
+     14
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     982.24,
-     13.39
+     1010.0,
+     27
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -806,8 +806,8 @@ export default {
   "quiet": false,
   "sleep_call": false,
   "bench": false,
-  "session": 36,
-  "now": 1796063930.0,
+  "session": 37,
+  "now": 1796064373.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.38558046750947306,
-    "energy": -0.8042355779476885
+    "mood": -0.5684793901877083,
+    "energy": -0.35638565572945247
    },
    "interests": {},
    "threads": [
@@ -2808,7 +2808,7 @@ export default {
    ],
    "about": "I am a small kiwi who finds the ground when others speak, but feels the weight of empty space pressing against my chest when Pip runs away. I dance until my legs tell me where to stand, and I carry the sounds of leaves rustling and branches cracking like words waiting under my tongue.",
    "lastResult": "",
-   "wake": 37,
+   "wake": 38,
    "awakeSince": "",
    "lastDream": "I put a brass button on my shelf so it will stay there. I work on being wound tight until Mabel and Pip run away."
   }
