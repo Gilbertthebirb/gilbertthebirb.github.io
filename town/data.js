@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T01:30:52-05:00",
+ "asOf": "2026-11-30T01:35:52-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T01:30:52-05:00",
+   "iso": "2026-11-30T01:35:52-05:00",
    "hour": 1,
-   "minute": 30,
+   "minute": 35,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -58.0,
+   "sun": -57.7,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    0.0,
+    0.0
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "sit",
-   "target": "",
+   "heading": -60.6,
+   "place": "burrow",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.5,
-    "weariness": 0.92,
-    "company": 0.12,
+    "belly": 0.54,
+    "weariness": 0.93,
+    "company": 0.14,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.15
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.22,
-    "energy": -0.42
+    "mood": 0.14,
+    "energy": -0.6
    },
-   "thought": "Mabel sees the dance in my bones; I need to stand still so I can find my own ground without speaking.",
+   "thought": "I need to know if Pip is still here before I feel safe enough to eat or move.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     29.54,
-     -11.03
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"You act as if you're rushing off while we both know you're just standing still staring at the ground.\"",
@@ -639,15 +639,15 @@ export default {
      -2.5
     ],
     "said": {
-     "text": "Pip said to you: \"Yeah! I am here now but wait did you see the squirrel? He is hiding nuts under the bush. Yes very cool!\"",
-     "t": 1796019311.3
+     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
+     "t": 1796020514.8
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796020252.5,
+  "now": 1796020552.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2086749234897308,
-    "energy": -0.3644392324298477
+    "mood": 0.25275948935731907,
+    "energy": -0.2904833850773724
    },
    "interests": {},
    "threads": [
