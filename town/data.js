@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T06:10:55-05:00",
+ "asOf": "2026-11-30T06:15:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T06:10:54-05:00",
+   "iso": "2026-11-30T06:15:54-05:00",
    "hour": 6,
-   "minute": 10,
+   "minute": 15,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -21.6,
+   "sun": -20.9,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,32 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    0.0,
+    0.0
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": null,
-   "target": null,
+   "heading": -60.6,
+   "place": "burrow",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.43,
+    "belly": 0.47,
     "weariness": 1.0,
-    "company": 0.25,
+    "company": 0.11,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.06
+    "thirst": 0.09
    },
    "feeling": {
-    "mood": 0.12,
-    "energy": -0.66
+    "mood": 0.26,
+    "energy": -0.41
    },
-   "thought": "I feel heavy and tired; I will let the darkness rest on me until my legs find words again",
+   "thought": "the quiet is safe here until I find what moves again",
    "said": null,
    "wants_sleep": true,
-   "carrying": [
-    "a cork"
-   ],
+   "carrying": [],
    "area": "town"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     10.36,
+     -15.67
     ],
     "said": {
      "text": "Mabel said to you: \"Heavy ground? Maybe it's your weight again, Gilbert. Don't worry, I'm still right here watching everything.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -637,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     5.7,
+     -2.5
     ],
     "said": {
-     "text": "Pip said to you: \"Oh gosh, crack? Like a peanut or a door? Hey wait, did you see that shiny beetle over there? So cool! Did you know kiwis can't fly but they are…\"",
-     "t": 1796036337.7
+     "text": "Pip said to you: \"Oh hi Gilbert! Do you like the sky? Or maybe the grass? Or perhaps a flower? Wait, look there!\"",
+     "t": 1796037234.3
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1011.85,
-     -5.08
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1005.74,
+     -7.42
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.471767216691642,
      48.284861940285204
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o17-3410",
+    "name": "a cork",
+    "pos": [
+     16.329454395242664,
+     -8.055070046894507
     ],
     "state": "placed"
    },
@@ -814,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796037055.7,
+  "now": 1796037355.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2797,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.12360279925649871,
-    "energy": -0.6549380618135694
+    "mood": 0.2561848866065327,
+    "energy": -0.15164871652067313
    },
    "interests": {},
    "threads": [
