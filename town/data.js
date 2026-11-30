@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T06:45:56-05:00",
+ "asOf": "2026-11-30T06:50:56-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T06:45:56-05:00",
+   "iso": "2026-11-30T06:50:56-05:00",
    "hour": 6,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -16.4,
+   "sun": -15.6,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -6.07,
+    2.02
    ],
-   "heading": -135.0,
-   "place": "creek",
-   "doing": null,
-   "target": null,
+   "heading": 108.4,
+   "place": null,
+   "doing": "walk_to",
+   "target": "burrow",
    "asleep": false,
    "needs": {
-    "belly": 0.12,
+    "belly": 0.17,
     "weariness": 1.0,
-    "company": 0.25,
+    "company": 0.34,
     "itch": 1.0,
-    "nerves": 0.01,
-    "thirst": 0.03
+    "nerves": 0.05,
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": 0.13,
-    "energy": -0.76
+    "mood": 0.03,
+    "energy": -0.72
    },
-   "thought": "The sound of water throwing at the bank will finally show me which way to stand.",
+   "thought": "I am too tired to poke at this marble; I need to rest until my legs have words again.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Heavy ground? Maybe it's your weight again, Gilbert. Don't worry, I'm still right here watching everything.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Maybe Mabel has feathers? Or maybe it is the moon? I saw a butterfly! Did you see the butterfly? It is blue. So very blue.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.87,
-     -15.13
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     998.46,
-     13.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796039156.1,
+  "now": 1796039456.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1407713069044787,
-    "energy": -0.7890006381817642
+    "mood": 0.05720815289380844,
+    "energy": -0.7088479348459142
    },
    "interests": {},
    "threads": [
