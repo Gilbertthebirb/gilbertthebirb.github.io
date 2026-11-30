@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T23:10:51-05:00",
+ "asOf": "2026-11-29T23:15:51-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T23:10:50-05:00",
+   "iso": "2026-11-29T23:15:50-05:00",
    "hour": 23,
-   "minute": 10,
+   "minute": 15,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -54.9,
+   "sun": -55.4,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -1002.88,
+    3.15
    ],
-   "heading": -8.7,
-   "place": "round_door",
+   "heading": -118.0,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.53,
-    "weariness": 0.79,
-    "company": 0.95,
+    "belly": 0.57,
+    "weariness": 0.83,
+    "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.01,
+    "mood": -0.07,
     "energy": -0.55
    },
-   "thought": "the dark feels heavy but the wind makes me feel less alone, and I need to find what is not here.",
+   "thought": "to hold my hunger until it has an edge I can grip",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796011851.1,
+  "now": 1796012151.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.08356323968240603,
-    "energy": -0.5514653991663341
+    "mood": -0.07158777864500115,
+    "energy": -0.5501886017218947
    },
    "interests": {},
    "threads": [
