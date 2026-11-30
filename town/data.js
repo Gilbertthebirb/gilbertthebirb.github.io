@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T02:45:53-05:00",
+ "asOf": "2026-11-30T02:50:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T02:45:52-05:00",
+   "iso": "2026-11-30T02:50:52-05:00",
    "hour": 2,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -51.2,
+   "sun": -50.6,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -17.47,
-    5.82
+    -24.0,
+    8.0
    ],
-   "heading": 108.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "burrow",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": "drink",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.22,
-    "weariness": 0.99,
-    "company": 0.1,
+    "belly": 0.26,
+    "weariness": 1.0,
+    "company": 0.19,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.05
+    "thirst": 0.09
    },
    "feeling": {
-    "mood": 0.17,
-    "energy": -0.6
+    "mood": 0.02,
+    "energy": -0.57
    },
-   "thought": "my feet feel heavy and the dark is too loud alone; i need to make my own sound first before i can rest.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"I've been waiting for a word like that all morning. It sounds suspiciously like he's finally ready to talk about yesterday.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796024753.4,
+  "now": 1796025053.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2432130549702181,
-    "energy": -0.5438073273008326
+    "mood": 0.017245881151870854,
+    "energy": -0.48059661908874235
    },
    "interests": {},
    "threads": [
