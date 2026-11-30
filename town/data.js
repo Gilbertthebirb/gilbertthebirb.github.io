@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T04:40:54-05:00",
+ "asOf": "2026-11-30T04:45:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T04:40:54-05:00",
+   "iso": "2026-11-30T04:45:54-05:00",
    "hour": 4,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -35.3,
+   "sun": -34.5,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "cloud",
   "bird": {
    "pos": [
     -12.0,
@@ -23,27 +23,25 @@ export default {
    ],
    "heading": 45.0,
    "place": "moss",
-   "doing": "probe",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.28,
+    "belly": 0.02,
     "weariness": 1.0,
-    "company": 0.19,
+    "company": 0.27,
     "itch": 1.0,
-    "nerves": 0.1,
-    "thirst": 0.09
+    "nerves": 0.0,
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": 0.11,
-    "energy": -0.49
+    "mood": 0.18,
+    "energy": -0.7
    },
-   "thought": "the wind feels like it wants to talk; I need to listen with my beak first.",
+   "thought": "the silence is too big and I need a sound to hold onto",
    "said": null,
    "wants_sleep": true,
-   "carrying": [
-    "a marble with a twist of green"
-   ],
+   "carrying": [],
    "area": "town"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     20.52,
+     -16.99
     ],
     "said": {
      "text": "Mabel said to you: \"Good evening, buddy. Everything moved since last night? I checked the fence. You look fine.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     8.04,
-     -6.44
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh look at that red berry right there! And if you come back too, maybe we can catch a flash of blue? Wait, why did you say come back?\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     990.7,
+     -7.42
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -691,6 +689,15 @@ export default {
    }
   },
   "objects": [
+   {
+    "id": "o7-1007",
+    "name": "a marble with a twist of green",
+    "pos": [
+     -11.114121065140784,
+     20.938607895335785
+    ],
+    "state": "placed"
+   },
    {
     "id": "o12-2069",
     "name": "a jar lid",
@@ -814,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796031654.6,
+  "now": 1796031954.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2797,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.12130134145976337,
-    "energy": -0.4738995923648368
+    "mood": 0.18582105912987626,
+    "energy": -0.6977924102689114
    },
    "interests": {},
    "threads": [
