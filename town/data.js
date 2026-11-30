@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T07:55:57-05:00",
+ "asOf": "2026-11-30T08:00:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T07:55:56-05:00",
-   "hour": 7,
-   "minute": 55,
-   "phase": "night",
-   "words": "the last of the night",
-   "sun": -6.5,
+   "iso": "2026-11-30T08:00:56-05:00",
+   "hour": 8,
+   "minute": 0,
+   "phase": "dawn",
+   "words": "first light",
+   "sun": -5.8,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -9.4,
-    -3.3
+    -24.0,
+    8.0
    ],
-   "heading": -77.4,
-   "place": "plot",
-   "doing": "hold_hunger",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.71,
+    "belly": 0.75,
     "weariness": 1.0,
-    "company": 0.19,
+    "company": 0.21,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.28
    },
    "feeling": {
-    "mood": 0.01,
-    "energy": -0.59
+    "mood": -0.05,
+    "energy": -0.54
    },
-   "thought": "my body is heavy and tired; the hunger will wait until something else moves first.",
+   "thought": "I am too tired to fly, so I sit on the ground and listen until the water stops throwing itself at the bank.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     5.7,
+     -2.5
     ],
     "said": {
-     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
-     "t": 1796040627.1
+     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
+     "t": 1796043552.6
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     987.47,
+     -0.32
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796043357.1,
+  "now": 1796043657.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2790,8 +2790,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.05029841043864669,
-    "energy": -0.5560275321916932
+    "mood": -0.0352532124937984,
+    "energy": -0.5187527228616176
    },
    "interests": {},
    "threads": [
