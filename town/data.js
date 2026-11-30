@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T00:40:51-05:00",
+ "asOf": "2026-11-30T00:45:52-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T00:40:50-05:00",
+   "iso": "2026-11-30T00:45:52-05:00",
    "hour": 0,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "the middle of the night",
    "sun": -59.4,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -24.0,
+    8.0
    ],
-   "heading": 70.7,
-   "place": "burrow",
+   "heading": -71.6,
+   "place": "creek",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.08,
+    "belly": 0.12,
     "weariness": 0.88,
-    "company": 0.52,
+    "company": 0.6,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.08,
-    "energy": -0.6
+    "mood": 0.1,
+    "energy": -0.78
    },
-   "thought": "To find the ground under my own feet without waiting for someone else to speak.",
+   "thought": "the marble feels too heavy with the night's quiet; I need Mabel's voice or Pip to stand on my legs again.",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -693,8 +693,8 @@ export default {
     "id": "o7-1007",
     "name": "a marble with a twist of green",
     "pos": [
-     14.810748185127371,
-     -7.927698292615544
+     -25.059334384330462,
+     8.756875122075469
     ],
     "state": "placed"
    },
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796017251.9,
+  "now": 1796017552.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.09088619948771723,
-    "energy": -0.5251131144039991
+    "mood": 0.08036197850642851,
+    "energy": -0.917449237033594
    },
    "interests": {},
    "threads": [
