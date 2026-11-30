@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T12:22:32-05:00",
+ "asOf": "2026-11-30T12:27:32-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T12:22:32-05:00",
+   "iso": "2026-11-30T12:27:32-05:00",
    "hour": 12,
-   "minute": 22,
+   "minute": 27,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 15.6,
+   "sun": 15.7,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,33 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -22.0,
+    47.0
    ],
-   "heading": 107.4,
-   "place": "burrow",
+   "heading": 2.9,
+   "place": "culvert",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.77,
-    "weariness": 0.3,
-    "company": 0.8,
+    "belly": 0.51,
+    "weariness": 0.34,
+    "company": 0.89,
     "itch": 1.0,
-    "nerves": 0.3,
-    "thirst": 0.67
+    "nerves": 0.2,
+    "thirst": 0.7
    },
    "feeling": {
-    "mood": 0.09,
-    "energy": -0.45
+    "mood": -0.11,
+    "energy": -0.15
    },
-   "thought": "",
+   "thought": "the lid feels like a tongue waiting to be heard",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a jar lid",
+    "a hand drum"
+   ],
    "area": "town"
   },
   "places": {
@@ -624,8 +627,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14,
-     24
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +638,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9,
-     13
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip is so happy to be here but oh wait I must check the nest first. Gilbert knows I am a busy fantail so don't mind my zooming around.\"",
@@ -646,8 +649,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +671,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +682,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -689,24 +692,6 @@ export default {
    }
   },
   "objects": [
-   {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     -22.471767216691642,
-     48.284861940285204
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o19-4553",
-    "name": "a hand drum",
-    "pos": [
-     -21.574040697851128,
-     47.63960878507679
-    ],
-    "state": "placed"
-   },
    {
     "id": "o21-4555",
     "name": "a backpack",
@@ -807,7 +792,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 36,
-  "now": 1796059352.2,
+  "now": 1796059652.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2790,8 +2775,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1507039014364534,
-    "energy": -0.2714499242772024
+    "mood": -0.07956368415872009,
+    "energy": -0.0872432158272892
    },
    "interests": {},
    "threads": [
