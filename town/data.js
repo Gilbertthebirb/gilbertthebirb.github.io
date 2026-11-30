@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-29T21:35:50-05:00",
+ "asOf": "2026-11-29T21:40:50-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-29T21:35:50-05:00",
+   "iso": "2026-11-29T21:40:50-05:00",
    "hour": 21,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -43.4,
+   "sun": -44.1,
    "date": "2026-11-29",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1000.0,
+    4.68
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": -8.7,
+   "place": "round_door",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.82,
+    "weariness": 0.74,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.95,
     "nerves": 0.0,
-    "thirst": 0.03
+    "thirst": 0.07
    },
    "feeling": {
-    "mood": -0.6,
-    "energy": -0.54
+    "mood": -0.51,
+    "energy": -0.5
    },
-   "thought": "the hunger is too loud; i need a sound that fits my beak",
+   "thought": "the dark is too heavy here, I need to see what the clearing has to say",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm heading to the river, why were you watching me like that anyway?\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796006150.1,
+  "now": 1796006450.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5525129043595792,
-    "energy": -0.5009533413550296
+    "mood": -0.48790013569494944,
+    "energy": -0.48699730822113185
    },
    "interests": {},
    "threads": [
