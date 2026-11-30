@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T06:05:55-05:00",
+ "asOf": "2026-11-30T06:10:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T06:05:54-05:00",
+   "iso": "2026-11-30T06:10:54-05:00",
    "hour": 6,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -22.4,
+   "sun": -21.6,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,32 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -5.61,
-    1.87
+    16.0,
+    -9.0
    ],
-   "heading": 108.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "burrow",
+   "heading": 119.4,
+   "place": "shed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.39,
+    "belly": 0.43,
     "weariness": 1.0,
-    "company": 0.17,
+    "company": 0.25,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.61
+    "mood": 0.12,
+    "energy": -0.66
    },
-   "thought": "my legs feel heavy and the dark is too much alone; I need the safety of my own place where Mabel's voice can catch me again",
+   "thought": "I feel heavy and tired; I will let the darkness rest on me until my legs find words again",
    "said": null,
    "wants_sleep": true,
-   "carrying": [],
+   "carrying": [
+    "a cork"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Heavy ground? Maybe it's your weight again, Gilbert. Don't worry, I'm still right here watching everything.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh gosh, crack? Like a peanut or a door? Hey wait, did you see that shiny beetle over there? So cool! Did you know kiwis can't fly but they are…\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1011.85,
+     -5.08
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -22.471767216691642,
      48.284861940285204
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o17-3410",
-    "name": "a cork",
-    "pos": [
-     16.502883254113677,
-     -7.804808580257712
     ],
     "state": "placed"
    },
@@ -821,7 +814,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796036755.6,
+  "now": 1796037055.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2797,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.14194453753092498,
-    "energy": -0.5577826413571582
+    "mood": 0.12360279925649871,
+    "energy": -0.6549380618135694
    },
    "interests": {},
    "threads": [
