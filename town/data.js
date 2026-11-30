@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T01:45:52-05:00",
+ "asOf": "2026-11-30T01:50:52-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T01:45:52-05:00",
+   "iso": "2026-11-30T01:50:52-05:00",
    "hour": 1,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -57.1,
+   "sun": -56.7,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -60.6,
    "place": "burrow",
-   "doing": "watch",
+   "doing": "greet",
    "target": "pip",
    "asleep": false,
    "needs": {
-    "belly": 0.62,
+    "belly": 0.66,
     "weariness": 0.94,
-    "company": 0.25,
+    "company": 0.19,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.29
    },
    "feeling": {
-    "mood": 0.17,
-    "energy": -0.45
+    "mood": 0.03,
+    "energy": -0.6
    },
-   "thought": "the hunger is an edge I can still hold; pip is restful in me.",
+   "thought": "the silence is too heavy with the hunger in my beak",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You act as if you're rushing off while we both know you're just standing still staring at the ground.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -639,15 +639,15 @@ export default {
      -2.5
     ],
     "said": {
-     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
-     "t": 1796021137.8
+     "text": "Pip said to you: \"Hi! Did you eat your morning worm? I'm so excited about the blue sky today! Maybe we could fly later... oh wait, look at that red flower!\"",
+     "t": 1796021449.6
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1017.92,
-     10.27
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1007.64,
+     16.95
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796021152.7,
+  "now": 1796021452.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.17950455893101908,
-    "energy": -0.8787044125046806
+    "mood": 0.1696115730900165,
+    "energy": -0.4979527865377058
    },
    "interests": {},
    "threads": [
