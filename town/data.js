@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T05:25:55-05:00",
+ "asOf": "2026-11-30T05:30:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T05:25:54-05:00",
+   "iso": "2026-11-30T05:30:54-05:00",
    "hour": 5,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -28.5,
+   "sun": -27.7,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.06,
+    "belly": 0.1,
     "weariness": 1.0,
-    "company": 0.43,
+    "company": 0.51,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.1
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": 0.05,
-    "energy": -0.57
+    "mood": 0.03,
+    "energy": -0.84
    },
-   "thought": "my legs are tired but I need to know where the ground goes before I sleep",
+   "thought": "the ground holds me now; I am just Gilbert here",
    "said": null,
    "wants_sleep": true,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"You sounded very serious about the low night. I hope you didn't move anything while we were talking.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -821,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 34,
-  "now": 1796034355.1,
+  "now": 1796034655.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2804,8 +2804,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1077441182179282,
-    "energy": -0.579796780047565
+    "mood": -0.024389446974353204,
+    "energy": -0.9344757487668328
    },
    "interests": {},
    "threads": [
