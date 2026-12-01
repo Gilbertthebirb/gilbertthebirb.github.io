@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T03:16:12-05:00",
+ "asOf": "2026-12-01T03:21:12-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T03:16:12-05:00",
+   "iso": "2026-12-01T03:21:12-05:00",
    "hour": 3,
-   "minute": 16,
+   "minute": 21,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -47.5,
+   "sun": -46.9,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.08,
+    "weariness": 0.12,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.0
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": -0.59,
-    "energy": -0.58
+    "mood": -0.48,
+    "energy": -0.14
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the hunger needs an edge before I carry it",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36,
-     -12
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28,
-     26
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 38,
-  "now": 1796112972.2,
+  "now": 1796113272.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2828,8 +2828,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5873561276255327,
-    "energy": -0.6215757925158316
+    "mood": -0.4814469325529747,
+    "energy": -0.1416672271718725
    },
    "interests": {},
    "threads": [
@@ -2840,7 +2840,7 @@ export default {
    "lastResult": "",
    "wake": 39,
    "awakeSince": "",
-   "lastDream": "I put a brass button on my shelf so it will stay there. I work on being wound tight until Mabel and Pip run away."
+   "lastDream": "Pip's laughter looped off the shelf where Mabel's brass button slept. The silence felt smaller because he flew away too soon."
   }
  }
 };
