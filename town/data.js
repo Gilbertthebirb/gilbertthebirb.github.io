@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T15:14:53-05:00",
+ "asOf": "2026-12-01T15:19:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T15:14:52-05:00",
+   "iso": "2026-12-01T15:19:52-05:00",
    "hour": 15,
-   "minute": 14,
+   "minute": 19,
    "phase": "day",
    "words": "afternoon",
-   "sun": 8.3,
+   "sun": 7.9,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": "hold_hunger",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.42,
+    "weariness": 0.46,
     "company": 1.0,
-    "itch": 0.91,
+    "itch": 0.88,
     "nerves": 0.0,
-    "thirst": 0.24
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": -0.3,
-    "energy": -0.56
+    "mood": -0.48,
+    "energy": -0.57
    },
-   "thought": "I let the empty space in my beak teach me what it is like to be hungry here.",
+   "thought": "the silence is too big, I need the sound in my legs before the ground gets quiet again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 40,
-  "now": 1796156093.0,
+  "now": 1796156393.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.45255482124409446,
-    "energy": -0.5268152523769153
+    "mood": -0.44975014886829073,
+    "energy": -0.6013676965258193
    },
    "interests": {},
    "threads": [
