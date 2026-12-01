@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T17:55:59-05:00",
+ "asOf": "2026-12-01T18:00:59-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T17:55:58-05:00",
-   "hour": 17,
-   "minute": 55,
+   "iso": "2026-12-01T18:00:58-05:00",
+   "hour": 18,
+   "minute": 0,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -10.9,
+   "sun": -11.6,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "mist",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -81.6,
-   "place": "hearth",
-   "doing": "sit",
-   "target": "",
+   "heading": 131.2,
+   "place": "table",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.42,
+    "weariness": 0.46,
     "company": 1.0,
-    "itch": 0.9,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.26
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.41,
-    "energy": -0.12
+    "mood": -0.32,
+    "energy": -0.45
    },
-   "thought": "the dark is too loud with nothing to answer it yet",
+   "thought": "the silence here feels like it wants me quiet, so I move until my legs know where the ground is and make some noise instead",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 43,
-  "now": 1796165759.7,
+  "now": 1796166059.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5539668175060373,
-    "energy": -0.19410907119424145
+    "mood": -0.2877324975396382,
+    "energy": -0.47255984755205327
    },
    "interests": {},
    "threads": [
