@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T05:36:13-05:00",
+ "asOf": "2026-12-01T05:41:13-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T05:36:12-05:00",
+   "iso": "2026-12-01T05:41:12-05:00",
    "hour": 5,
-   "minute": 36,
+   "minute": 41,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -27.0,
+   "sun": -26.2,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -24.0,
     8.0
    ],
-   "heading": -71.6,
+   "heading": -138.0,
    "place": "creek",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.21,
+    "belly": 0.25,
     "weariness": 0.16,
-    "company": 1.0,
+    "company": 0.97,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.32
+    "thirst": 0.36
    },
    "feeling": {
-    "mood": 0.07,
-    "energy": 0.03
+    "mood": 0.16,
+    "energy": 0.22
    },
-   "thought": "i need to feel something real before i let hunger eat me whole",
+   "thought": "I want to listen to how it throws itself at the bank so I know where my legs can stand.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     6.64,
-     -7.63
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     19.73,
-     24.82
+     25.39,
+     25.63
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -639,8 +639,8 @@ export default {
      20.0
     ],
     "said": {
-     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
-     "t": 1796061212.2
+     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
+     "t": 1796121556.9
     }
    },
    "odile": {
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 38,
-  "now": 1796121373.7,
+  "now": 1796121673.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2828,8 +2828,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.29191738859564204,
-    "energy": 0.18892191630883906
+    "mood": 0.23189987118089644,
+    "energy": 0.09442395332233514
    },
    "interests": {},
    "threads": [
