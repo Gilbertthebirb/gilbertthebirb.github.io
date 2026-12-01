@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T19:56:17-05:00",
+ "asOf": "2026-11-30T20:01:17-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T19:56:16-05:00",
-   "hour": 19,
-   "minute": 56,
+   "iso": "2026-11-30T20:01:16-05:00",
+   "hour": 20,
+   "minute": 1,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.7,
+   "sun": -29.4,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -152.6,
+   "heading": -81.6,
    "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
-    "company": 0.91,
-    "itch": 1.0,
+    "weariness": 0.82,
+    "company": 0.99,
+    "itch": 0.97,
     "nerves": 0.0,
-    "thirst": 0.26
+    "thirst": 0.29
    },
    "feeling": {
-    "mood": -0.61,
-    "energy": -0.53
+    "mood": -0.54,
+    "energy": -0.39
    },
-   "thought": "I want to find where I have been so I know where to go next",
+   "thought": "hunger needs an edge; fire makes me feel something else is happening",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     1006.3,
+     3.23
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 37,
-  "now": 1796086577.7,
+  "now": 1796086877.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.6174671386602238,
-    "energy": -0.5159416612525135
+    "mood": -0.5418816057933928,
+    "energy": -0.40753980359848174
    },
    "interests": {},
    "threads": [
