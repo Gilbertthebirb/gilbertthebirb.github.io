@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T06:16:14-05:00",
+ "asOf": "2026-12-01T06:21:14-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T06:16:14-05:00",
+   "iso": "2026-12-01T06:21:14-05:00",
    "hour": 6,
-   "minute": 16,
+   "minute": 21,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -20.9,
+   "sun": -20.2,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    16.0,
+    -9.0
    ],
-   "heading": -71.6,
-   "place": "creek",
-   "doing": null,
-   "target": null,
+   "heading": 113.0,
+   "place": "shed",
+   "doing": "tinker",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.35,
-    "company": 0.57,
+    "belly": 0.28,
+    "weariness": 0.38,
+    "company": 0.65,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.22
+    "thirst": 0.25
    },
    "feeling": {
-    "mood": 0.36,
-    "energy": -0.18
+    "mood": 0.34,
+    "energy": -0.1
    },
-   "thought": "I am tired and want company.",
+   "thought": "I am tired and the workbench feels right, better than the quiet dark where no one answered",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     31.24,
+     -11.29
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     6.06,
-     -0.8
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1004.67,
-     21.99
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -798,9 +798,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": false,
+  "bench": true,
   "session": 38,
-  "now": 1796123774.1,
+  "now": 1796124074.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2784,7 +2784,7 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-hole/",
-    "note": "fixed digging interaction and added mabel voice response"
+    "note": "Gilbert drops his long beak into the hole to listen for what waits underneath, with a low drum thump"
    },
    "gilbert-leaves-sound": {
     "title": "gilbert leaves sound",
@@ -2821,8 +2821,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4679639627049317,
-    "energy": -0.12104137984736699
+    "mood": 0.3674920857119419,
+    "energy": -0.05554974912355451
    },
    "interests": {},
    "threads": [
