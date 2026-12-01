@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T11:40:53-05:00",
+ "asOf": "2026-12-01T11:45:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T11:40:52-05:00",
+   "iso": "2026-12-01T11:45:52-05:00",
    "hour": 11,
-   "minute": 40,
+   "minute": 45,
    "phase": "day",
    "words": "morning",
-   "sun": 14.4,
+   "sun": 14.6,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "clear",
   "bird": {
    "pos": [
     -1002.88,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.2,
+    "weariness": 0.24,
     "company": 1.0,
-    "itch": 0.97,
-    "nerves": 0.1,
-    "thirst": 0.0
+    "itch": 0.94,
+    "nerves": 0.0,
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": -0.3,
-    "energy": -0.29
+    "mood": -0.37,
+    "energy": -0.36
    },
-   "thought": "I am hungry and alone; I need the sound of your voice to know where to stand",
+   "thought": "the hunger is too quiet to eat yet; i just need the ground under my feet again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     994.53,
-     23.29
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 39,
-  "now": 1796143253.6,
+  "now": 1796143553.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3749679923077135,
-    "energy": -0.4150154093840542
+    "mood": -0.49914829175452646,
+    "energy": -0.45070068915542466
    },
    "interests": {},
    "threads": [
