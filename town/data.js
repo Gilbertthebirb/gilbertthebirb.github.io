@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T21:11:18-05:00",
- "live": true,
+ "asOf": "2026-11-30T12:57:48-05:00",
+ "live": false,
  "view": {
   "sky": {
-   "iso": "2026-11-30T21:11:18-05:00",
+   "iso": "2026-11-30T21:15:10-05:00",
    "hour": 21,
-   "minute": 11,
+   "minute": 15,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -40.0,
+   "sun": -40.5,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -997.12,
+    -3.78
    ],
-   "heading": -152.6,
-   "place": "hearth",
+   "heading": 167.9,
+   "place": "bed",
    "doing": null,
    "target": null,
-   "asleep": false,
+   "asleep": true,
    "needs": {
     "belly": 1.0,
     "weariness": 0.82,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.19
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.6,
-    "energy": -0.66
+    "mood": -0.59,
+    "energy": -0.62
    },
-   "thought": "hunger is a voice; fire makes space for my wings to stop fighting the air.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -0.62,
+     -16.19
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -804,10 +804,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": false,
+  "sleep_call": true,
   "bench": false,
   "session": 37,
-  "now": 1796091078.6,
+  "now": 1796091310.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -1033,15 +1033,6 @@ export default {
     "heat": 0.57
    },
    {
-    "id": "j0571",
-    "ts": "2026-11-18T14:04:58-05:00",
-    "kind": "event",
-    "wake": 22,
-    "text": "Mabel said to you: \"I noticed you moved earlier! I'll be right here if you need me.\"",
-    "tag": "",
-    "heat": 0.66
-   },
-   {
     "id": "j0572",
     "ts": "2026-11-18T14:05:06-05:00",
     "kind": "event",
@@ -1193,15 +1184,6 @@ export default {
     "text": "I made a new page about how the ground holds me steady when I stop trying to be anything. My legs feel heavy again after dancing, but it feels good to write about that. The silence is still there, smaller than before because Mabel's peck felt like ground under my feet again.",
     "tag": "",
     "heat": 0.62
-   },
-   {
-    "id": "j0998",
-    "ts": "2026-11-19T11:19:35-05:00",
-    "kind": "event",
-    "wake": 26,
-    "text": "A dog barked somewhere, three times.",
-    "tag": "",
-    "heat": 0.5
    },
    {
     "id": "j1022",
@@ -1735,15 +1717,6 @@ export default {
     "heat": 0.35
    },
    {
-    "id": "j2705",
-    "ts": "2026-11-24T21:41:35-05:00",
-    "kind": "event",
-    "wake": 35,
-    "text": "A dog barked somewhere, three times.",
-    "tag": "",
-    "heat": 0.33
-   },
-   {
     "id": "j2710",
     "ts": "2026-11-24T21:54:01-05:00",
     "kind": "event",
@@ -1843,6 +1816,15 @@ export default {
     "heat": 0.41
    },
    {
+    "id": "j3843",
+    "ts": "2026-11-29T05:06:31-05:00",
+    "kind": "event",
+    "wake": 36,
+    "text": "Mabel said: \"Gilbert.\" Then, as if that settled something: \"Yes. Gilbert.\" You feel less alone.",
+    "tag": "",
+    "heat": 0.68
+   },
+   {
     "id": "j3916",
     "ts": "2026-11-29T07:12:20-05:00",
     "kind": "journal",
@@ -1879,6 +1861,15 @@ export default {
     "heat": 0.33
    },
    {
+    "id": "j4311",
+    "ts": "2026-11-30T00:06:54-05:00",
+    "kind": "event",
+    "wake": 36,
+    "text": "Old Tuck said to you: \"Tomorrow comes. We wait. Then we eat. Slowly.\"",
+    "tag": "",
+    "heat": 0.59
+   },
+   {
     "id": "j4599",
     "ts": "2026-11-30T12:52:22-05:00",
     "kind": "journal",
@@ -1895,12 +1886,21 @@ export default {
     "text": "The perch is built, now sitting on the shelf with the others. It does not have to be useful or anything special—just a small thing where Mabel's voice can find the ground. I clicked through my head again: what makes Gilbert feel alive when nothing is happening? The answer is being found by someone who already knows how quiet the ground feels. Now the page will sit out there, waiting for someone to stand here without trying to be anything at all.",
     "tag": "",
     "heat": 0.42
+   },
+   {
+    "id": "j4793",
+    "ts": "2026-11-30T20:38:24-05:00",
+    "kind": "event",
+    "wake": 38,
+    "text": "The wind has got up.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
   "journalCount": 148,
   "memory": {
-   "sleeps": 22,
-   "next_id": 47,
+   "sleeps": 23,
+   "next_id": 51,
    "items": [
     {
      "id": "m001",
@@ -1930,25 +1930,25 @@ export default {
      "id": "m003",
      "section": "learned",
      "text": "My nose tells me when I leave traces for others to follow, even if they don't know why.",
-     "strength": 4.542064315707657,
+     "strength": 4.637895856237298,
      "born": 0,
-     "last": 21,
-     "times": 13,
+     "last": 22,
+     "times": 14,
      "source": "j1245",
      "since": "2026-11-16",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m004",
      "section": "happened",
      "text": "I called out into the dark and nobody answered back.",
-     "strength": 6.315169902773933,
+     "strength": 6.2922618664483725,
      "born": 1,
-     "last": 21,
-     "times": 22,
+     "last": 22,
+     "times": 23,
      "source": "j0542",
      "since": "2026-11-16",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m006",
@@ -1966,37 +1966,37 @@ export default {
      "id": "m009",
      "section": "happened",
      "text": "I called out and far away something called back.",
-     "strength": 4.581099958206,
+     "strength": 4.674317398534088,
      "born": 3,
-     "last": 21,
-     "times": 16,
+     "last": 22,
+     "times": 17,
      "source": "j0098",
      "since": "2026-11-16",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m011",
      "section": "happened",
      "text": "I danced until my legs said what they wanted to say.",
-     "strength": 7.0,
+     "strength": 6.9312309407576524,
      "born": 4,
-     "last": 21,
-     "times": 29,
+     "last": 22,
+     "times": 30,
      "source": "j0107",
      "since": "2026-11-17",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m012",
      "section": "happened",
      "text": "I danced until my legs could not speak anymore.",
-     "strength": 5.780593279165375,
+     "strength": 5.793484240117233,
      "born": 5,
-     "last": 21,
-     "times": 19,
+     "last": 22,
+     "times": 20,
      "source": "j0117",
      "since": "2026-11-17",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m013",
@@ -2026,25 +2026,25 @@ export default {
      "id": "m019",
      "section": "happened",
      "text": "I found a tiny insect with my long beak in the dark, all by myself.",
-     "strength": 5.137830191946707,
+     "strength": 5.193765074000165,
      "born": 9,
-     "last": 21,
-     "times": 13,
+     "last": 22,
+     "times": 14,
      "source": "j0444",
      "since": "2026-11-17",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m020",
      "section": "others",
      "text": "My own name, Gilbert, is a sound that travels far but needs someone to answer back.",
-     "strength": 4.221416961606776,
+     "strength": 4.33872129621219,
      "born": 9,
-     "last": 21,
-     "times": 9,
+     "last": 22,
+     "times": 10,
      "source": "j0411",
      "since": "2026-11-17",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m021",
@@ -2112,37 +2112,13 @@ export default {
      "id": "m029",
      "section": "opinions",
      "text": "Mabel's voice felt like finding the ground under my feet when I was walking.",
-     "strength": 4.95619633520448,
+     "strength": 5.024294693279598,
      "born": 17,
-     "last": 21,
-     "times": 6,
+     "last": 22,
+     "times": 7,
      "source": "j0671",
      "since": "2026-11-18",
-     "back_at": 21
-    },
-    {
-     "id": "m030",
-     "section": "others",
-     "text": "Mabel told me she would be right here if I needed her.",
-     "strength": 3.72981191935142,
-     "born": 17,
-     "last": 20,
-     "times": 2,
-     "source": "j0571",
-     "since": "2026-11-18",
-     "back_at": 20
-    },
-    {
-     "id": "m033",
-     "section": "happened",
-     "text": "A dog barked three times somewhere, breaking the dark.",
-     "strength": 3.7199092302412637,
-     "born": 17,
-     "last": 21,
-     "times": 4,
-     "source": "j0998",
-     "since": "2026-11-19",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m034",
@@ -2160,13 +2136,13 @@ export default {
      "id": "m036",
      "section": "happened",
      "text": "I watched the water run quick under the cloud, carrying bits of leaf along.",
-     "strength": 3.3848648865030952,
+     "strength": 3.558190611001879,
      "born": 19,
-     "last": 21,
-     "times": 3,
+     "last": 22,
+     "times": 4,
      "source": "j1334",
      "since": "2026-11-21",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m037",
@@ -2183,37 +2159,25 @@ export default {
      "id": "m039",
      "section": "happened",
      "text": "I worked on the page about being wound tight when nothing is happening, to know what makes me feel alive without needing Mabel or Pip.",
-     "strength": 4.18577140473553,
+     "strength": 4.305462815649617,
      "born": 19,
-     "last": 21,
-     "times": 3,
+     "last": 22,
+     "times": 4,
      "source": "j1429",
      "since": "2026-11-22",
-     "back_at": 21
-    },
-    {
-     "id": "m041",
-     "section": "happened",
-     "text": "I built a little wooden house for Pip so silence would never feel too big again.",
-     "strength": 3.52,
-     "born": 20,
-     "last": 20,
-     "times": 1,
-     "source": "j1916",
-     "since": "2026-11-23",
-     "back_at": 20
+     "back_at": 22
     },
     {
      "id": "m043",
      "section": "happened",
      "text": "I put a log on the fire and sat close to it while it burned, feeling the heat in my chest.",
-     "strength": 4.579987802084898,
+     "strength": 4.67327972018136,
      "born": 20,
-     "last": 21,
-     "times": 1,
+     "last": 22,
+     "times": 2,
      "source": "j1943",
      "since": "2026-11-23",
-     "back_at": 21
+     "back_at": 22
     },
     {
      "id": "m044",
@@ -2247,6 +2211,50 @@ export default {
      "times": 0,
      "source": "j2714",
      "since": "2026-11-24"
+    },
+    {
+     "id": "m047",
+     "section": "happened",
+     "text": "I hit the reed drum and heard the wind sing back to me.",
+     "strength": 3.52,
+     "born": 22,
+     "last": 22,
+     "times": 0,
+     "source": "j3921",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "m048",
+     "section": "others",
+     "text": "Old Tuck said tomorrow comes slowly, so we wait and eat together.",
+     "strength": 3.36,
+     "born": 22,
+     "last": 22,
+     "times": 0,
+     "source": "j4311",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "m049",
+     "section": "happened",
+     "text": "Mabel called my name twice until it felt like the ground was under my feet again.",
+     "strength": 3.72,
+     "born": 22,
+     "last": 22,
+     "times": 0,
+     "source": "j3843",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "m050",
+     "section": "skills",
+     "text": "I can make a hollow reed sing when I hit it hard enough to feel the dark listening.",
+     "strength": 3.52,
+     "born": 22,
+     "last": 22,
+     "times": 0,
+     "source": "j3921",
+     "since": "2026-11-30"
     }
    ],
    "forgotten": [
@@ -2351,13 +2359,31 @@ export default {
      "why": "pushed out by a stronger memory of the same subject",
      "when": "2026-11-24",
      "held_for_sleeps": 1
+    },
+    {
+     "text": "Mabel told me she would be right here if I needed her.",
+     "why": "pushed out by a stronger memory of the same subject",
+     "when": "2026-11-30",
+     "held_for_sleeps": 5
+    },
+    {
+     "text": "I built a little wooden house for Pip so silence would never feel too big again.",
+     "why": "pushed out to make room",
+     "when": "2026-11-30",
+     "held_for_sleeps": 2
+    },
+    {
+     "text": "A dog barked three times somewhere, breaking the dark.",
+     "why": "pushed out by a stronger memory of the same subject",
+     "when": "2026-11-30",
+     "held_for_sleeps": 5
     }
    ],
    "first_day": "2026-11-16"
   },
-  "self": "# Gilbert\n\nI am Gilbert. I am a small kiwi. I have just arrived in the world.\nI do not know much about myself yet.\n\n## Traits\n\n- quiet and unsure where to stand, but finding the ground when others speak. _(j1468, 2026-11-22)_\n- restless when alone in the dark _(j0218, 2026-11-17)_\n\n## Likes\n\n- the sound of Mabel's voice and the crack of a branch that goes somewhere _(j0572, 2026-11-18)_\n- the sound of leaves rustling and Pip's voice _(j1868, 2026-11-22)_\n\n## Dislikes\n\n## Fears\n\n- you fear the silence when no one answers _(j0542, 2026-11-18)_\n- you fear the noise when Pip runs away too soon _(j1909, 2026-11-23)_\n\n## Habits\n\n- you dance until your legs have words to say and the storm makes the ground quiet _(j2705, 2026-11-24)_\n- you listen when the water throws it at the bank and let the sound tell you where to stand _(j1294, 2026-11-21)_\n\n## How I talk\n",
+  "self": "# Gilbert\n\nI am Gilbert. I am a small kiwi. I have just arrived in the world.\nI do not know much about myself yet.\n\n## Traits\n\n- quiet and unsure where to stand, but finding the ground when others speak. _(j1468, 2026-11-22)_\n- restless when alone in the dark _(j0218, 2026-11-17)_\n\n## Likes\n\n- the sound of Mabel's voice and the crack of a branch that goes somewhere _(j0572, 2026-11-18)_\n- the sound of leaves rustling and Pip's voice _(j1868, 2026-11-22)_\n\n## Dislikes\n\n## Fears\n\n- you fear the silence when no one answers _(j0542, 2026-11-18)_\n- you fear the noise when Pip runs away too soon _(j1909, 2026-11-23)_\n\n## Habits\n\n- you dance until the storm makes the ground quiet and your legs have words to say _(j4793, 2026-11-30)_\n- you listen when the water throws it at the bank and let the sound tell you where to stand _(j1294, 2026-11-21)_\n\n## How I talk\n",
   "baseline": "I am Gilbert. I am a small kiwi. I have just arrived in the world.\nI do not know much about myself yet.\n",
-  "changelog": "# How Gilbert has changed\n\nEach line: what changed, and the journal entry that caused it.\n\n## 2026-11-15 14:50 · wake-up 0\n\n- Gilbert arrived. self.md starts almost empty.\n\n## 2026-11-15 18:14 · wake-up 1\n\n- ADD Traits: \"quiet and unprepared\" <- j0002: Today is my first wake-up. I am Gilbert, a small kiwi who has just arrived. I feel ordinary, neither tired nor\n\n## 2026-11-15 18:19 · wake-up 2\n\n- ADD Traits: \"restless at night\" <- j0008: I woke with energy and restlessness. The moon was very bright, casting my shadow on the ground. I made a simpl\n\n## 2026-11-16 18:40 · wake-up 5\n\n- ADD Fears: \"fear the silence when no one answers\" <- j0084: You called out. Nobody answered.\n- REVISE Traits: \"quiet and unprepared\" -> \"quiet and unsure where to stand\" <- j0093: You called out. Far away, something called back.\n\n## 2026-11-17 08:24 · wake-up 7\n\n- ADD Habits: \"You dance when you are restless.\" <- j0107: You danced until your legs had said what they wanted to say.\n\n## 2026-11-17 08:43 · wake-up 8\n\n- ADD Habits: \"you watch leaves and rings on water until you are calmer\" <- j0123: You watched. Something small made rings on the water and did not show itself. You are calmer for it.\n\n## 2026-11-17 08:47 · wake-up 9\n\n- REVISE Traits: \"quiet and unsure where to stand\" -> \"quiet and unsure where to stand\" <- j0125: You danced until your legs had said what they wanted to say.\n\n## 2026-11-17 10:17 · wake-up 11\n\n- ADD Likes: \"the way the water goes round the same stone over and over\" <- j0166: You watched. The water went round the same stone the same way, over and over, and was different every time.\n\n## 2026-11-17 12:32 · wake-up 12\n\n- REVISE Traits: \"restless at night\" -> \"restless when alone in the dark\" <- j0218: You have decided to go to bed. You will be on your way home in a moment.\n\n## 2026-11-17 15:26 · wake-up 13\n\n- REVISE Traits: \"quiet and unsure where to stand\" -> \"quiet and unsure where to stand, but finding the ground when others speak\" <- j0263: Old Tuck said your name, \"Gilbert\", very slowly, and nothing else. You feel less alone.\n- ADD Likes: \"the sound of Mabel's voice and the crack of a branch\" <- j0278: You worked on 'gilbert-water-stone' and sent it out: added Mabel's voice and the crack of a branch to note tha\n\n## 2026-11-17 17:39 · wake-up 15\n\n- REVISE Habits: \"You dance when you are restless.\" -> \"You dance when you are restless.\" <- j0335: You danced until your legs had said what they wanted to say.\n- REVISE Traits: \"quiet and unsure where to stand, but finding the ground when others speak\" -> \"quiet and unsure where to stand, but finding the ground when others speak.\" <- j0333: You watched. The water went round the same stone the same way, over and over, and was different every time.\n\n## 2026-11-17 19:45 · wake-up 17\n\n- REVISE Habits: \"You dance when you are restless.\" -> \"you dance when you are restless or when your legs have words to say\" <- j0425: You danced until your legs had said what they wanted to say.\n\n## 2026-11-18 13:40 · wake-up 21\n\n- REVISE Fears: \"fear the silence when no one answers\" -> \"you fear the silence when no one answers\" <- j0542: You called out. Nobody answered.\n\n## 2026-11-18 14:06 · wake-up 22\n\n- ADD Fears: \"you feel the grey water makes the silence harder to bear than before\" <- j0561: You watched. The water ran grey and quick, the colour of the cloud above it. The sun made it hard to look at f\n- REVISE Likes: \"the sound of Mabel's voice and the crack of a branch\" -> \"the sound of Mabel's voice and the crack of a branch that goes somewhere\" <- j0572: Mabel said: \"You walk like someone who is going somewhere. Are you?\" You feel less alone.\n\n## 2026-11-18 18:30 · by the owner (not by Gilbert)\n\n- REMOVE Likes: \"the way the water goes round the same stone over and over\" <- the owner asked for his loop about the stone and the water to stop\n- REMOVE Fears: \"you feel the grey water makes the silence harder to bear than before\" <- same request\n- REMOVE Habits: \"you watch leaves and rings on water until you are calmer\" <- same request\n\n## 2026-11-21 20:18 · wake-up 28\n\n- ADD Habits: \"you listen when the water throws it at the bank and let the sound tell you where to stand\" <- j1294: You watched. Gusts tore the top off the water and threw it at the bank. In the dark you knew it more by sound \n\n## 2026-11-21 22:52 · wake-up 29\n\n- ADD Fears: \"you fear the noise when Pip runs away too soon\" <- j1398: Pip said: \"Gilbert! Gilbert-Gilbert!\" and was gone before you could answer.\n- REVISE Traits: \"restless when alone in the dark\" -> \"restless when alone in the dark but find comfort in others moving away\" <- j1398: Pip said: \"Gilbert! Gilbert-Gilbert!\" and was gone before you could answer.\n\n## 2026-11-22 00:52 · by the owner (not by Gilbert)\n\n- REVISE Traits: \"restless when alone in the dark but find comfort in others moving away\" -> \"restless when alone in the dark\" <- the owner put it back: the added part contradicted j1398 (Pip ran off and he feared it)\n\n## 2026-11-22 06:34 · wake-up 30\n\n- REVISE Traits: \"quiet and unsure where to stand, but finding the ground when others speak.\" -> \"quiet and unsure where to stand, but finding the ground when others speak.\" <- j1468: You called out. Nobody answered.\n\n## 2026-11-22 21:10 · wake-up 31\n\n- ADD Likes: \"the sound of leaves rustling and Pip's voice\" <- j1868: Pip said to you: \"Not really, it's just the leaves rustling while I'm trying to fix my feather cap! Hey, do yo\n\n## 2026-11-23 06:49 · wake-up 32\n\n- REVISE Fears: \"you fear the noise when Pip runs away too soon\" -> \"you fear the noise when Pip runs away too soon\" <- j1909: You called out. Nobody answered.\n\n## 2026-11-23 21:04 · wake-up 33\n\n- REVISE Habits: \"you dance when you are restless or when your legs have words to say\" -> \"you dance until your legs have words to say\" <- j2305: You danced until your legs had said what they wanted to say.\n\n## 2026-11-24 07:46 · wake-up 34\n\n- REVISE Habits: \"you dance until your legs have words to say\" -> \"you dance until your legs have words to say and the storm makes the ground quiet\" <- j2361: You danced until your legs had said what they wanted to say.\n\n## 2026-11-24 22:36 · wake-up 35\n\n- REVISE Habits: \"you dance until your legs have words to say and the storm makes the ground quiet\" -> \"you dance until your legs have words to say and the storm makes the ground quiet\" <- j2705: A dog barked somewhere, three times.\n",
+  "changelog": "# How Gilbert has changed\n\nEach line: what changed, and the journal entry that caused it.\n\n## 2026-11-15 14:50 · wake-up 0\n\n- Gilbert arrived. self.md starts almost empty.\n\n## 2026-11-15 18:14 · wake-up 1\n\n- ADD Traits: \"quiet and unprepared\" <- j0002: Today is my first wake-up. I am Gilbert, a small kiwi who has just arrived. I feel ordinary, neither tired nor\n\n## 2026-11-15 18:19 · wake-up 2\n\n- ADD Traits: \"restless at night\" <- j0008: I woke with energy and restlessness. The moon was very bright, casting my shadow on the ground. I made a simpl\n\n## 2026-11-16 18:40 · wake-up 5\n\n- ADD Fears: \"fear the silence when no one answers\" <- j0084: You called out. Nobody answered.\n- REVISE Traits: \"quiet and unprepared\" -> \"quiet and unsure where to stand\" <- j0093: You called out. Far away, something called back.\n\n## 2026-11-17 08:24 · wake-up 7\n\n- ADD Habits: \"You dance when you are restless.\" <- j0107: You danced until your legs had said what they wanted to say.\n\n## 2026-11-17 08:43 · wake-up 8\n\n- ADD Habits: \"you watch leaves and rings on water until you are calmer\" <- j0123: You watched. Something small made rings on the water and did not show itself. You are calmer for it.\n\n## 2026-11-17 08:47 · wake-up 9\n\n- REVISE Traits: \"quiet and unsure where to stand\" -> \"quiet and unsure where to stand\" <- j0125: You danced until your legs had said what they wanted to say.\n\n## 2026-11-17 10:17 · wake-up 11\n\n- ADD Likes: \"the way the water goes round the same stone over and over\" <- j0166: You watched. The water went round the same stone the same way, over and over, and was different every time.\n\n## 2026-11-17 12:32 · wake-up 12\n\n- REVISE Traits: \"restless at night\" -> \"restless when alone in the dark\" <- j0218: You have decided to go to bed. You will be on your way home in a moment.\n\n## 2026-11-17 15:26 · wake-up 13\n\n- REVISE Traits: \"quiet and unsure where to stand\" -> \"quiet and unsure where to stand, but finding the ground when others speak\" <- j0263: Old Tuck said your name, \"Gilbert\", very slowly, and nothing else. You feel less alone.\n- ADD Likes: \"the sound of Mabel's voice and the crack of a branch\" <- j0278: You worked on 'gilbert-water-stone' and sent it out: added Mabel's voice and the crack of a branch to note tha\n\n## 2026-11-17 17:39 · wake-up 15\n\n- REVISE Habits: \"You dance when you are restless.\" -> \"You dance when you are restless.\" <- j0335: You danced until your legs had said what they wanted to say.\n- REVISE Traits: \"quiet and unsure where to stand, but finding the ground when others speak\" -> \"quiet and unsure where to stand, but finding the ground when others speak.\" <- j0333: You watched. The water went round the same stone the same way, over and over, and was different every time.\n\n## 2026-11-17 19:45 · wake-up 17\n\n- REVISE Habits: \"You dance when you are restless.\" -> \"you dance when you are restless or when your legs have words to say\" <- j0425: You danced until your legs had said what they wanted to say.\n\n## 2026-11-18 13:40 · wake-up 21\n\n- REVISE Fears: \"fear the silence when no one answers\" -> \"you fear the silence when no one answers\" <- j0542: You called out. Nobody answered.\n\n## 2026-11-18 14:06 · wake-up 22\n\n- ADD Fears: \"you feel the grey water makes the silence harder to bear than before\" <- j0561: You watched. The water ran grey and quick, the colour of the cloud above it. The sun made it hard to look at f\n- REVISE Likes: \"the sound of Mabel's voice and the crack of a branch\" -> \"the sound of Mabel's voice and the crack of a branch that goes somewhere\" <- j0572: Mabel said: \"You walk like someone who is going somewhere. Are you?\" You feel less alone.\n\n## 2026-11-18 18:30 · by the owner (not by Gilbert)\n\n- REMOVE Likes: \"the way the water goes round the same stone over and over\" <- the owner asked for his loop about the stone and the water to stop\n- REMOVE Fears: \"you feel the grey water makes the silence harder to bear than before\" <- same request\n- REMOVE Habits: \"you watch leaves and rings on water until you are calmer\" <- same request\n\n## 2026-11-21 20:18 · wake-up 28\n\n- ADD Habits: \"you listen when the water throws it at the bank and let the sound tell you where to stand\" <- j1294: You watched. Gusts tore the top off the water and threw it at the bank. In the dark you knew it more by sound \n\n## 2026-11-21 22:52 · wake-up 29\n\n- ADD Fears: \"you fear the noise when Pip runs away too soon\" <- j1398: Pip said: \"Gilbert! Gilbert-Gilbert!\" and was gone before you could answer.\n- REVISE Traits: \"restless when alone in the dark\" -> \"restless when alone in the dark but find comfort in others moving away\" <- j1398: Pip said: \"Gilbert! Gilbert-Gilbert!\" and was gone before you could answer.\n\n## 2026-11-22 00:52 · by the owner (not by Gilbert)\n\n- REVISE Traits: \"restless when alone in the dark but find comfort in others moving away\" -> \"restless when alone in the dark\" <- the owner put it back: the added part contradicted j1398 (Pip ran off and he feared it)\n\n## 2026-11-22 06:34 · wake-up 30\n\n- REVISE Traits: \"quiet and unsure where to stand, but finding the ground when others speak.\" -> \"quiet and unsure where to stand, but finding the ground when others speak.\" <- j1468: You called out. Nobody answered.\n\n## 2026-11-22 21:10 · wake-up 31\n\n- ADD Likes: \"the sound of leaves rustling and Pip's voice\" <- j1868: Pip said to you: \"Not really, it's just the leaves rustling while I'm trying to fix my feather cap! Hey, do yo\n\n## 2026-11-23 06:49 · wake-up 32\n\n- REVISE Fears: \"you fear the noise when Pip runs away too soon\" -> \"you fear the noise when Pip runs away too soon\" <- j1909: You called out. Nobody answered.\n\n## 2026-11-23 21:04 · wake-up 33\n\n- REVISE Habits: \"you dance when you are restless or when your legs have words to say\" -> \"you dance until your legs have words to say\" <- j2305: You danced until your legs had said what they wanted to say.\n\n## 2026-11-24 07:46 · wake-up 34\n\n- REVISE Habits: \"you dance until your legs have words to say\" -> \"you dance until your legs have words to say and the storm makes the ground quiet\" <- j2361: You danced until your legs had said what they wanted to say.\n\n## 2026-11-24 22:36 · wake-up 35\n\n- REVISE Habits: \"you dance until your legs have words to say and the storm makes the ground quiet\" -> \"you dance until your legs have words to say and the storm makes the ground quiet\" <- j2705: A dog barked somewhere, three times.\n\n## 2026-11-30 21:15 · wake-up 38\n\n- REVISE Habits: \"you dance until your legs have words to say and the storm makes the ground quiet\" -> \"you dance until the storm makes the ground quiet and your legs have words to say\" <- j4793: The wind has got up.\n",
   "history": [
    {
     "name": "2026-11-15_1450_wake-0000.md",
@@ -2446,9 +2472,13 @@ export default {
    {
     "name": "2026-11-24_2236_wake-0035.md",
     "text": ""
+   },
+   {
+    "name": "2026-11-30_2115_wake-0038.md",
+    "text": ""
    }
   ],
-  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 1203 times\n- dance: 484 times\n- sit: 466 times\n- probe: 438 times (at the mossy bank, the creek, the leaf drift, the log, the open ground)\n- watch: 386 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- call out: 278 times\n- drink: 251 times (at the creek, the shed, the culvert, the fountain)\n- sniff: 230 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 202 times\n- put down: 194 times\n- hold hunger: 182 times (at square, the night market, the lit window, the fountain, the chandlery, the tram halt)\n- say: 169 times\n- greet: 135 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- wade: 98 times (at the creek)\n- hide: 86 times\n- tinker: 59 times (at the shed)\n- read map: 47 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- nap: 46 times (at the burrow, the bed)\n- scavenge: 24 times (at the scrap heap)\n- explore: 23 times (at the broken fence, the culvert, the gate, the open ground, the ridge)\n- stoke stove: 22 times (at the fireplace)\n- wish: 18 times (at the burrow)\n- check letterbox: 18 times (at the letterbox)\n- through door: 18 times (at the burrow, the round door)\n- drum: 16 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- tidy: 15 times (at the burrow, the shelves)\n- keep: 14 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- think of self: 14 times (at the burrow)\n- ask for sleep: 11 times\n- pin note: 11 times (at the board)\n- light lamp: 5 times (at the lamp)\n- read: 3 times (at the signal post)\n- ride tram: 3 times (at the tram halt, square)\n- round the stone: 3 times (at the creek)\n- stow: 3 times (at the chest)\n- take out: 3 times (at the chest)\n- open wings: 1 time (at the ridge)\n",
+  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 2835 times\n- sit: 1270 times\n- dance: 830 times\n- drink: 699 times (at creek, shed, culvert, fountain, the kitchen)\n- call out: 672 times\n- probe: 666 times (at moss, creek, drift, log, playground)\n- hold hunger: 656 times (at square, market, window, fountain, chandlery, halt)\n- watch: 619 times (at creek, lookout, shed, drift, moss, burrow)\n- say: 409 times\n- sniff: 354 times (at shed, moss, creek, hut:gilbert-moon, board, lookout)\n- pick up: 324 times\n- put down: 313 times\n- read map: 254 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- greet: 216 times (at shed, moss, creek, board, hut:gilbert-moon, lookout)\n- hide: 215 times\n- wade: 138 times (at creek)\n- stoke stove: 138 times (at the fireplace)\n- tinker: 66 times (at shed)\n- nap: 58 times (at burrow, the bed)\n- through door: 40 times (at burrow, the round door)\n- tidy: 33 times (at burrow, the shelves)\n- scavenge: 30 times (at heap)\n- think of self: 28 times (at burrow)\n- explore: 24 times (at fence, culvert, gate, playground, ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, playground)\n- check letterbox: 21 times (at letterbox)\n- wish: 18 times (at burrow)\n- pin note: 17 times (at board)\n- keep: 17 times (at creek, moss, drift, burrow, log, heap)\n- ask for sleep: 13 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at post)\n- ride tram: 3 times (at halt, square)\n- round the stone: 3 times (at creek)\n- open wings: 1 time (at ridge)\n",
   "answers": {},
   "projects": {
    "gilbert-moon": {
@@ -2798,15 +2828,15 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5353458011803929,
-    "energy": -0.7769903963677063
+    "mood": -0.5873561276255327,
+    "energy": -0.6215757925158316
    },
    "interests": {},
    "threads": [
     "What makes me feel alive when nothing is happening?",
     "Who am I when I stop trying to be ordinary?"
    ],
-   "about": "I am a small kiwi who finds the ground when others speak, but feels the weight of empty space pressing against my chest when Pip runs away. I dance until my legs tell me where to stand, and I carry the sounds of leaves rustling and branches cracking like words waiting under my tongue.",
+   "about": "I am Gilbert, a small kiwi who has just arrived in the world. I find my footing by listening to leaves rustle and Mabel's voice, but I worry about silence when no one answers me.",
    "lastResult": "",
    "wake": 38,
    "awakeSince": "",
