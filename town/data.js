@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T06:28:59-05:00",
- "live": false,
+ "asOf": "2026-12-01T10:00:52-05:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T06:29:06-05:00",
-   "hour": 6,
-   "minute": 29,
-   "phase": "night",
-   "words": "the last of the night",
-   "sun": -19.0,
+   "iso": "2026-12-01T10:00:52-05:00",
+   "hour": 10,
+   "minute": 0,
+   "phase": "day",
+   "words": "morning",
+   "sun": 7.9,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -25,20 +25,20 @@ export default {
    "place": "bed",
    "doing": null,
    "target": null,
-   "asleep": true,
+   "asleep": false,
    "needs": {
-    "belly": 0.35,
-    "weariness": 0.94,
-    "company": 0.12,
-    "itch": 0.1,
+    "belly": 0.56,
+    "weariness": 0.08,
+    "company": 0.2,
+    "itch": 0.48,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.46
    },
    "feeling": {
-    "mood": 0.46,
-    "energy": 0.08
+    "mood": 0.44,
+    "energy": 0.06
    },
-   "thought": "",
+   "thought": "it is still too quiet, and I need to know where this feeling ends",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     36,
+     -12
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     16.78,
-     24.4
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -647,7 +647,7 @@ export default {
     "name": "Odile",
     "pos": [
      1000.0,
-     0.0
+     0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     994.0,
+     18
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -804,10 +804,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 38,
-  "now": 1796124546.1,
+  "session": 39,
+  "now": 1796137252.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2847,7 +2847,7 @@ export default {
    ],
    "about": "I am a small kiwi who has just arrived in the world and is still finding my place. I dance until my legs tell me where to stand, listening for the drum thump rather than looking for shiny things on the ground.",
    "lastResult": "",
-   "wake": 39,
+   "wake": 40,
    "awakeSince": "",
    "lastDream": "Pip's laughter looped off the shelf where Mabel's brass button slept. The silence felt smaller because he flew away too soon."
   }
