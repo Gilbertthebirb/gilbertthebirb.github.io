@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T04:06:12-05:00",
+ "asOf": "2026-12-01T04:11:12-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T04:06:12-05:00",
+   "iso": "2026-12-01T04:11:12-05:00",
    "hour": 4,
-   "minute": 6,
+   "minute": 11,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -40.6,
+   "sun": -39.8,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.25,
+    "weariness": 0.16,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.07
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": -0.45,
-    "energy": -0.13
+    "mood": -0.54,
+    "energy": -0.06
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "The hunger feels like a hole in my chest. I will not just hold it; I will carry it with me to where the food is waiting, so I don't have to be still.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     8.87,
-     11.85
+     7.24,
+     4.75
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 38,
-  "now": 1796115972.8,
+  "now": 1796116272.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2828,8 +2828,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.38157077444196436,
-    "energy": -0.11128605022642046
+    "mood": -0.5767611597172154,
+    "energy": -0.08440395605672821
    },
    "interests": {},
    "threads": [
