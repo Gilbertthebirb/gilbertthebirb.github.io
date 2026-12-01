@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T04:41:13-05:00",
+ "asOf": "2026-12-01T04:46:13-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T04:41:12-05:00",
+   "iso": "2026-12-01T04:46:12-05:00",
    "hour": 4,
-   "minute": 41,
+   "minute": 46,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -35.4,
+   "sun": -34.6,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "mist",
   "bird": {
    "pos": [
     -1004.14,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.16,
+    "weariness": 0.19,
     "company": 1.0,
-    "itch": 0.98,
+    "itch": 0.97,
     "nerves": 0.0,
-    "thirst": 0.31
+    "thirst": 0.34
    },
    "feeling": {
-    "mood": -0.38,
-    "energy": -0.03
+    "mood": -0.33,
+    "energy": -0.15
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the darkness is too loud without her sound; I need to find the ground again before I fly away.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 38,
-  "now": 1796118073.2,
+  "now": 1796118373.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2828,8 +2828,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3598729324301825,
-    "energy": 0.003374035358298458
+    "mood": -0.38557587454540965,
+    "energy": -0.19609946032835754
    },
    "interests": {},
    "threads": [
