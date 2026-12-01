@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T12:15:54-05:00",
+ "asOf": "2026-12-01T12:20:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T12:15:54-05:00",
+   "iso": "2026-12-01T12:20:54-05:00",
    "hour": 12,
-   "minute": 15,
+   "minute": 20,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.4,
@@ -15,30 +15,30 @@ export default {
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "cloud",
   "bird": {
    "pos": [
-    -1003.51,
-    1.93
+    -1002.88,
+    3.15
    ],
    "heading": 27.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "kitchen",
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.21,
+    "weariness": 0.24,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.24
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": -0.43,
-    "energy": -0.39
+    "mood": -0.42,
+    "energy": -0.46
    },
-   "thought": "the hunger needs air",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 39,
-  "now": 1796145354.0,
+  "now": 1796145654.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.36821158698887396,
-    "energy": -0.4416920378586752
+    "mood": -0.4434687577531395,
+    "energy": -0.38993888350138595
    },
    "interests": {},
    "threads": [
