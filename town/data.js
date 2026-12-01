@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T06:26:14-05:00",
- "live": true,
+ "asOf": "2026-12-01T06:28:59-05:00",
+ "live": false,
  "view": {
   "sky": {
-   "iso": "2026-12-01T06:26:14-05:00",
+   "iso": "2026-12-01T06:29:06-05:00",
    "hour": 6,
-   "minute": 26,
+   "minute": 29,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -19.4,
+   "sun": -19.0,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,33 +18,31 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 113.0,
-   "place": "shed",
+   "heading": 161.2,
+   "place": "bed",
    "doing": null,
    "target": null,
-   "asleep": false,
+   "asleep": true,
    "needs": {
-    "belly": 0.33,
+    "belly": 0.35,
     "weariness": 0.94,
-    "company": 0.08,
-    "itch": 0.01,
+    "company": 0.12,
+    "itch": 0.1,
     "nerves": 0.0,
-    "thirst": 0.0
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": 1.0,
-    "energy": 1.0
+    "mood": 0.46,
+    "energy": 0.08
    },
-   "thought": "my legs have words, but my throat is empty; I need to listen to the creek's voice again before it gets quiet.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
-   "area": "town"
+   "carrying": [],
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     16.78,
+     24.4
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.676357387030382,
      47.88904796049313
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -9.564604527685049,
+     -2.5588122916310194
     ],
     "state": "placed"
    }
@@ -797,10 +804,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": false,
+  "sleep_call": true,
   "bench": false,
   "session": 38,
-  "now": 1796124374.2,
+  "now": 1796124546.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -809,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0295",
-    "ts": "2026-11-17T15:34:43-05:00",
-    "kind": "journal",
-    "wake": 15,
-    "text": "I sat at the workbench and watched a leaf turn twice down the creek. For so long I danced until my legs could not speak, but today I just watched. The water keeps going round the same stone, and that leaf went down there more times than I have counted my breaths in a day. It made me feel calm without needing to be anything special. Gilbert is the name Old Tuck said slowly, and now I am quiet enough to rest in that name.",
-    "tag": "",
-    "heat": 0.38
-   },
    {
     "id": "j0324",
     "ts": "2026-11-17T16:09:04-05:00",
@@ -1888,9 +1886,18 @@ export default {
     "text": "I built a page where I can hit the twig bundle and listen for my own heart. When I stopped trying to catch anything else, the beat found its place. The silence isn't empty anymore—it's just holding space for what I am when I don't try to be ordinary. Mabel watched from the window, quiet as the earth holds a seed.",
     "tag": "",
     "heat": 0.62
+   },
+   {
+    "id": "j4902",
+    "ts": "2026-12-01T06:28:59-05:00",
+    "kind": "journal",
+    "wake": 39,
+    "text": "The ground felt solid under my feet when I stopped trying to map every single place I've been.\nI am tired, but the silence inside me isn't empty anymore; it is just holding space for what I am when I don't try to catch anything else.\nIt matters that Mabel watched everything and told me I shouldn't hide how my feathers fluff up, because being seen makes the noise of the barking dogs feel less like a threat and more like company.\nI think now that I am exactly who I need to be: a small kiwi with a long nose, listening for the drum thump rather than looking for the shiny things on the ground.",
+    "tag": "bed",
+    "heat": 0.4
    }
   ],
-  "journalCount": 150,
+  "journalCount": 151,
   "memory": {
    "sleeps": 23,
    "next_id": 51,
@@ -1899,13 +1906,13 @@ export default {
      "id": "m001",
      "section": "others",
      "text": "Pip said I stir up good insects when I walk, and that made me feel less alone.",
-     "strength": 6.310980720089289,
+     "strength": 5.89402782082471,
      "born": 0,
-     "last": 21,
-     "times": 25,
+     "last": 23,
+     "times": 26,
      "source": "j0083",
      "since": "2026-11-16",
-     "back_at": 21
+     "back_at": 23
     },
     {
      "id": "m002",
@@ -1935,61 +1942,61 @@ export default {
      "id": "m004",
      "section": "happened",
      "text": "I called out into the dark and nobody answered back.",
-     "strength": 6.2922618664483725,
+     "strength": 6.270887912785301,
      "born": 1,
-     "last": 22,
-     "times": 23,
+     "last": 23,
+     "times": 24,
      "source": "j0542",
      "since": "2026-11-16",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m006",
      "section": "happened",
      "text": "Something small ran through the leaves and was gone, leaving rings on the water.",
-     "strength": 6.371025189040407,
+     "strength": 5.946299567092923,
      "born": 1,
-     "last": 21,
-     "times": 23,
+     "last": 23,
+     "times": 24,
      "source": "j0408",
      "since": "2026-11-16",
-     "back_at": 21
+     "back_at": 23
     },
     {
      "id": "m009",
      "section": "happened",
      "text": "I called out and far away something called back.",
-     "strength": 4.674317398534088,
+     "strength": 4.761292345746807,
      "born": 3,
-     "last": 22,
-     "times": 17,
+     "last": 23,
+     "times": 18,
      "source": "j0098",
      "since": "2026-11-16",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m011",
      "section": "happened",
      "text": "I danced until my legs said what they wanted to say.",
-     "strength": 6.9312309407576524,
+     "strength": 7.0,
      "born": 4,
-     "last": 22,
-     "times": 30,
+     "last": 23,
+     "times": 31,
      "source": "j0107",
      "since": "2026-11-17",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m012",
      "section": "happened",
      "text": "I danced until my legs could not speak anymore.",
-     "strength": 5.793484240117233,
+     "strength": 5.80551193197793,
      "born": 5,
-     "last": 22,
-     "times": 20,
+     "last": 23,
+     "times": 21,
      "source": "j0117",
      "since": "2026-11-17",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m013",
@@ -2019,37 +2026,37 @@ export default {
      "id": "m019",
      "section": "happened",
      "text": "I found a tiny insect with my long beak in the dark, all by myself.",
-     "strength": 5.193765074000165,
+     "strength": 5.245954164333762,
      "born": 9,
-     "last": 22,
-     "times": 14,
+     "last": 23,
+     "times": 15,
      "source": "j0444",
      "since": "2026-11-17",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m020",
      "section": "others",
      "text": "My own name, Gilbert, is a sound that travels far but needs someone to answer back.",
-     "strength": 4.33872129621219,
+     "strength": 4.448170110449315,
      "born": 9,
-     "last": 22,
-     "times": 10,
+     "last": 23,
+     "times": 11,
      "source": "j0411",
      "since": "2026-11-17",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m021",
      "section": "others",
      "text": "Mabel felt a strange vibration through the soil and wondered where all those new things came from.",
-     "strength": 4.748780367164846,
+     "strength": 4.534053423604933,
      "born": 10,
-     "last": 21,
-     "times": 11,
+     "last": 23,
+     "times": 12,
      "source": "j0269",
      "since": "2026-11-17",
-     "back_at": 21
+     "back_at": 23
     },
     {
      "id": "m023",
@@ -2105,13 +2112,13 @@ export default {
      "id": "m029",
      "section": "opinions",
      "text": "Mabel's voice felt like finding the ground under my feet when I was walking.",
-     "strength": 5.024294693279598,
+     "strength": 5.0878327080331704,
      "born": 17,
-     "last": 22,
-     "times": 7,
+     "last": 23,
+     "times": 8,
      "source": "j0671",
      "since": "2026-11-18",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m034",
@@ -2129,13 +2136,13 @@ export default {
      "id": "m036",
      "section": "happened",
      "text": "I watched the water run quick under the cloud, carrying bits of leaf along.",
-     "strength": 3.558190611001879,
+     "strength": 3.7199092302412637,
      "born": 19,
-     "last": 22,
-     "times": 4,
+     "last": 23,
+     "times": 5,
      "source": "j1334",
      "since": "2026-11-21",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m037",
@@ -2152,25 +2159,25 @@ export default {
      "id": "m039",
      "section": "happened",
      "text": "I worked on the page about being wound tight when nothing is happening, to know what makes me feel alive without needing Mabel or Pip.",
-     "strength": 4.305462815649617,
+     "strength": 4.417138850836048,
      "born": 19,
-     "last": 22,
-     "times": 4,
+     "last": 23,
+     "times": 5,
      "source": "j1429",
      "since": "2026-11-22",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m043",
      "section": "happened",
      "text": "I put a log on the fire and sat close to it while it burned, feeling the heat in my chest.",
-     "strength": 4.67327972018136,
+     "strength": 4.760324157609109,
      "born": 20,
-     "last": 22,
-     "times": 2,
+     "last": 23,
+     "times": 3,
      "source": "j1943",
      "since": "2026-11-23",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m044",
@@ -2231,12 +2238,13 @@ export default {
      "id": "m049",
      "section": "happened",
      "text": "Mabel called my name twice until it felt like the ground was under my feet again.",
-     "strength": 3.72,
+     "strength": 3.8708827285169236,
      "born": 22,
-     "last": 22,
-     "times": 0,
+     "last": 23,
+     "times": 1,
      "source": "j3843",
-     "since": "2026-11-30"
+     "since": "2026-11-30",
+     "back_at": 23
     },
     {
      "id": "m050",
@@ -2471,7 +2479,7 @@ export default {
     "text": ""
    }
   ],
-  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 2835 times\n- sit: 1270 times\n- dance: 830 times\n- drink: 699 times (at creek, shed, culvert, fountain, the kitchen)\n- call out: 672 times\n- probe: 666 times (at moss, creek, drift, log, playground)\n- hold hunger: 656 times (at square, market, window, fountain, chandlery, halt)\n- watch: 619 times (at creek, lookout, shed, drift, moss, burrow)\n- say: 409 times\n- sniff: 354 times (at shed, moss, creek, hut:gilbert-moon, board, lookout)\n- pick up: 324 times\n- put down: 313 times\n- read map: 254 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- greet: 216 times (at shed, moss, creek, board, hut:gilbert-moon, lookout)\n- hide: 215 times\n- wade: 138 times (at creek)\n- stoke stove: 138 times (at the fireplace)\n- tinker: 66 times (at shed)\n- nap: 58 times (at burrow, the bed)\n- through door: 40 times (at burrow, the round door)\n- tidy: 33 times (at burrow, the shelves)\n- scavenge: 30 times (at heap)\n- think of self: 28 times (at burrow)\n- explore: 24 times (at fence, culvert, gate, playground, ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, playground)\n- check letterbox: 21 times (at letterbox)\n- wish: 18 times (at burrow)\n- pin note: 17 times (at board)\n- keep: 17 times (at creek, moss, drift, burrow, log, heap)\n- ask for sleep: 13 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at post)\n- ride tram: 3 times (at halt, square)\n- round the stone: 3 times (at creek)\n- open wings: 1 time (at ridge)\n",
+  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 2918 times\n- sit: 1303 times\n- dance: 860 times\n- drink: 720 times (at the creek, the shed, the culvert, fountain, the kitchen)\n- call out: 691 times\n- probe: 678 times (at the mossy bank, the creek, the leaf drift, the log, the open ground)\n- hold hunger: 678 times (at square, market, window, fountain, chandlery, the tram halt)\n- watch: 621 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- say: 421 times\n- sniff: 359 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 325 times\n- put down: 314 times\n- read map: 263 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- hide: 219 times\n- greet: 218 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- stoke stove: 143 times (at the fireplace)\n- wade: 140 times (at the creek)\n- tinker: 68 times (at the shed)\n- nap: 58 times (at the burrow, the bed)\n- through door: 41 times (at the burrow, the round door)\n- tidy: 33 times (at the burrow, the shelves)\n- scavenge: 31 times (at the scrap heap)\n- think of self: 29 times (at the burrow)\n- explore: 25 times (at the broken fence, the culvert, the gate, the open ground, the ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- check letterbox: 21 times (at the letterbox)\n- wish: 18 times (at the burrow)\n- pin note: 17 times (at the board)\n- keep: 17 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- ask for sleep: 14 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at the signal post)\n- ride tram: 3 times (at the tram halt, square)\n- round the stone: 3 times (at the creek)\n- open wings: 1 time (at the ridge)\n",
   "answers": {},
   "projects": {
    "gilbert-moon": {
@@ -2829,15 +2837,15 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 1.0,
-    "energy": 0.98329305664876
+    "mood": 0.4567602409610451,
+    "energy": 0.08283478819885315
    },
    "interests": {},
    "threads": [
     "What makes me feel alive when nothing is happening?",
     "Who am I when I stop trying to be ordinary?"
    ],
-   "about": "I am Gilbert, a small kiwi who has just arrived in the world. I find my footing by listening to leaves rustle and Mabel's voice, but I worry about silence when no one answers me.",
+   "about": "I am a small kiwi who has just arrived in the world and is still finding my place. I dance until my legs tell me where to stand, listening for the drum thump rather than looking for shiny things on the ground.",
    "lastResult": "",
    "wake": 39,
    "awakeSince": "",
