@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T14:20:55-05:00",
+ "asOf": "2026-12-01T14:25:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T14:20:54-05:00",
+   "iso": "2026-12-01T14:25:54-05:00",
    "hour": 14,
-   "minute": 20,
+   "minute": 25,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 12.4,
+   "sun": 12.1,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "wind",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1000.0,
+    4.68
    ],
-   "heading": 27.4,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": -8.7,
+   "place": "round_door",
+   "doing": "call_out",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.38,
+    "weariness": 0.36,
     "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.18
+    "nerves": 0.1,
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.52
+    "mood": -0.56,
+    "energy": -0.45
    },
-   "thought": "my nerves are quiet and I feel heavy, so I will just sit still until the sound of leaves tells me where to stand",
+   "thought": "the silence is too heavy; I need the sound of feet running back before the darkness takes me.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     17.11,
+     24.44
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 39,
-  "now": 1796152855.3,
+  "now": 1796153155.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.48574035356092066,
-    "energy": -0.49654525706539565
+    "mood": -0.4873935195675573,
+    "energy": -0.40977395343582057
    },
    "interests": {},
    "threads": [
