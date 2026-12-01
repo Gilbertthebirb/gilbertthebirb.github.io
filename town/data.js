@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-11-30T20:36:18-05:00",
+ "asOf": "2026-11-30T20:41:18-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-11-30T20:36:18-05:00",
+   "iso": "2026-11-30T20:41:18-05:00",
    "hour": 20,
-   "minute": 36,
+   "minute": 41,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -34.8,
+   "sun": -35.5,
    "date": "2026-11-30",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "wind",
   "bird": {
    "pos": [
     -1002.88,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.82,
-    "company": 0.91,
+    "company": 0.85,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.23
+    "nerves": 0.1,
+    "thirst": 0.26
    },
    "feeling": {
-    "mood": -0.54,
-    "energy": -0.52
+    "mood": -0.49,
+    "energy": -0.51
    },
-   "thought": "the water throws it back at me, so I stand here and let the sound tell me where to stand",
+   "thought": "too heavy and dark to carry hunger yet",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 37,
-  "now": 1796088978.3,
+  "now": 1796089278.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2798,8 +2798,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5418462599895146,
-    "energy": -0.4452626536438807
+    "mood": -0.43483427397034496,
+    "energy": -0.47755030641387364
    },
    "interests": {},
    "threads": [
