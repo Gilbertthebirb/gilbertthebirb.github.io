@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T14:30:55-05:00",
+ "asOf": "2026-12-01T14:39:52-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T14:30:54-05:00",
+   "iso": "2026-12-01T14:39:52-05:00",
    "hour": 14,
-   "minute": 30,
+   "minute": 39,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 11.8,
+   "sun": 11.1,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "cloud",
   "bird": {
    "pos": [
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": 27.4,
    "place": "kitchen",
-   "doing": "hold_hunger",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.39,
+    "weariness": 0.3,
     "company": 1.0,
-    "itch": 0.98,
-    "nerves": 0.1,
-    "thirst": 0.25
+    "itch": 0.91,
+    "nerves": 0.2,
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.49
+    "mood": -0.59,
+    "energy": -0.06
    },
-   "thought": "I am too quiet for the hunger to feel like a thing I can carry, so I make it into a noise before I move again",
+   "thought": "the paper moves and tells me there is room inside this empty skin",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5,
+     -22
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck said to you: \"You are safe now, Gilbert. Quiet is best here. Nothing more needs saying. Just rest.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5,
+     -22
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -647,7 +647,7 @@ export default {
     "name": "Odile",
     "pos": [
      1000.0,
-     0.0
+     0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -658,7 +658,7 @@ export default {
     "name": "Bram",
     "pos": [
      1022.0,
-     8.0
+     8
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     994.0,
+     18
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -806,8 +806,8 @@ export default {
   "quiet": false,
   "sleep_call": false,
   "bench": false,
-  "session": 39,
-  "now": 1796153455.3,
+  "session": 40,
+  "now": 1796153992.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.49856858781899127,
-    "energy": -0.3309597164512816
+    "mood": -0.7462684835382281,
+    "energy": -0.16241404785183564
    },
    "interests": {},
    "threads": [
@@ -2847,7 +2847,7 @@ export default {
    ],
    "about": "I am a small kiwi who has just arrived in the world and is still finding my place. I dance until my legs tell me where to stand, listening for the drum thump rather than looking for shiny things on the ground.",
    "lastResult": "",
-   "wake": 40,
+   "wake": 41,
    "awakeSince": "",
    "lastDream": "The fire burned inside my chest while the cart's wheels shook the world beneath my feet."
   }
