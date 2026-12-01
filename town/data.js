@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T04:46:13-05:00",
+ "asOf": "2026-12-01T04:51:13-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T04:46:12-05:00",
+   "iso": "2026-12-01T04:51:12-05:00",
    "hour": 4,
-   "minute": 46,
+   "minute": 51,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -34.6,
+   "sun": -33.9,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": 98.4,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.19,
-    "company": 1.0,
-    "itch": 0.97,
+    "weariness": 0.17,
+    "company": 0.91,
+    "itch": 0.96,
     "nerves": 0.0,
-    "thirst": 0.34
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.33,
-    "energy": -0.15
+    "mood": -0.3,
+    "energy": 0.03
    },
-   "thought": "the darkness is too loud without her sound; I need to find the ground again before I fly away.",
+   "thought": "I need the noise before the silence takes me again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You are right there in the ferns, Mabel is right beside you. She can see every single leaf and branch better than you know.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     987.52,
+     17.36
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 38,
-  "now": 1796118373.2,
+  "now": 1796118673.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2828,8 +2828,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.38557587454540965,
-    "energy": -0.19609946032835754
+    "mood": -0.26842180628990997,
+    "energy": 0.06511205215230409
    },
    "interests": {},
    "threads": [
