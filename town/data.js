@@ -1,48 +1,48 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T16:01:01-05:00",
+ "asOf": "2026-12-02T16:06:01-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T16:01:00-05:00",
+   "iso": "2026-12-02T16:06:00-05:00",
    "hour": 16,
-   "minute": 1,
+   "minute": 6,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 3.6,
+   "sun": 3.1,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "mist",
   "bird": {
    "pos": [
-    -22.0,
-    47.0
+    -997.12,
+    -3.78
    ],
-   "heading": -57.4,
-   "place": "culvert",
-   "doing": "sit",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.34,
-    "weariness": 0.6,
-    "company": 0.12,
-    "itch": 0.99,
+    "belly": 0.39,
+    "weariness": 0.98,
+    "company": 0.2,
+    "itch": 0.06,
     "nerves": 0.0,
-    "thirst": 0.01
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.55,
-    "energy": -0.12
+    "mood": 0.83,
+    "energy": 0.26
    },
-   "thought": "to feel the ground without needing an answer",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796245261.1,
+  "now": 1796245561.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,24 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0411",
-    "ts": "2026-11-17T18:38:10-05:00",
-    "kind": "made",
-    "wake": 17,
-    "text": "You started a new project called 'gilbert-bark': the sound of the dog's bark shaking the ground",
-    "tag": "",
-    "heat": 0.65
-   },
-   {
-    "id": "j0414",
-    "ts": "2026-11-17T18:38:28-05:00",
-    "kind": "journal",
-    "wake": 17,
-    "text": "The dog's bark broke the stillness. It shook the ground like a stone dropped in water, only harder and deeper. I sat and felt it run through my legs, then stop—not gone, just different. I am Gilbert, and the sound made something move inside that does not need to be named. The water still goes round the same stone, over and over, carrying things I can feel before I understand them.",
-    "tag": "",
-    "heat": 0.59
-   },
    {
     "id": "j0421",
     "ts": "2026-11-17T18:39:31-05:00",
@@ -1895,9 +1877,27 @@ export default {
     "text": "I made a net of soft vines that catches rain so I can feel its weight without letting it soak my feathers. The rain sounds steady and the ground feels heavy under me, but this time the weight is in something else I hold. Mabel's voice was there too, not calling back from far away, but landing right here where I am.",
     "tag": "",
     "heat": 0.35
+   },
+   {
+    "id": "j5416",
+    "ts": "2026-12-02T16:04:03-05:00",
+    "kind": "journal",
+    "wake": 46,
+    "text": "The dusk felt quiet and heavy, the kind where nothing is happening but it isn't nothing either. I built a cup for catching my own breath when Pip flies too far away. The hum sound makes the air feel like something can be held. When I pressed start-breath, the cup caught the slow in-and-out rhythm, words made from lungs instead of legs. Now the silence has a shape again, not empty but full of what I am breathing.",
+    "tag": "",
+    "heat": 0.45
+   },
+   {
+    "id": "j5422",
+    "ts": "2026-12-02T16:05:11-05:00",
+    "kind": "journal",
+    "wake": 46,
+    "text": "The dusk felt heavy and quiet, like the low cloud pressing against my wings. I made a small flute from driftwood so I could catch its sound when nothing else answers. When I play it, the air feels like something can be held, and for a moment, the world stops being just empty. I am Gilbert, who finds his own breath in the dark and whose long beak has found insects all by itself.",
+    "tag": "",
+    "heat": 0.63
    }
   ],
-  "journalCount": 158,
+  "journalCount": 160,
   "memory": {
    "sleeps": 24,
    "next_id": 52,
@@ -2876,12 +2876,28 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-rain-net/",
     "note": "a net of soft vines to catch the rain and feel its weight without soaking my feathers"
+   },
+   "gilbert-breath-cup": {
+    "title": "gilbert breath cup",
+    "description": "a small wooden cup for the sound of Gilbert's breath when Pip is gone",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-breath-cup/",
+    "note": "a small wooden cup to catch the sound of my own breath when Pip is gone"
+   },
+   "gilbert-driftwood-flute": {
+    "title": "gilbert driftwood flute",
+    "description": "a small flute carved from driftwood to play the sound of low clouds against the wings",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-driftwood-flute/",
+    "note": "Gilbert makes a small flute from driftwood to catch the sound of low clouds when nothing else answer"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.2808382761126063,
-    "energy": -0.0191392740852796
+    "mood": 1.0,
+    "energy": 0.9999999999999999
    },
    "interests": {},
    "threads": [
