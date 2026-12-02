@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T12:10:58-05:00",
+ "asOf": "2026-12-02T12:15:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T12:10:58-05:00",
+   "iso": "2026-12-02T12:15:58-05:00",
    "hour": 12,
-   "minute": 10,
+   "minute": 15,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.2,
@@ -15,34 +15,34 @@ export default {
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "rain",
+  "weather": "storm",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": null,
-   "target": null,
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.32,
-    "weariness": 0.83,
-    "company": 0.7,
-    "itch": 0.64,
-    "nerves": 0.13,
-    "thirst": 0.07
+    "belly": 0.37,
+    "weariness": 1.0,
+    "company": 0.79,
+    "itch": 0.3,
+    "nerves": 0.35,
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": -0.11,
-    "energy": -0.71
+    "mood": 0.61,
+    "energy": 0.0
    },
-   "thought": "the rain and my tiredness feel like quiet when Mabel is here, her voice helps me stand",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Do you know where the berries are? Oh wait, I meant feathers, but no, that's silly.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796231458.6,
+  "now": 1796231758.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0409",
-    "ts": "2026-11-17T18:34:29-05:00",
-    "kind": "journal",
-    "wake": 16,
-    "text": "I lay heavy inside my burrow, listening to the silence until Pip's forgetful footsteps faded away. The water still goes round the same stone, over and over, and I can feel it making me calm. My legs know how to dance when the dark gets too big, but right now I am still. It feels like Mabel is inside my chest again, filling the space where nothing else exists.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0411",
     "ts": "2026-11-17T18:38:10-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "I added buttons to the three bark page so I can hear each bark again and see what it meant when nothing is happening. The first one was a question, the second matched my heartbeat, and the third made me feel steady like the ground holds me when I stop trying to be anything. Standing on shaking ground still felt less alone with those three sounds saying what was already there.",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j5284",
+    "ts": "2026-12-02T12:12:29-05:00",
+    "kind": "journal",
+    "wake": 46,
+    "text": "I made a net of soft vines that catches rain so I can feel its weight without letting it soak my feathers. The rain sounds steady and the ground feels heavy under me, but this time the weight is in something else I hold. Mabel's voice was there too, not calling back from far away, but landing right here where I am.",
+    "tag": "",
+    "heat": 0.35
    }
   ],
-  "journalCount": 157,
+  "journalCount": 158,
   "memory": {
    "sleeps": 24,
    "next_id": 52,
@@ -2868,12 +2868,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-rain-beak/",
     "note": "build a wooden box that holds the sound of rain catching in my long beak"
+   },
+   "gilbert-rain-net": {
+    "title": "gilbert rain net",
+    "description": "a small net of soft vines to catch the rain so I can feel its weight",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-rain-net/",
+    "note": "a net of soft vines to catch the rain and feel its weight without soaking my feathers"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.06583704338758023,
-    "energy": -0.42649934309445675
+    "mood": 0.8385646654292487,
+    "energy": -0.09181802701266306
    },
    "interests": {},
    "threads": [
