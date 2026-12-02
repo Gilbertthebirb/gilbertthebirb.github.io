@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T10:05:57-05:00",
+ "asOf": "2026-12-02T10:10:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T10:05:56-05:00",
+   "iso": "2026-12-02T10:10:56-05:00",
    "hour": 10,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "morning",
-   "sun": 8.2,
+   "sun": 8.6,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,27 +23,25 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": "drink",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.65,
-    "weariness": 0.12,
-    "company": 0.33,
-    "itch": 0.6,
+    "belly": 0.69,
+    "weariness": 0.15,
+    "company": 0.42,
+    "itch": 0.64,
     "nerves": 0.0,
-    "thirst": 0.54
+    "thirst": 0.03
    },
    "feeling": {
     "mood": 0.34,
-    "energy": -0.32
+    "energy": -0.33
    },
-   "thought": "my hunger has an edge but it needs something first.",
+   "thought": "the hunger feels heavy in my beak; I need to drop the weight before I move again.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     12.84,
-     -12.73
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip! Oh hey! Did you hear that birdie? No wait, I think a bug is there too. Hey look at those leaves!\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.676357387030382,
      47.88904796049313
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1003.6447469713216,
+     4.274993900057401
     ],
     "state": "placed"
    }
@@ -800,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796223957.2,
+  "now": 1796224257.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2865,8 +2872,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.5024476650071312,
-    "energy": -0.41955512682924523
+    "mood": 0.37068180518870153,
+    "energy": -0.41641208707393507
    },
    "interests": {},
    "threads": [
@@ -2877,7 +2884,7 @@ export default {
    "lastResult": "",
    "wake": 46,
    "awakeSince": "",
-   "lastDream": "A roof walked while the earth whispered down between roots. I sat close to a fire burning in my chest."
+   "lastDream": "I dreamed two small rings ran through the leaves and the clouds carried the sound of a leg. Now I am Gilbert, waiting for Pips voice to tell me where to stand."
   }
  }
 };
