@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T12:05:58-05:00",
+ "asOf": "2026-12-02T12:10:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T12:05:58-05:00",
+   "iso": "2026-12-02T12:10:58-05:00",
    "hour": 12,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 15.1,
+   "sun": 15.2,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    16.0,
+    -9.0
    ],
-   "heading": -60.6,
-   "place": "burrow",
-   "doing": "tidy",
-   "target": "",
+   "heading": 119.4,
+   "place": "shed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.28,
+    "belly": 0.32,
     "weariness": 0.83,
-    "company": 1.0,
-    "itch": 0.47,
-    "nerves": 0.07,
-    "thirst": 0.04
+    "company": 0.7,
+    "itch": 0.64,
+    "nerves": 0.13,
+    "thirst": 0.07
    },
    "feeling": {
-    "mood": 0.19,
-    "energy": -0.15
+    "mood": -0.11,
+    "energy": -0.71
    },
-   "thought": "the noise is still too much for me alone, so I will put my things in order so they don't talk back.",
+   "thought": "the rain and my tiredness feel like quiet when Mabel is here, her voice helps me stand",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Do you know where the berries are? Oh wait, I meant feathers, but no, that's silly.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796231158.6,
+  "now": 1796231458.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2872,8 +2872,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4602919385675176,
-    "energy": -0.0674575067188859
+    "mood": 0.06583704338758023,
+    "energy": -0.42649934309445675
    },
    "interests": {},
    "threads": [
