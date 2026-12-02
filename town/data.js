@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T03:56:20-05:00",
+ "asOf": "2026-12-02T04:01:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T03:56:20-05:00",
-   "hour": 3,
-   "minute": 56,
+   "iso": "2026-12-02T04:01:20-05:00",
+   "hour": 4,
+   "minute": 1,
    "phase": "night",
-   "words": "the middle of the night",
-   "sun": -42.1,
+   "words": "the last of the night",
+   "sun": -41.4,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "rain",
+  "weather": "storm",
   "bird": {
    "pos": [
-    41.0,
-    7.0
+    14.61,
+    2.49
    ],
-   "heading": 122.2,
-   "place": "heap",
-   "doing": null,
-   "target": null,
+   "heading": -99.7,
+   "place": null,
+   "doing": "walk_to",
+   "target": "burrow",
    "asleep": false,
    "needs": {
-    "belly": 0.46,
-    "weariness": 0.29,
-    "company": 0.48,
-    "itch": 0.98,
-    "nerves": 0.05,
-    "thirst": 0.24
+    "belly": 0.5,
+    "weariness": 0.33,
+    "company": 0.56,
+    "itch": 0.95,
+    "nerves": 0.13,
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": 0.29,
-    "energy": 0.27
+    "mood": 0.5,
+    "energy": 0.39
    },
-   "thought": "",
+   "thought": "the storm is too loud here, my legs need to find quiet ground to stop dancing on",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     970.18,
+     30.09
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 44,
-  "now": 1796201780.7,
+  "now": 1796202080.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2849,8 +2849,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.15100519316884378,
-    "energy": 0.26067399399821023
+    "mood": 0.1578501727025171,
+    "energy": -0.022520494854102346
    },
    "interests": {},
    "threads": [
