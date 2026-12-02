@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T12:45:59-05:00",
+ "asOf": "2026-12-02T12:50:59-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T12:45:58-05:00",
+   "iso": "2026-12-02T12:50:58-05:00",
    "hour": 12,
-   "minute": 45,
+   "minute": 50,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.4,
@@ -18,27 +18,27 @@ export default {
   "weather": "storm",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
+   "heading": 27.4,
+   "place": "kitchen",
    "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.62,
-    "weariness": 0.69,
+    "belly": 0.66,
+    "weariness": 0.72,
     "company": 1.0,
-    "itch": 0.82,
-    "nerves": 0.34,
-    "thirst": 0.31
+    "itch": 0.87,
+    "nerves": 0.31,
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": -0.27,
-    "energy": -0.44
+    "mood": -0.03,
+    "energy": -0.62
    },
-   "thought": "the storm feels too loud without a drum",
+   "thought": "I need to rest my heavy body before I move again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Do you know where the berries are? Oh wait, I meant feathers, but no, that's silly.\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.84,
-     -1.04
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -800,7 +800,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796233559.0,
+  "now": 1796233859.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2873,8 +2873,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.049602999953423724,
-    "energy": -0.7106171861073874
+    "mood": -0.10518168167513373,
+    "energy": -0.6701094095581165
    },
    "interests": {},
    "threads": [
