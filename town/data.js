@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T17:06:01-05:00",
+ "asOf": "2026-12-02T17:11:01-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T17:06:00-05:00",
+   "iso": "2026-12-02T17:11:00-05:00",
    "hour": 17,
-   "minute": 6,
+   "minute": 11,
    "phase": "dusk",
    "words": "dusk",
-   "sun": -4.2,
+   "sun": -4.8,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,32 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1004.14,
+    0.72
    ],
-   "heading": -118.0,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": -152.6,
+   "place": "hearth",
+   "doing": "stoke_stove",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.89,
-    "weariness": 0.75,
-    "company": 0.9,
-    "itch": 1.0,
+    "belly": 0.93,
+    "weariness": 0.79,
+    "company": 0.99,
+    "itch": 0.96,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.19
    },
    "feeling": {
     "mood": -0.27,
-    "energy": -0.61
+    "energy": -0.49
    },
-   "thought": "the hunger is too heavy yet, I need to find the ground before I can eat",
+   "thought": "hot and loud. not quiet anymore.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a backpack"
+   ],
    "area": "home"
   },
   "places": {
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1008.71,
-     21.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -21.53766532710513,
      47.91093323943137
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     -999.6523701609603,
-     1.0851289034121643
     ],
     "state": "placed"
    }
@@ -807,7 +800,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796249161.6,
+  "now": 1796249461.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2896,8 +2889,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.2526464335747903,
-    "energy": -0.6230346378975478
+    "mood": -0.17046502781230577,
+    "energy": -0.4525131523674645
    },
    "interests": {},
    "threads": [
