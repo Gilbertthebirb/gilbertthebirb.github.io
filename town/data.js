@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T04:36:21-05:00",
+ "asOf": "2026-12-02T04:41:23-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T04:36:20-05:00",
+   "iso": "2026-12-02T04:41:22-05:00",
    "hour": 4,
-   "minute": 36,
+   "minute": 41,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -36.2,
+   "sun": -35.4,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    171.64,
-    -11.94
+    16.0,
+    -9.0
    ],
    "heading": -88.9,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shed",
+   "place": "shed",
+   "doing": "tinker",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.19,
+    "belly": 0.24,
     "weariness": 0.55,
-    "company": 0.84,
+    "company": 0.93,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.18
+    "thirst": 0.21
    },
    "feeling": {
-    "mood": 0.22,
-    "energy": -0.28
+    "mood": 0.16,
+    "energy": -0.42
    },
-   "thought": "",
+   "thought": "the tin has an edge I haven't felt yet.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1013.57,
+     -5.91
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -805,9 +805,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": false,
+  "bench": true,
   "session": 44,
-  "now": 1796204181.3,
+  "now": 1796204483.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2845,6 +2845,14 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-heartbeat-bundle/",
     "note": "Gilbert gathers twigs to catch the sound of his own heart when he stops listening for anything else"
+   },
+   "gilbert-breath-hold": {
+    "title": "gilbert breath hold",
+    "description": "a small container for the sound of breathing in the dark",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-breath-hold/",
+    "note": "created a container for the sound of breath in the dark"
    }
   },
   "now": {
