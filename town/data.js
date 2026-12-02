@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T20:41:01-05:00",
+ "asOf": "2026-12-01T20:46:01-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-01T20:41:00-05:00",
+   "iso": "2026-12-01T20:46:00-05:00",
    "hour": 20,
-   "minute": 41,
+   "minute": 46,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -35.6,
+   "sun": -36.3,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -81.6,
+   "heading": -152.6,
    "place": "hearth",
-   "doing": null,
-   "target": null,
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.58,
-    "company": 0.99,
-    "itch": 0.9,
+    "company": 1.0,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.05
+    "thirst": 0.08
    },
    "feeling": {
-    "mood": -0.34,
-    "energy": -0.26
+    "mood": -0.52,
+    "energy": -0.3
    },
-   "thought": "to make my legs say what the silence is not",
+   "thought": "I need the ground to stop feeling empty.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 43,
-  "now": 1796175661.5,
+  "now": 1796175961.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2837,8 +2837,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3428354066331123,
-    "energy": -0.2561894854960209
+    "mood": -0.5253114674402691,
+    "energy": -0.28347546660933814
    },
    "interests": {},
    "threads": [
