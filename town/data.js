@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T12:00:58-05:00",
+ "asOf": "2026-12-02T12:05:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T12:00:58-05:00",
+   "iso": "2026-12-02T12:05:58-05:00",
    "hour": 12,
-   "minute": 0,
+   "minute": 5,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.9,
+   "sun": 15.1,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    0.0,
+    0.0
    ],
-   "heading": 113.0,
-   "place": "shed",
-   "doing": null,
-   "target": null,
+   "heading": -60.6,
+   "place": "burrow",
+   "doing": "tidy",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.6,
+    "belly": 0.28,
+    "weariness": 0.83,
     "company": 1.0,
-    "itch": 0.92,
-    "nerves": 0.2,
-    "thirst": 0.01
+    "itch": 0.47,
+    "nerves": 0.07,
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.16,
-    "energy": -0.21
+    "mood": 0.19,
+    "energy": -0.15
    },
-   "thought": "",
+   "thought": "the noise is still too much for me alone, so I will put my things in order so they don't talk back.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     4.73,
-     20.1
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Do you know where the berries are? Oh wait, I meant feathers, but no, that's silly.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796230858.5,
+  "now": 1796231158.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0408",
-    "ts": "2026-11-17T18:34:21-05:00",
-    "kind": "event",
-    "wake": 16,
-    "text": "Something small ran through the leaves and was gone.",
-    "tag": "",
-    "heat": 0.21
-   },
    {
     "id": "j0409",
     "ts": "2026-11-17T18:34:29-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "The rain holds its sound better when I have a wooden box for it.  \nMy legs still feel like they are saying things even though the storm has slowed down.  \nI am tired but the silence does not feel so heavy without Pip chasing bugs.  \nThe scrap of sailcloth with the brass eyelet sits quiet on the bench while I close my eyes.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j5271",
+    "ts": "2026-12-02T12:02:49-05:00",
+    "kind": "journal",
+    "wake": 46,
+    "text": "I added buttons to the three bark page so I can hear each bark again and see what it meant when nothing is happening. The first one was a question, the second matched my heartbeat, and the third made me feel steady like the ground holds me when I stop trying to be anything. Standing on shaking ground still felt less alone with those three sounds saying what was already there.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 156,
+  "journalCount": 157,
   "memory": {
    "sleeps": 24,
    "next_id": 52,
@@ -2739,7 +2739,7 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-bark-three/",
-    "note": "the three barks shaking the ground"
+    "note": "added buttons that play the three barks and show what each one meant when nothing is happening"
    },
    "gilbert-pip-house": {
     "title": "gilbert pip house",
@@ -2872,8 +2872,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.12142115692315608,
-    "energy": -0.26525561922891866
+    "mood": 0.4602919385675176,
+    "energy": -0.0674575067188859
    },
    "interests": {},
    "threads": [
