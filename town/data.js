@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T17:56:02-05:00",
+ "asOf": "2026-12-02T18:01:02-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T17:56:02-05:00",
-   "hour": 17,
-   "minute": 56,
+   "iso": "2026-12-02T18:01:02-05:00",
+   "hour": 18,
+   "minute": 1,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -11.0,
+   "sun": -11.7,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,32 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": -14.7,
+   "place": "kitchen",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.52,
+    "weariness": 0.55,
     "company": 1.0,
-    "itch": 0.96,
+    "itch": 0.94,
     "nerves": 0.0,
-    "thirst": 0.24
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": -0.31,
-    "energy": -0.22
+    "mood": -0.4,
+    "energy": -0.32
    },
-   "thought": "I need something solid in my beak before I let the dark win again.",
+   "thought": "It feels better if I remember who I am before I eat again.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -4.86,
+     2.37
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -21.53766532710513,
      47.91093323943137
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1003.660423754899,
+     1.7410227163389145
     ],
     "state": "placed"
    }
@@ -800,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796252162.3,
+  "now": 1796252462.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2889,8 +2896,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.40819867127260145,
-    "energy": -0.25612959906908916
+    "mood": -0.41195010074144117,
+    "energy": -0.29485549038712355
    },
    "interests": {},
    "threads": [
