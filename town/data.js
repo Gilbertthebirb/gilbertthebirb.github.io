@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T15:16:00-05:00",
+ "asOf": "2026-12-02T15:21:00-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T15:16:00-05:00",
+   "iso": "2026-12-02T15:21:00-05:00",
    "hour": 15,
-   "minute": 16,
+   "minute": 21,
    "phase": "day",
    "words": "afternoon",
-   "sun": 8.1,
+   "sun": 7.6,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,32 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -152.6,
-   "place": "hearth",
+   "heading": 131.2,
+   "place": "table",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.39,
+    "weariness": 0.37,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.9,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.41,
-    "energy": -0.57
+    "mood": -0.48,
+    "energy": -0.52
    },
-   "thought": "hunger makes legs heavy; fire gives ground to stand on.",
+   "thought": "to make my legs stop being quiet and start talking like Mabel did",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     16.55,
+     24.36
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.676357387030382,
      47.88904796049313
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1004.466193999587,
+     1.9560721473941651
     ],
     "state": "placed"
    }
@@ -800,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796242560.6,
+  "now": 1796242860.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2873,8 +2880,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4202435368232851,
-    "energy": -0.4238943754352551
+    "mood": -0.4051323363861623,
+    "energy": -0.5040571204240625
    },
    "interests": {},
    "threads": [
