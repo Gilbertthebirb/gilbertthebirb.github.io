@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-01T21:16:01-05:00",
- "live": true,
+ "asOf": "2026-12-01T21:19:43-05:00",
+ "live": false,
  "view": {
   "sky": {
-   "iso": "2026-12-01T21:16:00-05:00",
+   "iso": "2026-12-01T21:20:04-05:00",
    "hour": 21,
-   "minute": 16,
+   "minute": 20,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -40.8,
+   "sun": -41.3,
    "date": "2026-12-01",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -997.12,
+    -3.78
    ],
-   "heading": 27.4,
-   "place": "kitchen",
-   "doing": "hold_hunger",
-   "target": "",
-   "asleep": false,
+   "heading": 150.3,
+   "place": "bed",
+   "doing": null,
+   "target": null,
+   "asleep": true,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.7,
-    "company": 1.0,
-    "itch": 1.0,
+    "weariness": 0.73,
+    "company": 0.88,
+    "itch": 0.97,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": -0.42,
-    "energy": -0.4
+    "mood": -0.33,
+    "energy": -0.37
    },
-   "thought": "I need to feel the weight of this empty throat before it pulls me into the dark.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -804,10 +804,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": false,
+  "sleep_call": true,
   "bench": false,
   "session": 43,
-  "now": 1796177761.8,
+  "now": 1796178004.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,24 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0324",
-    "ts": "2026-11-17T16:09:04-05:00",
-    "kind": "journal",
-    "wake": 15,
-    "text": "I watched the water again, but now I'm thinking about how Mabel felt the rumble from deep underground. I wanted to see if it was like the leaf turning twice—something that keeps going in a circle even when no one is watching. The rings on the water still turn back around, and I think they feel the same whether anything is happening or not. Maybe being alive isn't about finding something new to notice, but noticing how things keep doing what they do.",
-    "tag": "",
-    "heat": 0.54
-   },
-   {
-    "id": "j0346",
-    "ts": "2026-11-17T16:42:01-05:00",
-    "kind": "journal",
-    "wake": 15,
-    "text": "I sat at the workbench and wrote about how Mabel pecked my foot, not to hurt but to remind me that even when I don't know who I am, someone is still there. The rings on the water stay long enough for me to feel them—that's what makes me feel alive when nothing is happening. Not because I found myself, but because I kept watching without trying to catch anything. And in that watching, I felt less alone.",
-    "tag": "",
-    "heat": 0.36
-   },
    {
     "id": "j0372",
     "ts": "2026-11-17T17:39:31-05:00",
@@ -1895,12 +1877,30 @@ export default {
     "text": "The ground felt solid under my feet when I stopped trying to map every single place I've been.\nI am tired, but the silence inside me isn't empty anymore; it is just holding space for what I am when I don't try to catch anything else.\nIt matters that Mabel watched everything and told me I shouldn't hide how my feathers fluff up, because being seen makes the noise of the barking dogs feel less like a threat and more like company.\nI think now that I am exactly who I need to be: a small kiwi with a long nose, listening for the drum thump rather than looking for the shiny things on the ground.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j5041",
+    "ts": "2026-12-01T15:35:58-05:00",
+    "kind": "event",
+    "wake": 44,
+    "text": "Something walked over the roof. Earth whispered down between the roots.",
+    "tag": "",
+    "heat": 0.45
+   },
+   {
+    "id": "j5153",
+    "ts": "2026-12-01T21:19:43-05:00",
+    "kind": "journal",
+    "wake": 44,
+    "text": "The roof felt heavy again, but Mabel's voice kept me steady while I unfolded the map. Now I stand at the round door where I have been everywhere yet nowhere enough. My legs still dance from last time before they can say what I need to know about this place. The silence is sharp because Pip did not answer when he should have run, yet the earth whispers softly down between the roots. I am just Gilbert here in the small town, finding my ground one breath at a time without knowing who I truly am yet.",
+    "tag": "bed",
+    "heat": 0.4
    }
   ],
-  "journalCount": 151,
+  "journalCount": 153,
   "memory": {
-   "sleeps": 23,
-   "next_id": 51,
+   "sleeps": 24,
+   "next_id": 52,
    "items": [
     {
      "id": "m001",
@@ -1930,13 +1930,13 @@ export default {
      "id": "m003",
      "section": "learned",
      "text": "My nose tells me when I leave traces for others to follow, even if they don't know why.",
-     "strength": 4.637895856237298,
+     "strength": 4.727309845181249,
      "born": 0,
-     "last": 22,
-     "times": 14,
+     "last": 23,
+     "times": 15,
      "source": "j1245",
      "since": "2026-11-16",
-     "back_at": 22
+     "back_at": 23
     },
     {
      "id": "m004",
@@ -2183,12 +2183,13 @@ export default {
      "id": "m044",
      "section": "opinions",
      "text": "The tram square in the city feels like a place where the ground shakes so hard it makes my heart beat fast.",
-     "strength": 4.16,
+     "strength": 4.021490343311877,
      "born": 21,
-     "last": 21,
-     "times": 0,
+     "last": 23,
+     "times": 1,
      "source": "j2710",
-     "since": "2026-11-24"
+     "since": "2026-11-24",
+     "back_at": 23
     },
     {
      "id": "m045",
@@ -2256,6 +2257,17 @@ export default {
      "times": 0,
      "source": "j3921",
      "since": "2026-11-30"
+    },
+    {
+     "id": "m051",
+     "section": "happened",
+     "text": "Something walked over the roof while the earth whispered down between the roots.",
+     "strength": 2.8,
+     "born": 23,
+     "last": 23,
+     "times": 0,
+     "source": "j5041",
+     "since": "2026-12-01"
     }
    ],
    "forgotten": [
@@ -2479,7 +2491,7 @@ export default {
     "text": ""
    }
   ],
-  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 2918 times\n- sit: 1303 times\n- dance: 860 times\n- drink: 720 times (at the creek, the shed, the culvert, fountain, the kitchen)\n- call out: 691 times\n- probe: 678 times (at the mossy bank, the creek, the leaf drift, the log, the open ground)\n- hold hunger: 678 times (at square, market, window, fountain, chandlery, the tram halt)\n- watch: 621 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- say: 421 times\n- sniff: 359 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 325 times\n- put down: 314 times\n- read map: 263 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- hide: 219 times\n- greet: 218 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- stoke stove: 143 times (at the fireplace)\n- wade: 140 times (at the creek)\n- tinker: 68 times (at the shed)\n- nap: 58 times (at the burrow, the bed)\n- through door: 41 times (at the burrow, the round door)\n- tidy: 33 times (at the burrow, the shelves)\n- scavenge: 31 times (at the scrap heap)\n- think of self: 29 times (at the burrow)\n- explore: 25 times (at the broken fence, the culvert, the gate, the open ground, the ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- check letterbox: 21 times (at the letterbox)\n- wish: 18 times (at the burrow)\n- pin note: 17 times (at the board)\n- keep: 17 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- ask for sleep: 14 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at the signal post)\n- ride tram: 3 times (at the tram halt, square)\n- round the stone: 3 times (at the creek)\n- open wings: 1 time (at the ridge)\n",
+  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 3182 times\n- sit: 1426 times\n- dance: 951 times\n- drink: 788 times (at creek, shed, culvert, fountain, the kitchen)\n- hold hunger: 773 times (at square, market, window, fountain, chandlery, halt)\n- call out: 740 times\n- probe: 678 times (at moss, creek, drift, log, playground)\n- watch: 621 times (at creek, lookout, shed, drift, moss, burrow)\n- say: 447 times\n- sniff: 359 times (at shed, moss, creek, hut:gilbert-moon, board, lookout)\n- pick up: 325 times\n- put down: 314 times\n- read map: 303 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- hide: 226 times\n- greet: 218 times (at shed, moss, creek, board, hut:gilbert-moon, lookout)\n- stoke stove: 170 times (at the fireplace)\n- wade: 140 times (at creek)\n- tinker: 68 times (at shed)\n- nap: 58 times (at burrow, the bed)\n- through door: 41 times (at burrow, the round door)\n- tidy: 33 times (at burrow, the shelves)\n- scavenge: 31 times (at heap)\n- think of self: 29 times (at burrow)\n- explore: 25 times (at fence, culvert, gate, playground, ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, playground)\n- check letterbox: 21 times (at letterbox)\n- wish: 18 times (at burrow)\n- pin note: 17 times (at board)\n- keep: 17 times (at creek, moss, drift, burrow, log, heap)\n- ask for sleep: 15 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at post)\n- ride tram: 3 times (at halt, square)\n- round the stone: 3 times (at creek)\n- open wings: 1 time (at ridge)\n",
   "answers": {},
   "projects": {
    "gilbert-moon": {
@@ -2837,15 +2849,15 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.22814309720157144,
-    "energy": -0.2739988587419665
+    "mood": -0.32737362290826194,
+    "energy": -0.3741533444185139
    },
    "interests": {},
    "threads": [
     "What makes me feel alive when nothing is happening?",
     "Who am I when I stop trying to be ordinary?"
    ],
-   "about": "I am a small kiwi who has just arrived in the world and is still finding my place. I dance until my legs tell me where to stand, listening for the drum thump rather than looking for shiny things on the ground.",
+   "about": "I am Gilbert, a small kiwi who has just arrived in the world. I am quiet when others speak but restless in the dark, finding my ground by listening to Mabel's voice and the rustle of leaves.",
    "lastResult": "",
    "wake": 44,
    "awakeSince": "",
