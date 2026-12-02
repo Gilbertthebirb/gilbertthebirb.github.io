@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T10:25:57-05:00",
+ "asOf": "2026-12-02T10:30:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T10:25:56-05:00",
+   "iso": "2026-12-02T10:30:56-05:00",
    "hour": 10,
-   "minute": 25,
+   "minute": 30,
    "phase": "day",
    "words": "morning",
-   "sun": 9.9,
+   "sun": 10.3,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 131.2,
    "place": "table",
-   "doing": "sit",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.81,
-    "weariness": 0.16,
-    "company": 0.67,
-    "itch": 0.9,
+    "belly": 0.86,
+    "weariness": 0.08,
+    "company": 0.75,
+    "itch": 0.95,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": 0.13,
-    "energy": -0.34
+    "mood": -0.05,
+    "energy": -0.33
    },
-   "thought": "I feel the hunger in my beak, but I need to hear if she is here first.",
+   "thought": "the map shows the places I haven't been; I need to find where I go",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     27.48,
+     25.93
     ],
     "said": {
      "text": "Old Tuck said to you: \"Too cool now. Wait for sun. Sit still.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip! Oh hey! Did you hear that birdie? No wait, I think a bug is there too. Hey look at those leaves!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796225157.4,
+  "now": 1796225457.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2872,8 +2872,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2585527159162001,
-    "energy": -0.2652567390502508
+    "mood": 0.07115049073039836,
+    "energy": -0.3481584591403089
    },
    "interests": {},
    "threads": [
