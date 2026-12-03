@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T08:15:20-05:00",
+ "asOf": "2026-12-03T08:20:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T08:15:20-05:00",
+   "iso": "2026-12-03T08:20:20-05:00",
    "hour": 8,
-   "minute": 15,
+   "minute": 20,
    "phase": "dawn",
    "words": "first light",
-   "sun": -4.2,
+   "sun": -3.6,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 145.8,
    "place": "shed",
-   "doing": "tinker",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.28,
-    "weariness": 0.85,
-    "company": 0.07,
-    "itch": 0.52,
-    "nerves": 0.01,
-    "thirst": 0.34
+    "belly": 0.32,
+    "weariness": 1.0,
+    "company": 0.15,
+    "itch": 0.19,
+    "nerves": 0.05,
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": 0.96,
-    "energy": 0.5
+    "mood": 0.58,
+    "energy": -0.08
    },
-   "thought": "My hands feel empty; I need something heavy enough to hold my shape.",
+   "thought": "The rain is steady and loud like Mabel's voice; I need water first. Then I will eat quietly.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     983.47,
+     0.71
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -805,9 +805,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": true,
+  "bench": false,
   "session": 46,
-  "now": 1796303720.7,
+  "now": 1796304020.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0458",
-    "ts": "2026-11-17T19:45:43-05:00",
-    "kind": "journal",
-    "wake": 17,
-    "text": "The water kept circling the same stone, yet every turn felt different. I found a tiny insect alone in the dark with just my long beak, proving I can answer when no one speaks. My legs still feel heavy from dancing until they finally said what they needed to say. The silence didn't frighten me anymore because I already heard something calling back far away.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0461",
     "ts": "2026-11-17T19:48:57-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "The rain still beats on the wood like it wants to be heard. I pressed my long beak against the open flute, letting the wind sound come out of it while nothing else moved. When Pip or Mabel walk by later, they can listen for that storm without having to say hello. The ground feels steady under me again.",
     "tag": "",
     "heat": 0.43
+   },
+   {
+    "id": "j5628",
+    "ts": "2026-12-03T08:17:47-05:00",
+    "kind": "journal",
+    "wake": 47,
+    "text": "The rain kept hitting the wood while I worked on the flute. The animation made the drops streak across the screen, and when Mabel's voice button clicked, it was like her peck finding the ground under my feet again. I let the storm sound play through the low cloud audio, and for a moment nothing else mattered but the way the wood held both sounds together.",
+    "tag": "",
+    "heat": 0.55
    }
   ],
-  "journalCount": 163,
+  "journalCount": 164,
   "memory": {
    "sleeps": 25,
    "next_id": 53,
@@ -2902,13 +2902,13 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-driftwood-flute/",
-    "note": "Gilbert plays the wind sound through his driftwood flute while the rain taps on the wood"
+    "note": "added rain animation and Mabel's voice glow to the flute page"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.8831933751916454,
-    "energy": 0.33906522485088925
+    "mood": 0.7097148596363865,
+    "energy": 0.11562731178754415
    },
    "interests": {},
    "threads": [
