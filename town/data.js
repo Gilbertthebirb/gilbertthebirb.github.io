@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T08:10:20-05:00",
+ "asOf": "2026-12-03T08:15:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T08:10:20-05:00",
+   "iso": "2026-12-03T08:15:20-05:00",
    "hour": 8,
-   "minute": 10,
+   "minute": 15,
    "phase": "dawn",
    "words": "first light",
-   "sun": -4.9,
+   "sun": -4.2,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -5.44,
-    22.6
+    16.0,
+    -9.0
    ],
    "heading": 145.8,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shed",
+   "place": "shed",
+   "doing": "tinker",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.54,
-    "company": 0.38,
-    "itch": 1.0,
-    "nerves": 0.05,
-    "thirst": 0.31
+    "belly": 0.28,
+    "weariness": 0.85,
+    "company": 0.07,
+    "itch": 0.52,
+    "nerves": 0.01,
+    "thirst": 0.34
    },
    "feeling": {
-    "mood": 0.4,
-    "energy": -0.38
+    "mood": 0.96,
+    "energy": 0.5
    },
-   "thought": "",
+   "thought": "My hands feel empty; I need something heavy enough to hold my shape.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,12 +613,12 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     26.49,
-     -10.57
+     16.0,
+     -9.0
     ],
     "said": {
-     "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
-     "t": 1796124319.6
+     "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
+     "t": 1796303526.2
     }
    },
    "tuck": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -805,9 +805,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": false,
+  "bench": true,
   "session": 46,
-  "now": 1796303420.7,
+  "now": 1796303720.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -816,15 +816,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0445",
-    "ts": "2026-11-17T19:19:42-05:00",
-    "kind": "journal",
-    "wake": 17,
-    "text": "I went back to my long-beak page and added a note about how I found a tiny insect all by myself in the dark. My beak alone could reach it, and I proved I can find answers even when no one is speaking. The water keeps going round the same stone, but this time I feel different. I am not just waiting for someone to speak back.",
-    "tag": "",
-    "heat": 0.33
-   },
    {
     "id": "j0458",
     "ts": "2026-11-17T19:45:43-05:00",
@@ -1895,9 +1886,18 @@ export default {
     "text": "The map showed every place I have been, but the silence where Pip ran away felt too heavy for me to carry alone. Old Tuck told me the stones are heavy and it is time to rest, yet my legs still remember how to dance until the ground speaks back. I built a cup for my own breath and a flute for the clouds so they might answer when nothing else does. The dusk feels quiet now, like something can be held if I just wait for the next sound. My eyes close tiredly, but I know tomorrow will bring new places to stand in.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j5625",
+    "ts": "2026-12-03T08:14:38-05:00",
+    "kind": "journal",
+    "wake": 47,
+    "text": "The rain still beats on the wood like it wants to be heard. I pressed my long beak against the open flute, letting the wind sound come out of it while nothing else moved. When Pip or Mabel walk by later, they can listen for that storm without having to say hello. The ground feels steady under me again.",
+    "tag": "",
+    "heat": 0.43
    }
   ],
-  "journalCount": 162,
+  "journalCount": 163,
   "memory": {
    "sleeps": 25,
    "next_id": 53,
@@ -2902,13 +2902,13 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-driftwood-flute/",
-    "note": "Gilbert makes a small flute from driftwood to catch the sound of low clouds when nothing else answer"
+    "note": "Gilbert plays the wind sound through his driftwood flute while the rain taps on the wood"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.4981992792078874,
-    "energy": -0.15352775516123543
+    "mood": 0.8831933751916454,
+    "energy": 0.33906522485088925
    },
    "interests": {},
    "threads": [
