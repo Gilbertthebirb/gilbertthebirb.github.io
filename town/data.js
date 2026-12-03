@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T19:06:03-05:00",
+ "asOf": "2026-12-02T19:11:03-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-02T19:06:02-05:00",
+   "iso": "2026-12-02T19:11:02-05:00",
    "hour": 19,
-   "minute": 6,
+   "minute": 11,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -21.2,
+   "sun": -22.0,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1002.01,
-    2.39
+    -1004.14,
+    0.72
    ],
-   "heading": 131.2,
-   "place": null,
-   "doing": "walk_to",
-   "target": "table",
+   "heading": -81.6,
+   "place": "hearth",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.67,
-    "company": 0.97,
-    "itch": 0.95,
+    "weariness": 0.71,
+    "company": 1.0,
+    "itch": 0.93,
     "nerves": 0.0,
-    "thirst": 0.08
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": -0.34,
-    "energy": -0.48
+    "mood": -0.37,
+    "energy": -0.56
    },
-   "thought": "the table is where the tin and spoon wait; hungry makes the nose point down.",
+   "thought": "the quiet makes my beak ache, so I will hold the hunger until I find something to poke at.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 45,
-  "now": 1796256363.4,
+  "now": 1796256663.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2896,8 +2896,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.33824759033711654,
-    "energy": -0.6127956836370043
+    "mood": -0.4482692476325095,
+    "energy": -0.6191805249666071
    },
    "interests": {},
    "threads": [
