@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T06:30:19-05:00",
+ "asOf": "2026-12-03T06:35:19-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T06:30:18-05:00",
+   "iso": "2026-12-03T06:35:18-05:00",
    "hour": 6,
-   "minute": 30,
+   "minute": 35,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -19.0,
+   "sun": -18.3,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,29 +21,27 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -39.7,
+   "heading": 27.4,
    "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.08,
+    "weariness": 0.12,
     "company": 1.0,
-    "itch": 0.98,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": -0.62,
-    "energy": -0.34
+    "mood": -0.52,
+    "energy": -0.11
    },
    "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5,
-     -22
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14,
-     24
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14,
-     24
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -21.53766532710513,
      47.91093323943137
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1003.4791855698238,
+     1.7615931210425742
     ],
     "state": "placed"
    }
@@ -800,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 46,
-  "now": 1796297419.6,
+  "now": 1796297719.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2900,8 +2907,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.6172139610001378,
-    "energy": -0.36686882042847435
+    "mood": -0.5256984095448307,
+    "energy": -0.11311566586497092
    },
    "interests": {},
    "threads": [
@@ -2912,7 +2919,7 @@ export default {
    "lastResult": "",
    "wake": 47,
    "awakeSince": "",
-   "lastDream": "I dreamed two small rings ran through the leaves and the clouds carried the sound of a leg. Now I am Gilbert, waiting for Pips voice to tell me where to stand."
+   "lastDream": "The stones grow heavy while I call for Tuck, and nobody answers with a voice like Mabel. The ground is too still to dance on until it makes words for me."
   }
  }
 };
