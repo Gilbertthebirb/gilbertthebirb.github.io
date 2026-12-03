@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T18:49:53-05:00",
+ "asOf": "2026-12-03T18:54:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T18:49:52-05:00",
+   "iso": "2026-12-03T18:54:52-05:00",
    "hour": 18,
-   "minute": 49,
+   "minute": 54,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -18.9,
+   "sun": -19.7,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    2.0,
-    57.0
+    978.0,
+    14.0
    ],
-   "heading": 28.0,
-   "place": "halt",
-   "doing": "ride_tram",
-   "target": "city",
+   "heading": -57.5,
+   "place": "garden",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.57,
-    "weariness": 0.37,
-    "company": 0.96,
+    "belly": 0.62,
+    "weariness": 0.46,
+    "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.15
+    "nerves": 0.01,
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": 0.18,
-    "energy": 0.05
+    "mood": 0.19,
+    "energy": 0.03
    },
-   "thought": "the dark feels too big; I need to move.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "city"
   },
   "places": {
    "burrow": {
@@ -604,13 +604,7 @@ export default {
     "area": "shop"
    }
   },
-  "tram": {
-   "to": "city",
-   "from": "town",
-   "departs": 1796341799.9999876,
-   "arrives": 1796342039.9999876,
-   "aboard": false
-  },
+  "tram": null,
   "city_x": 1000.0,
   "home_x": -1000.0,
   "shop_x": 2000.0,
@@ -630,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -641,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -674,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.19,
-     -1.8
+     982.5,
+     0.75
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -813,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796341793.8,
+  "now": 1796342093.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2918,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.05714058995390078,
-    "energy": -0.23205358314956948
+    "mood": -0.048739327502401,
+    "energy": -0.2563311044488751
    },
    "interests": {},
    "threads": [
