@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T06:55:19-05:00",
+ "asOf": "2026-12-03T07:00:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T06:55:18-05:00",
-   "hour": 6,
-   "minute": 55,
+   "iso": "2026-12-03T07:00:18-05:00",
+   "hour": 7,
+   "minute": 0,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -15.3,
+   "sun": -14.6,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1000.99,
+    -4.05
    ],
-   "heading": -14.7,
-   "place": "kitchen",
+   "heading": -157.1,
+   "place": "chest",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.16,
+    "weariness": 0.2,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.19
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.51,
-    "energy": -0.12
+    "mood": -0.42,
+    "energy": -0.2
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the hunger is heavy, but I will not let it eat the silence. I must feel something real before I go out.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1004.31,
+     -1.85
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 46,
-  "now": 1796298919.9,
+  "now": 1796299220.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2907,8 +2907,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4387047568570438,
-    "energy": -0.08134779620101135
+    "mood": -0.40632680270392874,
+    "energy": -0.05870700961547784
    },
    "interests": {},
    "threads": [
