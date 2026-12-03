@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T13:15:57-05:00",
+ "asOf": "2026-12-03T13:20:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T13:15:56-05:00",
+   "iso": "2026-12-03T13:20:56-05:00",
    "hour": 13,
-   "minute": 15,
+   "minute": 20,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.9,
+   "sun": 14.8,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,32 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": -14.7,
+   "place": "kitchen",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.74,
+    "weariness": 0.78,
     "company": 1.0,
     "itch": 0.99,
     "nerves": 0.1,
-    "thirst": 0.23
+    "thirst": 0.01
    },
    "feeling": {
-    "mood": -0.57,
-    "energy": -0.76
+    "mood": -0.37,
+    "energy": -0.52
    },
-   "thought": "the fire might make the heavy hunger feel lighter, even for a moment",
+   "thought": "my stomach is too heavy to carry anything yet",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a backpack"
+   ],
    "area": "home"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -22.76430724197218,
      47.75704140082951
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     -1001.9173218239594,
-     4.538557811120811
     ],
     "state": "placed"
    }
@@ -807,7 +800,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 47,
-  "now": 1796321757.6,
+  "now": 1796322057.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2905,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4747626684781769,
-    "energy": -0.7611815300698849
+    "mood": -0.41913581807511147,
+    "energy": -0.5393979593791014
    },
    "interests": {},
    "threads": [
