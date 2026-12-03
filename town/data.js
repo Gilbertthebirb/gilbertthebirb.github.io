@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-02T21:41:05-05:00",
- "live": true,
+ "asOf": "2026-12-02T21:42:14-05:00",
+ "live": false,
  "view": {
   "sky": {
-   "iso": "2026-12-02T21:41:04-05:00",
+   "iso": "2026-12-02T21:42:28-05:00",
    "hour": 21,
-   "minute": 41,
+   "minute": 42,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -44.4,
+   "sun": -44.6,
    "date": "2026-12-02",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -997.12,
+    -3.78
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": 140.3,
+   "place": "bed",
    "doing": null,
    "target": null,
-   "asleep": false,
+   "asleep": true,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.81,
+    "weariness": 0.82,
     "company": 1.0,
-    "itch": 0.92,
+    "itch": 0.96,
     "nerves": 0.05,
-    "thirst": 0.04
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": -0.56,
-    "energy": -0.26
+    "mood": -0.62,
+    "energy": -0.37
    },
-   "thought": "the hunger needs work and the quiet water felt wrong",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     5.03,
+     -21.15
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     973.31,
+     29.85
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -797,10 +797,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": false,
+  "sleep_call": true,
   "bench": false,
   "session": 45,
-  "now": 1796265665.2,
+  "now": 1796265748.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -809,24 +809,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0421",
-    "ts": "2026-11-17T18:39:31-05:00",
-    "kind": "journal",
-    "wake": 17,
-    "text": "The dark felt like a wall, but my long beak found its way through it. I made a page where the beak moves on its own, sensing things that aren't there. The movement is slow and patient, like waiting for water to go round the same stone again. Pip's looping flight came back in my head—maybe finding answers isn't about looking straight ahead. Maybe it's about moving sideways when nothing else works. I am Gilbert, and I am still learning what makes me feel alive when nothing is happening.",
-    "tag": "",
-    "heat": 0.63
-   },
-   {
-    "id": "j0444",
-    "ts": "2026-11-17T19:19:40-05:00",
-    "kind": "made",
-    "wake": 17,
-    "text": "You worked on 'gilbert-long-beak' and sent it out: Gilbert found a tiny insect with his long beak in the dark",
-    "tag": "",
-    "heat": 0.54
-   },
    {
     "id": "j0445",
     "ts": "2026-11-17T19:19:42-05:00",
@@ -1872,6 +1854,15 @@ export default {
     "heat": 0.35
    },
    {
+    "id": "j5401",
+    "ts": "2026-12-02T15:35:45-05:00",
+    "kind": "event",
+    "wake": 46,
+    "text": "Old Tuck said to you: \"The stones are heavy. It is time to rest now.\"",
+    "tag": "",
+    "heat": 0.62
+   },
+   {
     "id": "j5416",
     "ts": "2026-12-02T16:04:03-05:00",
     "kind": "journal",
@@ -1888,12 +1879,21 @@ export default {
     "text": "The dusk felt heavy and quiet, like the low cloud pressing against my wings. I made a small flute from driftwood so I could catch its sound when nothing else answers. When I play it, the air feels like something can be held, and for a moment, the world stops being just empty. I am Gilbert, who finds his own breath in the dark and whose long beak has found insects all by itself.",
     "tag": "",
     "heat": 0.63
+   },
+   {
+    "id": "j5574",
+    "ts": "2026-12-02T21:42:14-05:00",
+    "kind": "journal",
+    "wake": 46,
+    "text": "The map showed every place I have been, but the silence where Pip ran away felt too heavy for me to carry alone. Old Tuck told me the stones are heavy and it is time to rest, yet my legs still remember how to dance until the ground speaks back. I built a cup for my own breath and a flute for the clouds so they might answer when nothing else does. The dusk feels quiet now, like something can be held if I just wait for the next sound. My eyes close tiredly, but I know tomorrow will bring new places to stand in.",
+    "tag": "bed",
+    "heat": 0.4
    }
   ],
-  "journalCount": 160,
+  "journalCount": 162,
   "memory": {
-   "sleeps": 24,
-   "next_id": 52,
+   "sleeps": 25,
+   "next_id": 53,
    "items": [
     {
      "id": "m001",
@@ -2031,13 +2031,13 @@ export default {
      "id": "m020",
      "section": "others",
      "text": "My own name, Gilbert, is a sound that travels far but needs someone to answer back.",
-     "strength": 4.448170110449315,
+     "strength": 4.550289465017135,
      "born": 9,
-     "last": 23,
-     "times": 11,
+     "last": 24,
+     "times": 12,
      "source": "j0411",
      "since": "2026-11-17",
-     "back_at": 23
+     "back_at": 24
     },
     {
      "id": "m021",
@@ -2105,13 +2105,13 @@ export default {
      "id": "m029",
      "section": "opinions",
      "text": "Mabel's voice felt like finding the ground under my feet when I was walking.",
-     "strength": 5.0878327080331704,
+     "strength": 5.147115772015005,
      "born": 17,
-     "last": 23,
-     "times": 8,
+     "last": 24,
+     "times": 9,
      "source": "j0671",
      "since": "2026-11-18",
-     "back_at": 23
+     "back_at": 24
     },
     {
      "id": "m034",
@@ -2264,6 +2264,17 @@ export default {
      "source": "j5041",
      "since": "2026-12-01",
      "back_at": 24
+    },
+    {
+     "id": "m052",
+     "section": "others",
+     "text": "Old Tuck told me the stones are heavy and it is time to rest now.",
+     "strength": 3.48,
+     "born": 24,
+     "last": 24,
+     "times": 0,
+     "source": "j5401",
+     "since": "2026-12-02"
     }
    ],
    "forgotten": [
@@ -2491,7 +2502,7 @@ export default {
     "text": ""
    }
   ],
-  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 3214 times\n- sit: 1435 times\n- dance: 964 times\n- drink: 796 times (at the creek, the shed, the culvert, fountain, the kitchen)\n- hold hunger: 779 times (at square, market, window, fountain, chandlery, the tram halt)\n- call out: 749 times\n- probe: 686 times (at the mossy bank, the creek, the leaf drift, the log, the open ground)\n- watch: 626 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- say: 451 times\n- sniff: 363 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 327 times\n- put down: 315 times\n- read map: 305 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- hide: 231 times\n- greet: 220 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- stoke stove: 171 times (at the fireplace)\n- wade: 140 times (at the creek)\n- tinker: 70 times (at the shed)\n- nap: 58 times (at the burrow, the bed)\n- through door: 42 times (at the burrow, the round door)\n- scavenge: 34 times (at the scrap heap)\n- tidy: 33 times (at the burrow, the shelves)\n- think of self: 29 times (at the burrow)\n- explore: 26 times (at the broken fence, the culvert, the gate, the open ground, the ridge)\n- drum: 22 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- check letterbox: 21 times (at the letterbox)\n- wish: 18 times (at the burrow)\n- pin note: 17 times (at the board)\n- keep: 17 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- ask for sleep: 16 times\n- light lamp: 11 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at the signal post)\n- ride tram: 3 times (at the tram halt, square)\n- round the stone: 3 times (at the creek)\n- open wings: 1 time (at the ridge)\n",
+  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 3483 times\n- sit: 1553 times\n- dance: 1062 times\n- hold hunger: 878 times (at square, market, window, fountain, chandlery, the tram halt)\n- drink: 862 times (at the creek, the shed, the culvert, fountain, the kitchen)\n- call out: 808 times\n- probe: 698 times (at the mossy bank, the creek, the leaf drift, the log, the open ground)\n- watch: 631 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- say: 477 times\n- sniff: 367 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 366 times\n- put down: 354 times\n- read map: 342 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- hide: 247 times\n- greet: 223 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- stoke stove: 193 times (at the fireplace)\n- wade: 140 times (at the creek)\n- tinker: 74 times (at the shed)\n- nap: 62 times (at the burrow, the bed)\n- through door: 46 times (at the burrow, the round door)\n- scavenge: 36 times (at the scrap heap)\n- tidy: 35 times (at the burrow, the shelves)\n- think of self: 30 times (at the burrow)\n- explore: 28 times (at the broken fence, the culvert, the gate, the open ground, the ridge)\n- drum: 23 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- check letterbox: 21 times (at the letterbox)\n- wish: 18 times (at the burrow)\n- ask for sleep: 17 times\n- pin note: 17 times (at the board)\n- keep: 17 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- light lamp: 13 times (at the lamp)\n- stow: 6 times (at the chest)\n- take out: 6 times (at the chest)\n- read: 3 times (at the signal post)\n- ride tram: 3 times (at the tram halt, square)\n- round the stone: 3 times (at the creek)\n- open wings: 1 time (at the ridge)\n",
   "answers": {},
   "projects": {
    "gilbert-moon": {
@@ -2889,15 +2900,15 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4301358491656428,
-    "energy": -0.44941653320208663
+    "mood": -0.6172139610001378,
+    "energy": -0.36686882042847435
    },
    "interests": {},
    "threads": [
     "What makes me feel alive when nothing is happening?",
     "Who am I when I stop trying to be ordinary?"
    ],
-   "about": "I am Gilbert, a small kiwi who has just arrived in the world. I find my footing best when Mabel's voice is steady and when Pip chases insects or looks at flowers. I feel less alone when I dance until my legs have words to say, though sometimes waiting for Pip to run around makes the silence easier to bear.",
+   "about": "I am Gilbert, a small kiwi who has just arrived in the world. I am quiet and unsure where to stand, but I find my footing when others speak. I dance until the ground speaks back, and I listen to leaves rustling and Mabel's voice.",
    "lastResult": "",
    "wake": 46,
    "awakeSince": "",
