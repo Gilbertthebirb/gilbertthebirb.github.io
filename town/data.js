@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T08:00:20-05:00",
+ "asOf": "2026-12-03T08:05:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T08:00:20-05:00",
+   "iso": "2026-12-03T08:05:20-05:00",
    "hour": 8,
-   "minute": 0,
-   "phase": "night",
-   "words": "the last of the night",
-   "sun": -6.2,
+   "minute": 5,
+   "phase": "dawn",
+   "words": "first light",
+   "sun": -5.5,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,21 +27,23 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.15,
-    "weariness": 0.5,
-    "company": 0.46,
-    "itch": 1.0,
+    "belly": 0.19,
+    "weariness": 0.54,
+    "company": 0.29,
+    "itch": 0.92,
     "nerves": 0.05,
-    "thirst": 0.24
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": 0.47,
-    "energy": 0.07
+    "mood": 0.64,
+    "energy": -0.02
    },
-   "thought": "",
+   "thought": "the drum needs quiet so it can speak",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a jar lid"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I heard it right through 'em, but I'm not going to listen to a single one of those bone stories.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -690,20 +692,11 @@ export default {
   },
   "objects": [
    {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     -20.91403220715259,
-     48.02114783524092
-    ],
-    "state": "placed"
-   },
-   {
     "id": "o19-4553",
     "name": "a hand drum",
     "pos": [
-     -21.53766532710513,
-     47.91093323943137
+     -22.76430724197218,
+     47.75704140082951
     ],
     "state": "placed"
    },
@@ -807,7 +800,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 46,
-  "now": 1796302820.6,
+  "now": 1796303120.6,
   "visitors": {},
   "letters": [],
   "took": [],
