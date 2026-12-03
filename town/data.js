@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T08:40:21-05:00",
+ "asOf": "2026-12-03T08:45:21-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T08:40:20-05:00",
+   "iso": "2026-12-03T08:45:20-05:00",
    "hour": 8,
-   "minute": 40,
+   "minute": 45,
    "phase": "dawn",
    "words": "first light",
-   "sun": -1.1,
+   "sun": -0.5,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -71.6,
    "place": "creek",
-   "doing": "wade",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.19,
+    "belly": 0.23,
     "weariness": 1.0,
-    "company": 0.42,
-    "itch": 0.86,
+    "company": 0.51,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.14
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": 0.17,
-    "energy": -0.72
+    "mood": 0.07,
+    "energy": -0.74
    },
-   "thought": "the water throw tells me where my legs want to go",
+   "thought": "the cold in my legs needs something warm, maybe I can poke a bit of earth until it feels like Mabel's voice comes back",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1009.49,
+     12.56
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     986.58,
-     -17.29
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 46,
-  "now": 1796305220.9,
+  "now": 1796305521.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2907,8 +2907,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.245405688998419,
-    "energy": -0.695104629641811
+    "mood": 0.1075584418648936,
+    "energy": -0.7332622155937607
    },
    "interests": {},
    "threads": [
