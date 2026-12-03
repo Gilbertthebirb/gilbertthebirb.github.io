@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T14:30:58-05:00",
+ "asOf": "2026-12-03T18:34:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T14:30:58-05:00",
-   "hour": 14,
-   "minute": 30,
-   "phase": "day",
-   "words": "the middle of the day",
-   "sun": 11.5,
+   "iso": "2026-12-03T18:34:52-05:00",
+   "hour": 18,
+   "minute": 34,
+   "phase": "night",
+   "words": "evening, and dark",
+   "sun": -16.7,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "mist",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -2.97,
+    8.39
    ],
-   "heading": -71.6,
-   "place": "creek",
+   "heading": 142.1,
+   "place": null,
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.25,
-    "weariness": 0.84,
-    "company": 1.0,
+    "belly": 0.75,
+    "weariness": 0.3,
+    "company": 0.85,
     "itch": 1.0,
-    "nerves": 0.12,
-    "thirst": 0.18
+    "nerves": 0.3,
+    "thirst": 0.65
    },
    "feeling": {
-    "mood": -0.16,
-    "energy": -0.61
+    "mood": -0.52,
+    "energy": -0.21
    },
-   "thought": "the water throwing at the bank tells me where to stand when I feel heavy and slow; it makes my legs say words",
+   "thought": "The dark is too heavy and my hunger screams; I must make noise so I can find a place to be alive again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9,
+     13
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12,
+     20
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1001.8,
-     -5.7
+     1016.0,
+     22
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -680,7 +680,7 @@ export default {
     "name": "Sister Kettle",
     "pos": [
      1010.0,
-     27.0
+     27
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -806,8 +806,8 @@ export default {
   "quiet": false,
   "sleep_call": false,
   "bench": false,
-  "session": 47,
-  "now": 1796326258.3,
+  "session": 48,
+  "now": 1796340893.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3303614678337934,
-    "energy": -0.6280444382561174
+    "mood": -0.5187537092831744,
+    "energy": -0.24232270915265766
    },
    "interests": {},
    "threads": [
@@ -2922,7 +2922,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who is quiet and unsure where to stand until I find the ground. I enjoy the sound of Mabel's voice and leaves rustling, but I fear the silence when no one answers and the sudden quiet when Mabel stops watching. I dance until my legs have words to say and sometimes make the wood sing so others can listen.",
    "lastResult": "",
-   "wake": 48,
+   "wake": 49,
    "awakeSince": "",
    "lastDream": "The laughter made the darkness smaller than before. My brown feathers match the empty sky where Pip flew away."
   }
