@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T18:44:53-05:00",
+ "asOf": "2026-12-03T18:49:53-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T18:44:52-05:00",
+   "iso": "2026-12-03T18:49:52-05:00",
    "hour": 18,
-   "minute": 44,
+   "minute": 49,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -18.2,
+   "sun": -18.9,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,12 +27,12 @@ export default {
    "target": "city",
    "asleep": false,
    "needs": {
-    "belly": 0.53,
+    "belly": 0.57,
     "weariness": 0.37,
-    "company": 0.88,
-    "itch": 0.97,
+    "company": 0.96,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.11
+    "thirst": 0.15
    },
    "feeling": {
     "mood": 0.18,
@@ -619,8 +619,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -652,8 +652,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -663,8 +663,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1027.38,
-     -8.15
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -674,8 +674,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     982.19,
+     -1.8
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -685,8 +685,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Silence is better than noise, Gilbert. Let the garden rest.\"",
@@ -813,7 +813,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796341493.7,
+  "now": 1796341793.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2918,8 +2918,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.18660709971795553,
-    "energy": 0.0010793854747284948
+    "mood": 0.05714058995390078,
+    "energy": -0.23205358314956948
    },
    "interests": {},
    "threads": [
