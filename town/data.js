@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T14:20:58-05:00",
+ "asOf": "2026-12-03T14:25:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T14:20:58-05:00",
+   "iso": "2026-12-03T14:25:58-05:00",
    "hour": 14,
-   "minute": 20,
+   "minute": 25,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 12.1,
+   "sun": 11.8,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    5.0,
-    -22.0
+    0.0,
+    0.0
    ],
-   "heading": 167.2,
-   "place": "drift",
-   "doing": null,
-   "target": null,
+   "heading": 108.4,
+   "place": "burrow",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.47,
-    "weariness": 0.83,
+    "belly": 0.51,
+    "weariness": 0.84,
     "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.12
+    "nerves": 0.16,
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": -0.5,
-    "energy": -0.62
+    "mood": -0.38,
+    "energy": -0.5
    },
-   "thought": "hungry and tired but need to feel the ground again",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.96,
-     13.14
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 47,
-  "now": 1796325658.2,
+  "now": 1796325958.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5424005846525509,
-    "energy": -0.5442999950846377
+    "mood": -0.35824164598996233,
+    "energy": -0.597942511728418
    },
    "interests": {},
    "threads": [
