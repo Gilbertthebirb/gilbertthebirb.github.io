@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T20:29:54-05:00",
+ "asOf": "2026-12-03T20:34:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T20:29:54-05:00",
+   "iso": "2026-12-03T20:34:54-05:00",
    "hour": 20,
-   "minute": 29,
+   "minute": 34,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -34.1,
+   "sun": -34.8,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    1996.55,
-    -0.6
+    2002.7,
+    -2.75
    ],
-   "heading": -90.0,
-   "place": "shop_baking",
+   "heading": 104.2,
+   "place": "shop_seeds",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.51,
-    "weariness": 0.72,
-    "company": 0.44,
+    "belly": 0.55,
+    "weariness": 0.76,
+    "company": 0.52,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.24
+    "thirst": 0.27
    },
    "feeling": {
     "mood": 0.37,
-    "energy": -0.29
+    "energy": -0.24
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "The silence feels heavy and sharp without her watching; I need to find the ground again before I run.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     11.64,
-     23.64
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796347794.8,
+  "now": 1796348094.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2916,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4739235539341531,
-    "energy": -0.07670089570833194
+    "mood": 0.30384443484900847,
+    "energy": -0.3558433570678514
    },
    "interests": {},
    "threads": [
