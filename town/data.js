@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T12:25:58-05:00",
+ "asOf": "2026-12-04T12:30:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T12:25:58-05:00",
+   "iso": "2026-12-04T12:30:58-05:00",
    "hour": 12,
-   "minute": 25,
+   "minute": 30,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 15.1,
+   "sun": 15.2,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "mist",
   "bird": {
    "pos": [
     -22.0,
@@ -27,21 +27,23 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.1,
-    "weariness": 0.51,
-    "company": 0.56,
-    "itch": 1.0,
+    "belly": 0.14,
+    "weariness": 0.55,
+    "company": 0.5,
+    "itch": 0.92,
     "nerves": 0.15,
-    "thirst": 0.16
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.23,
-    "energy": -0.56
+    "mood": 0.51,
+    "energy": -0.55
    },
-   "thought": "",
+   "thought": "the weight on my wings feels like too much for now; i need to feel the ground with just my beak",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a jar lid"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Yes. Always.\"",
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Actually, Gilbert! The shadows are moving like they're waiting to dance with us! Look over there at the flowers! They wiggle and it's so fun! You think they can hear?…\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     997.13,
+     0.12
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1011.08,
+     16.26
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -690,20 +692,11 @@ export default {
   },
   "objects": [
    {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     -21.013162568349237,
-     47.7479213704628
-    ],
-    "state": "placed"
-   },
-   {
     "id": "o19-4553",
     "name": "a hand drum",
     "pos": [
-     -21.62731394706641,
-     47.69668480819407
+     -22.46120102599067,
+     48.15955114838972
     ],
     "state": "placed"
    },
@@ -811,7 +804,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796405158.5,
+  "now": 1796405458.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2945,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.22738996106025303,
-    "energy": -0.555176705605182
+    "mood": 0.545221999659698,
+    "energy": -0.5541504375277769
    },
    "interests": {},
    "threads": [
