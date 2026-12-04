@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:50:58-05:00",
+ "asOf": "2026-12-04T11:55:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:50:58-05:00",
+   "iso": "2026-12-04T11:55:58-05:00",
    "hour": 11,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "morning",
-   "sun": 14.4,
+   "sun": 14.6,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    59.62,
-    13.8
+    -997.12,
+    -3.78
    ],
-   "heading": -77.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "log",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.11,
-    "weariness": 0.84,
-    "company": 0.48,
+    "belly": 0.15,
+    "weariness": 0.85,
+    "company": 0.06,
     "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.31
+    "nerves": 0.0,
+    "thirst": 0.35
    },
    "feeling": {
-    "mood": -0.1,
-    "energy": -0.43
+    "mood": 0.45,
+    "energy": -0.23
    },
-   "thought": "the ground feels flat here; maybe the roots will offer a crack I can test with my beak.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,12 +624,12 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
-     "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
-     "t": 1796244511.1
+     "text": "Old Tuck said to you: \"Yes. Always.\"",
+     "t": 1796403177.1
     }
    },
    "pip": {
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796403058.1,
+  "now": 1796403358.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.006841964820004445,
-    "energy": -0.5651387188662944
+    "mood": 0.4660842131300761,
+    "energy": -0.19107978023296124
    },
    "interests": {},
    "threads": [
