@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T15:16:00-05:00",
+ "asOf": "2026-12-04T15:21:24-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T15:16:00-05:00",
+   "iso": "2026-12-04T15:21:24-05:00",
    "hour": 15,
-   "minute": 16,
+   "minute": 21,
    "phase": "day",
    "words": "afternoon",
-   "sun": 7.9,
+   "sun": 7.4,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -3.0,
-    -46.0
+    16.0,
+    -9.0
    ],
-   "heading": 158.7,
-   "place": "fence",
-   "doing": "sit",
+   "heading": 119.4,
+   "place": "shed",
+   "doing": "tinker",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.08,
+    "belly": 0.12,
     "weariness": 0.62,
-    "company": 0.32,
-    "itch": 0.95,
+    "company": 0.41,
+    "itch": 1.0,
     "nerves": 0.15,
-    "thirst": 0.45
+    "thirst": 0.49
    },
    "feeling": {
-    "mood": 0.14,
-    "energy": -0.27
+    "mood": 0.11,
+    "energy": -0.42
    },
-   "thought": "my legs have said enough today, i need a minute before i feel like going again",
+   "thought": "something is moving near my feet",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -20.23,
+     6.67
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1006.56,
-     9.87
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -809,9 +809,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": false,
+  "bench": true,
   "session": 50,
-  "now": 1796415360.3,
+  "now": 1796415684.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2956,6 +2956,14 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-legs-sound/",
     "note": "Gilbert builds a box that catches the sound of his heavy steps on the ground"
+   },
+   "gilbert-voice-mirror": {
+    "title": "gilbert voice mirror",
+    "description": "a small mirror that holds the sound of Gilbert's own voice when the world is quiet",
+    "status": "making",
+    "pages": false,
+    "url": null,
+    "note": "Gilbert builds a mirror to catch his own voice when the world is too quiet"
    }
   },
   "now": {
