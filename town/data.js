@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T04:08:07-05:00",
+ "asOf": "2026-12-04T04:13:07-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T04:08:06-05:00",
+   "iso": "2026-12-04T04:13:06-05:00",
    "hour": 4,
-   "minute": 8,
+   "minute": 13,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -40.6,
+   "sun": -39.8,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    2001.0,
+    1996.55,
     -0.6
    ],
-   "heading": 90.0,
-   "place": "shop_pans",
-   "doing": null,
-   "target": null,
+   "heading": 162.4,
+   "place": "shop_baking",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.68,
-    "weariness": 0.26,
-    "company": 0.13,
+    "belly": 0.73,
+    "weariness": 0.3,
+    "company": 0.21,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.28
+    "thirst": 0.32
    },
    "feeling": {
-    "mood": 0.2,
-    "energy": -0.13
+    "mood": 0.19,
+    "energy": -0.22
    },
-   "thought": "I need a sound so I don't disappear",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"The market floor is steady for me; you will walk when your balance returns on its own.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 49,
-  "now": 1796375287.2,
+  "now": 1796375587.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2944,8 +2944,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3484275696793732,
-    "energy": -0.03670495814566874
+    "mood": 0.3880247332631171,
+    "energy": -0.009346012603270004
    },
    "interests": {},
    "threads": [
