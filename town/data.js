@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T19:14:54-05:00",
+ "asOf": "2026-12-03T19:19:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T19:14:54-05:00",
+   "iso": "2026-12-03T19:19:54-05:00",
    "hour": 19,
-   "minute": 14,
+   "minute": 19,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -22.7,
+   "sun": -23.4,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    988.4,
-    26.7
+    982.5,
+    0.75
    ],
-   "heading": -106.8,
-   "place": "harbour_watch",
+   "heading": 161.2,
+   "place": "tea",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.48,
-    "weariness": 0.57,
-    "company": 0.13,
-    "itch": 1.0,
+    "belly": 0.22,
+    "weariness": 0.6,
+    "company": 0.21,
+    "itch": 0.99,
     "nerves": 0.05,
-    "thirst": 0.31
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": 0.57,
-    "energy": 0.32
+    "mood": 0.61,
+    "energy": -0.05
    },
-   "thought": "listen for Mabel's hum and feel what makes me wake up here",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1009.74,
-     2.53
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"That sounds like a badger root, not a crunchy treat for us both. Please keep your garden tidy so our food stays safe.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796343294.2,
+  "now": 1796343594.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.6142058571278033,
-    "energy": 0.43175932388128774
+    "mood": 0.6580351338934647,
+    "energy": 0.21911608702487823
    },
    "interests": {},
    "threads": [
