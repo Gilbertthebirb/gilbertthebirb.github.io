@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T12:20:58-05:00",
+ "asOf": "2026-12-04T12:25:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T12:20:58-05:00",
+   "iso": "2026-12-04T12:25:58-05:00",
    "hour": 12,
-   "minute": 20,
+   "minute": 25,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.1,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    168.72,
-    -10.93
+    -22.0,
+    47.0
    ],
-   "heading": -80.3,
-   "place": null,
-   "doing": "walk_to",
-   "target": "moss",
+   "heading": -20.3,
+   "place": "culvert",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.06,
+    "belly": 0.1,
     "weariness": 0.51,
-    "company": 0.48,
-    "itch": 0.9,
+    "company": 0.56,
+    "itch": 1.0,
     "nerves": 0.15,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": 0.24,
-    "energy": -0.24
+    "mood": 0.23,
+    "energy": -0.56
    },
-   "thought": "the moss feels like ground that wants to talk back instead of being silent",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.11,
-     12.17
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796404858.5,
+  "now": 1796405158.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.34317656710263317,
-    "energy": -0.1306818112976443
+    "mood": 0.22738996106025303,
+    "energy": -0.555176705605182
    },
    "interests": {},
    "threads": [
