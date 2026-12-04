@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T03:33:06-05:00",
+ "asOf": "2026-12-04T03:38:06-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T03:33:06-05:00",
+   "iso": "2026-12-04T03:38:06-05:00",
    "hour": 3,
-   "minute": 33,
+   "minute": 38,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -45.6,
+   "sun": -44.9,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    1006.0,
-    10.0
+    993.8,
+    -5.5
    ],
-   "heading": 7.9,
-   "place": "fountain",
-   "doing": null,
-   "target": null,
+   "heading": 141.0,
+   "place": "tram_office",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
-    "weariness": 0.08,
-    "company": 0.55,
+    "belly": 0.73,
+    "weariness": 0.09,
+    "company": 0.57,
     "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.05
+    "nerves": 0.1,
+    "thirst": 0.08
    },
    "feeling": {
-    "mood": -0.37,
-    "energy": -0.17
+    "mood": 0.15,
+    "energy": 0.43
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "The hunger is a good edge; I will hold it here until the bell rings again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16,
-     -9
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10
+     1027.22,
+     -9.27
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
@@ -679,12 +679,12 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10
+     1007.06,
+     14.51
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
-     "t": 1796343777.7
+     "t": 1796373188.8
     }
    }
   },
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 49,
-  "now": 1796373186.8,
+  "now": 1796373486.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2944,8 +2944,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5988683890664561,
-    "energy": -0.5250726314630549
+    "mood": -0.0941505180373332,
+    "energy": 0.16388354923099366
    },
    "interests": {},
    "threads": [
@@ -2956,7 +2956,7 @@ export default {
    "lastResult": "",
    "wake": 50,
    "awakeSince": "",
-   "lastDream": "The laughter made the darkness smaller than before. My brown feathers match the empty sky where Pip flew away."
+   "lastDream": "I hit a hollow reed until I felt the dark listening, then saw something small run through the leaves and vanish, leaving rings on the water."
   }
  }
 };
