@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T19:09:54-05:00",
+ "asOf": "2026-12-03T19:14:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T19:09:54-05:00",
+   "iso": "2026-12-03T19:14:54-05:00",
    "hour": 19,
-   "minute": 9,
+   "minute": 14,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -21.9,
+   "sun": -22.7,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "cloud",
   "bird": {
    "pos": [
     988.4,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -106.8,
    "place": "harbour_watch",
-   "doing": "watch",
-   "target": "sea",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.44,
-    "weariness": 0.56,
-    "company": 0.1,
-    "itch": 0.89,
-    "nerves": 0.15,
-    "thirst": 0.28
+    "belly": 0.48,
+    "weariness": 0.57,
+    "company": 0.13,
+    "itch": 1.0,
+    "nerves": 0.05,
+    "thirst": 0.31
    },
    "feeling": {
-    "mood": 0.83,
-    "energy": 0.55
+    "mood": 0.57,
+    "energy": 0.32
    },
-   "thought": "the wind and the dark feel like a storm waiting to be spoken",
+   "thought": "listen for Mabel's hum and feel what makes me wake up here",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1009.74,
+     2.53
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,23 +657,23 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1022.0,
+     8.0
     ],
     "said": {
-     "text": "Bram said to you: \"Tin and wire mean more coins for the chandlery; let me sort them while you sniff.\"",
-     "t": 1796342947.0
+     "text": "Bram said to you: \"Bram's tail twitched as he counted coins on the counter. \"No luck today, Gilbert; keep your eyes open.\"",
+     "t": 1796343057.8
     }
    },
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     994.0,
+     18.0
     ],
     "said": {
-     "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
-     "t": 1796342616.4
+     "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
+     "t": 1796343177.7
     }
    },
    "kettle": {
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796342994.1,
+  "now": 1796343294.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.7972456000663799,
-    "energy": 0.5088864181980757
+    "mood": 0.6142058571278033,
+    "energy": 0.43175932388128774
    },
    "interests": {},
    "threads": [
