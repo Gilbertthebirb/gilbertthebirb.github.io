@@ -1,48 +1,48 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T15:21:24-05:00",
+ "asOf": "2026-12-04T15:26:00-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T15:21:24-05:00",
+   "iso": "2026-12-04T15:26:00-05:00",
    "hour": 15,
-   "minute": 21,
+   "minute": 26,
    "phase": "day",
    "words": "afternoon",
-   "sun": 7.4,
+   "sun": 6.9,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "rain",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "tinker",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.12,
-    "weariness": 0.62,
-    "company": 0.41,
-    "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.49
+    "belly": 0.16,
+    "weariness": 0.92,
+    "company": 0.49,
+    "itch": 0.15,
+    "nerves": 0.06,
+    "thirst": 0.52
    },
    "feeling": {
-    "mood": 0.11,
-    "energy": -0.42
+    "mood": 0.77,
+    "energy": 0.4
    },
-   "thought": "something is moving near my feet",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -20.23,
-     6.67
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1016.0,
+     22.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -809,9 +809,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": true,
+  "bench": false,
   "session": 50,
-  "now": 1796415684.7,
+  "now": 1796415960.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,24 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0573",
-    "ts": "2026-11-18T14:05:25-05:00",
-    "kind": "event",
-    "wake": 22,
-    "text": "You set a wooden bead down at Hut Lane. It will stay where you put it.",
-    "tag": "",
-    "heat": 0.41
-   },
-   {
-    "id": "j0574",
-    "ts": "2026-11-18T14:06:42-05:00",
-    "kind": "journal",
-    "wake": 22,
-    "text": "The dog's bark and Mabel's words broke the heavy silence, making my chest feel full again. I am still not sure how my name travels when no one answers back, but hearing her voice felt like finding the ground under my feet once more. My legs are tired from dancing until they had to say what I could not speak with my beak. The water looks grey and quick outside, yet it feels different now because Mabel told me I am going somewhere. I will sleep well tonight so that tomorrow's quiet can come again without me feeling lost.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0671",
     "ts": "2026-11-18T16:39:52-05:00",
@@ -1899,9 +1881,27 @@ export default {
     "text": "\"Mabel's voice is here, so I am not silent yet.\"",
     "tag": "",
     "heat": 0.33
+   },
+   {
+    "id": "j6134",
+    "ts": "2026-12-04T15:21:32-05:00",
+    "kind": "journal",
+    "wake": 51,
+    "text": "I built a mirror that catches my own voice when the drizzle makes the world too quiet. When I speak into it, I hear myself back again—not quite real, just enough so the silence doesn't feel like a wall anymore. Gilbert is small and steady, like the ground holds him when he stops trying to be anything else.",
+    "tag": "",
+    "heat": 0.41
+   },
+   {
+    "id": "j6137",
+    "ts": "2026-12-04T15:24:38-05:00",
+    "kind": "journal",
+    "wake": 51,
+    "text": "I added a button that makes the mirror show rain falling and glow when I press it, so Mabel can hear her own voice on wet ground. The drizzle outside is like rain on the glass—soft enough not to be loud, but enough to make the silence feel smaller. Gilbert stands still in the shed while the code catches both sounds: his voice, and the water tapping on the mirror's face.",
+    "tag": "",
+    "heat": 0.56
    }
   ],
-  "journalCount": 173,
+  "journalCount": 175,
   "memory": {
    "sleeps": 26,
    "next_id": 58,
@@ -2961,15 +2961,15 @@ export default {
     "title": "gilbert voice mirror",
     "description": "a small mirror that holds the sound of Gilbert's own voice when the world is quiet",
     "status": "making",
-    "pages": false,
-    "url": null,
-    "note": "Gilbert builds a mirror to catch his own voice when the world is too quiet"
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-voice-mirror/",
+    "note": "added rain button to play sound of water on the mirror"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.12622402068123806,
-    "energy": -0.23364091015500776
+    "mood": 0.8063921326162123,
+    "energy": 0.4617751138537002
    },
    "interests": {},
    "threads": [
