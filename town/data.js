@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:05:57-05:00",
+ "asOf": "2026-12-04T11:10:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:05:56-05:00",
+   "iso": "2026-12-04T11:10:56-05:00",
    "hour": 11,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "morning",
-   "sun": 12.4,
+   "sun": 12.7,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,30 +18,33 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -22.0,
+    47.0
    ],
-   "heading": -71.6,
-   "place": "creek",
-   "doing": "watch",
-   "target": "pip",
+   "heading": 2.9,
+   "place": "culvert",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.03,
-    "weariness": 0.47,
-    "company": 0.03,
-    "itch": 1.0,
+    "belly": 0.07,
+    "weariness": 0.51,
+    "company": 0.02,
+    "itch": 0.98,
     "nerves": 0.15,
-    "thirst": 0.01
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": 0.75,
-    "energy": 0.48
+    "mood": 0.56,
+    "energy": 0.04
    },
-   "thought": "I need to see what makes him move before I move again.",
+   "thought": "the lid feels like a drum too; it matches what I have.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a jar lid",
+    "a hand drum"
+   ],
    "area": "town"
   },
   "places": {
@@ -613,8 +616,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +627,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,19 +638,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
-     "text": "Pip said to you: \"Oh, that's nice! But did you know kiwis are blind? Well, maybe they see in dark places!\"",
-     "t": 1796400233.6
+     "text": "Pip said to you: \"Oh hi Gilbert! Did you see the blue butterfly? It was so pretty... wait, did you drop your feather again? Oh bother.\"",
+     "t": 1796400414.3
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +660,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +671,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -689,24 +692,6 @@ export default {
    }
   },
   "objects": [
-   {
-    "id": "o12-2069",
-    "name": "a jar lid",
-    "pos": [
-     -21.294576623136344,
-     48.009496739445964
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o19-4553",
-    "name": "a hand drum",
-    "pos": [
-     -22.76430724197218,
-     47.75704140082951
-    ],
-    "state": "placed"
-   },
    {
     "id": "o21-4555",
     "name": "a backpack",
@@ -811,7 +796,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796400357.4,
+  "now": 1796400657.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2937,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2160547449511419,
-    "energy": -0.41368251306259995
+    "mood": 0.6107391155819211,
+    "energy": 0.146909807685221
    },
    "interests": {},
    "threads": [
