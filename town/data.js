@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:25:57-05:00",
+ "asOf": "2026-12-04T11:30:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:25:56-05:00",
+   "iso": "2026-12-04T11:30:56-05:00",
    "hour": 11,
-   "minute": 25,
+   "minute": 30,
    "phase": "day",
    "words": "morning",
-   "sun": 13.4,
+   "sun": 13.7,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    9.0,
-    13.0
+    75.92,
+    -7.4
    ],
-   "heading": 137.6,
-   "place": "board",
-   "doing": "watch",
-   "target": "mabel",
+   "heading": 107.0,
+   "place": null,
+   "doing": "walk_to",
+   "target": "ridge",
    "asleep": false,
    "needs": {
-    "belly": 0.2,
-    "weariness": 0.62,
+    "belly": 0.24,
+    "weariness": 0.65,
     "company": 0.14,
-    "itch": 1.0,
+    "itch": 0.98,
     "nerves": 0.15,
-    "thirst": 0.15
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": 0.8,
-    "energy": 0.83
+    "mood": 0.67,
+    "energy": -0.14
    },
-   "thought": "The mist is still and my shadow feels heavy; I need to feel the ground again before I move.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,12 +613,12 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
-     "text": "Mabel said to you: \"Your shadow is only as light as your sleep, boy. I see you didn't move a feather since last night.\"",
-     "t": 1796401517.4
+     "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
+     "t": 1796401602.0
     }
    },
    "tuck": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Actually, Gilbert! The shadows are moving like they're waiting to dance with us! Look over there at the flowers! They wiggle and it's so fun! You think they can hear?…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796401557.6,
+  "now": 1796401857.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.7794063055922816,
-    "energy": 0.6631773762638069
+    "mood": 0.6141144963544787,
+    "energy": 0.22964404432897811
    },
    "interests": {},
    "threads": [
