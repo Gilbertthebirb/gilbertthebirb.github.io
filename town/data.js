@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:00:57-05:00",
+ "asOf": "2026-12-04T11:05:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:00:56-05:00",
+   "iso": "2026-12-04T11:05:56-05:00",
    "hour": 11,
-   "minute": 0,
+   "minute": 5,
    "phase": "day",
    "words": "morning",
-   "sun": 12.1,
+   "sun": 12.4,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -0.67,
-    -10.22
+    -24.0,
+    8.0
    ],
-   "heading": 3.7,
-   "place": null,
-   "doing": "walk_to",
-   "target": "burrow",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": "watch",
+   "target": "pip",
    "asleep": false,
    "needs": {
-    "belly": 0.29,
+    "belly": 0.03,
     "weariness": 0.47,
-    "company": 0.58,
-    "itch": 0.93,
+    "company": 0.03,
+    "itch": 1.0,
     "nerves": 0.15,
-    "thirst": 0.27
+    "thirst": 0.01
    },
    "feeling": {
-    "mood": 0.27,
-    "energy": -0.33
+    "mood": 0.75,
+    "energy": 0.48
    },
-   "thought": "I need the safety of Mabel's voice and not be alone in this mist again.",
+   "thought": "I need to see what makes him move before I move again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,12 +635,12 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -24.0,
+     8.0
     ],
     "said": {
-     "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
-     "t": 1796341085.0
+     "text": "Pip said to you: \"Oh, that's nice! But did you know kiwis are blind? Well, maybe they see in dark places!\"",
+     "t": 1796400233.6
     }
    },
    "odile": {
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     992.74,
-     28.01
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796400057.3,
+  "now": 1796400357.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.1699605943736655,
-    "energy": -0.23775632782072847
+    "mood": 0.2160547449511419,
+    "energy": -0.41368251306259995
    },
    "interests": {},
    "threads": [
