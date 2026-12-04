@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:15:57-05:00",
+ "asOf": "2026-12-04T11:20:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:15:56-05:00",
+   "iso": "2026-12-04T11:20:56-05:00",
    "hour": 11,
-   "minute": 15,
+   "minute": 20,
    "phase": "day",
    "words": "morning",
-   "sun": 12.9,
+   "sun": 13.2,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,32 +18,30 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -22.0,
-    47.0
+    9.0,
+    13.0
    ],
-   "heading": 2.9,
-   "place": "culvert",
-   "doing": null,
-   "target": null,
+   "heading": 137.6,
+   "place": "board",
+   "doing": "sniff",
+   "target": "board",
    "asleep": false,
    "needs": {
-    "belly": 0.12,
+    "belly": 0.16,
     "weariness": 0.58,
-    "company": 0.1,
-    "itch": 0.92,
-    "nerves": 0.18,
-    "thirst": 0.08
+    "company": 0.11,
+    "itch": 1.0,
+    "nerves": 0.17,
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": 0.41,
-    "energy": -0.32
+    "mood": 0.59,
+    "energy": 0.1
    },
-   "thought": "my legs need rest, not movement",
+   "thought": "the smell of Mabel's voice is in the mist; I need a word before the silence takes me.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a jar lid"
-   ],
+   "carrying": [],
    "area": "town"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -637,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Pip said to you: \"Oh hi Gilbert! Did you see the blue butterfly? It was so pretty... wait, did you drop your feather again? Oh bother.\"",
-     "t": 1796400414.3
+     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
+     "t": 1796401211.3
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -691,6 +689,15 @@ export default {
    }
   },
   "objects": [
+   {
+    "id": "o12-2069",
+    "name": "a jar lid",
+    "pos": [
+     -21.013162568349237,
+     47.7479213704628
+    ],
+    "state": "placed"
+   },
    {
     "id": "o19-4553",
     "name": "a hand drum",
@@ -804,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796400957.5,
+  "now": 1796401257.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2945,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3052705159400469,
-    "energy": -0.33067087880046897
+    "mood": 0.3545645890311704,
+    "energy": -0.5819732087124079
    },
    "interests": {},
    "threads": [
