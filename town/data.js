@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T20:39:54-05:00",
+ "asOf": "2026-12-03T20:44:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T20:39:54-05:00",
+   "iso": "2026-12-03T20:44:54-05:00",
    "hour": 20,
-   "minute": 39,
+   "minute": 44,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -35.6,
+   "sun": -36.4,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    1996.55,
+    1994.2,
     -0.6
    ],
    "heading": -90.0,
-   "place": "shop_baking",
-   "doing": "hide",
-   "target": "",
+   "place": "shop_breakfast",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.59,
-    "weariness": 0.79,
-    "company": 0.45,
+    "belly": 0.63,
+    "weariness": 0.83,
+    "company": 0.39,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.3
+    "thirst": 0.34
    },
    "feeling": {
-    "mood": 0.3,
-    "energy": -0.54
+    "mood": 0.1,
+    "energy": -0.47
    },
-   "thought": "the dark is getting heavy and my hunger feels too loud; I will wait for Mabel's sound before I move again.",
+   "thought": "the dark is heavy when no one answers; I need the sound of my own feet on the shelf to remember I am still.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1013.38,
+     -4.75
     ],
     "said": {
      "text": "Odile said to you: \"You are too loud for the market today. Please lower your voice so I can trade properly.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796348394.9,
+  "now": 1796348695.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2916,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.30985724535612735,
-    "energy": -0.5393272046283427
+    "mood": 0.09971277143727175,
+    "energy": -0.4813995965847494
    },
    "interests": {},
    "threads": [
