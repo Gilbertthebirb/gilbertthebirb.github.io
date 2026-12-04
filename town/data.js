@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T20:04:54-05:00",
+ "asOf": "2026-12-03T20:09:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T20:04:54-05:00",
+   "iso": "2026-12-03T20:09:54-05:00",
    "hour": 20,
-   "minute": 4,
+   "minute": 9,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -30.3,
+   "sun": -31.1,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "cloud",
   "bird": {
    "pos": [
-    988.4,
-    26.7
+    1010.0,
+    27.0
    ],
-   "heading": 39.3,
-   "place": "harbour_watch",
-   "doing": "explore",
-   "target": "",
+   "heading": 89.2,
+   "place": "loft",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.3,
-    "weariness": 0.82,
-    "company": 0.16,
-    "itch": 1.0,
-    "nerves": 0.05,
-    "thirst": 0.07
+    "belly": 0.34,
+    "weariness": 0.62,
+    "company": 0.24,
+    "itch": 0.78,
+    "nerves": 0.0,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": 0.29,
-    "energy": -0.1
+    "mood": 0.35,
+    "energy": -0.33
    },
-   "thought": "Pip needs me to chase bugs, not sit still in the dark",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -22.24,
+     6.18
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"You are too loud for the market today. Please lower your voice so I can trade properly.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
@@ -738,6 +738,10 @@ export default {
    "ridge": [
     2,
     4
+   ],
+   "harbour_watch": [
+    1,
+    3
    ]
   },
   "kept": [
@@ -807,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796346294.6,
+  "now": 1796346594.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.26264390921445546,
-    "energy": -0.2069568080945215
+    "mood": 0.2435584939958476,
+    "energy": -0.2577176094707111
    },
    "interests": {},
    "threads": [
