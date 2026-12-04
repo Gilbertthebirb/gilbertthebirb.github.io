@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T20:59:55-05:00",
+ "asOf": "2026-12-03T21:04:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T20:59:54-05:00",
-   "hour": 20,
-   "minute": 59,
+   "iso": "2026-12-03T21:04:54-05:00",
+   "hour": 21,
+   "minute": 4,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -38.6,
+   "sun": -39.3,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    1998.73,
-    -0.78
+    1996.55,
+    -0.6
    ],
-   "heading": 94.8,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shop_bakery",
+   "heading": 90.0,
+   "place": "shop_baking",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.76,
-    "weariness": 0.84,
-    "company": 0.49,
+    "belly": 0.8,
+    "weariness": 0.85,
+    "company": 0.57,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.44
+    "thirst": 0.47
    },
    "feeling": {
-    "mood": -0.06,
-    "energy": -0.6
+    "mood": -0.16,
+    "energy": -0.65
    },
-   "thought": "the hunger needs something crunchy before the silence gets louder",
+   "thought": "the sound of Mabel's voice is missing here; I need the crack of a branch or the rustle of leaves before I speak",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"You are too loud for the market today. Please lower your voice so I can trade properly.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796349595.1,
+  "now": 1796349895.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2916,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.06149743699545904,
-    "energy": -0.5455092287795344
+    "mood": -0.16658939265599643,
+    "energy": -0.5465687677457345
    },
    "interests": {},
    "threads": [
