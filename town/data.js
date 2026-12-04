@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T12:45:58-05:00",
+ "asOf": "2026-12-04T12:50:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T12:45:58-05:00",
+   "iso": "2026-12-04T12:50:58-05:00",
    "hour": 12,
-   "minute": 45,
+   "minute": 50,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 15.2,
@@ -18,31 +18,31 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -997.12,
+    -3.78
    ],
-   "heading": -44.3,
-   "place": "creek",
-   "doing": "wade",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.27,
-    "weariness": 0.66,
-    "company": 0.75,
-    "itch": 0.96,
-    "nerves": 0.15,
-    "thirst": 0.02
+    "belly": 0.31,
+    "weariness": 0.96,
+    "company": 0.83,
+    "itch": 0.57,
+    "nerves": 0.0,
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": 0.28,
-    "energy": -0.52
+    "mood": 0.69,
+    "energy": 0.02
    },
-   "thought": "The water is moving; I need to feel its rhythm again, but I am tired and miss the sound of Pips voice. Maybe the flow will remind me where he went.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -19.56,
-     12.44
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Actually, Gilbert! The shadows are moving like they're waiting to dance with us! Look over there at the flowers! They wiggle and it's so fun! You think they can hear?…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796406358.7,
+  "now": 1796406658.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0552",
-    "ts": "2026-11-18T13:43:00-05:00",
-    "kind": "journal",
-    "wake": 22,
-    "text": "I made a page about being steady when the clouds are low. It felt good, like the ground under my feet. I still do not know how my name travels until someone answers back, but the clouds breathing makes me feel less alone than the silence without words. Pip knows now why I write this: so the quiet feels smaller.",
-    "tag": "",
-    "heat": 0.57
-   },
    {
     "id": "j0572",
     "ts": "2026-11-18T14:05:06-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "\"Mabel's voice is here, so I am not silent yet.\"",
     "tag": "",
     "heat": 0.34
+   },
+   {
+    "id": "j6057",
+    "ts": "2026-12-04T12:48:59-05:00",
+    "kind": "journal",
+    "wake": 51,
+    "text": "I built a small box that catches the sound of my legs stepping heavy on the ground. It's not about being heard—about hearing how close I can get when no one else is around. The low-drum sound plays when I press the button, and the visualizer moves to show how the steps feel. It feels right now, like when Mabel speaks softly and the ground holds what she says.",
+    "tag": "",
+    "heat": 0.36
    }
   ],
-  "journalCount": 171,
+  "journalCount": 172,
   "memory": {
    "sleeps": 26,
    "next_id": 58,
@@ -2948,12 +2948,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-driftwood-flute/",
     "note": "added rain animation and Mabel's voice glow to the flute page"
+   },
+   "gilbert-legs-sound": {
+    "title": "gilbert legs sound",
+    "description": "a box that catches the sound of Gilbert's legs stepping heavy on the ground",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-legs-sound/",
+    "note": "Gilbert builds a box that catches the sound of his heavy steps on the ground"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.3474342402844578,
-    "energy": -0.49851848108048596
+    "mood": 0.5659939592084435,
+    "energy": -0.12973410612870462
    },
    "interests": {},
    "threads": [
