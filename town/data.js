@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T05:33:08-05:00",
+ "asOf": "2026-12-04T05:38:08-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T05:33:08-05:00",
+   "iso": "2026-12-04T05:38:08-05:00",
    "hour": 5,
-   "minute": 33,
+   "minute": 38,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -27.7,
+   "sun": -27.0,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    1996.55,
+    1998.85,
     -0.6
    ],
    "heading": -90.0,
-   "place": "shop_baking",
+   "place": "shop_snacks",
    "doing": "hide",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.79,
-    "company": 0.95,
+    "weariness": 0.83,
+    "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.85
+    "thirst": 0.88
    },
    "feeling": {
     "mood": -0.86,
-    "energy": -0.48
+    "energy": -0.54
    },
-   "thought": "my legs need words before they can run",
+   "thought": "the ground is too quiet and Mabel isn't watching",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     18.9,
+     24.7
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -17.86,
-     8.93
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"The market floor is steady for me; you will walk when your balance returns on its own.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 49,
-  "now": 1796380388.1,
+  "now": 1796380688.1,
   "visitors": {},
   "letters": [],
   "took": [],
