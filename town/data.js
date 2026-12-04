@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T19:54:54-05:00",
+ "asOf": "2026-12-03T19:59:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T19:54:54-05:00",
+   "iso": "2026-12-03T19:59:54-05:00",
    "hour": 19,
-   "minute": 54,
+   "minute": 59,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.8,
+   "sun": -29.5,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    1006.0,
-    10.0
+    978.0,
+    14.0
    ],
-   "heading": -26.6,
-   "place": "fountain",
-   "doing": null,
-   "target": null,
+   "heading": -81.9,
+   "place": "garden",
+   "doing": "hide",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.22,
-    "weariness": 0.78,
-    "company": 0.13,
-    "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.0
+    "belly": 0.26,
+    "weariness": 0.82,
+    "company": 0.14,
+    "itch": 0.96,
+    "nerves": 0.0,
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.21,
-    "energy": -0.27
+    "mood": 0.4,
+    "energy": 0.18
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "The dark is too heavy alone; I need Pip's voice or Mabel's watch before I move again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     32.75,
-     -13.05
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -650,8 +650,8 @@ export default {
      10.0
     ],
     "said": {
-     "text": "Odile said to you: \"Hello there. Your time is now yours, though the wind has changed direction.\"",
-     "t": 1796345347.4
+     "text": "Odile said to you: \"You are too loud for the market today. Please lower your voice so I can trade properly.\"",
+     "t": 1796345836.5
     }
    },
    "bram": {
@@ -668,19 +668,19 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
-     "t": 1796345339.0
+     "t": 1796345930.5
     }
    },
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     964.51,
+     30.53
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796345694.5,
+  "now": 1796345994.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.27192246661287844,
-    "energy": -0.242975131801125
+    "mood": 0.3075891473156602,
+    "energy": -0.07080911684577063
    },
    "interests": {},
    "threads": [
