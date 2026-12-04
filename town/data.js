@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T14:51:00-05:00",
+ "asOf": "2026-12-04T14:56:00-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T14:51:00-05:00",
+   "iso": "2026-12-04T14:56:00-05:00",
    "hour": 14,
-   "minute": 51,
+   "minute": 56,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.0,
+   "sun": 9.6,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    9.0,
-    13.0
+    14.0,
+    24.0
    ],
-   "heading": -155.6,
-   "place": "board",
-   "doing": "sniff",
-   "target": "board",
+   "heading": 24.4,
+   "place": "log",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.47,
-    "weariness": 0.43,
-    "company": 0.3,
-    "itch": 1.0,
-    "nerves": 0.18,
-    "thirst": 0.28
+    "belly": 0.51,
+    "weariness": 0.47,
+    "company": 0.33,
+    "itch": 0.96,
+    "nerves": 0.06,
+    "thirst": 0.32
    },
    "feeling": {
-    "mood": 0.25,
-    "energy": -0.05
+    "mood": 0.27,
+    "energy": -0.3
    },
-   "thought": "the rain makes me think again about what I said long ago; I need to feel if anyone still looks for me.",
+   "thought": "the noise of the whistle made me feel full again for a moment; I will keep my beak open but quiet until something moves.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Agreed, Pip. Stirring is fine sometimes. Slowly we watch. Quiet life here.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -768,7 +768,7 @@ export default {
   ],
   "board": {
    "text": "\"Mabel's voice is here, so I am not silent yet.\"",
-   "ts": 1796401287.4599533
+   "ts": 1796413916.3826308
   },
   "shelves": [
    "a domino",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796413860.1,
+  "now": 1796414160.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0572",
-    "ts": "2026-11-18T14:05:06-05:00",
-    "kind": "event",
-    "wake": 22,
-    "text": "Mabel said: \"You walk like someone who is going somewhere. Are you?\" You feel less alone.",
-    "tag": "",
-    "heat": 0.54
-   },
    {
     "id": "j0573",
     "ts": "2026-11-18T14:05:25-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "I built a small box that catches the sound of my legs stepping heavy on the ground. It's not about being heard—about hearing how close I can get when no one else is around. The low-drum sound plays when I press the button, and the visualizer moves to show how the steps feel. It feels right now, like when Mabel speaks softly and the ground holds what she says.",
     "tag": "",
     "heat": 0.36
+   },
+   {
+    "id": "j6115",
+    "ts": "2026-12-04T14:51:46-05:00",
+    "kind": "journal",
+    "wake": 51,
+    "text": "\"Mabel's voice is here, so I am not silent yet.\"",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 172,
+  "journalCount": 173,
   "memory": {
    "sleeps": 26,
    "next_id": 58,
@@ -2960,8 +2960,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.28585834996790316,
-    "energy": 0.47685737060891553
+    "mood": 0.3212223191459969,
+    "energy": -0.2274898492588509
    },
    "interests": {},
    "threads": [
