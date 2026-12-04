@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T19:34:54-05:00",
+ "asOf": "2026-12-03T19:39:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T19:34:54-05:00",
+   "iso": "2026-12-03T19:39:54-05:00",
    "hour": 19,
-   "minute": 34,
+   "minute": 39,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -25.7,
+   "sun": -26.5,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    992.06,
-    23.22
+    988.0,
+    -8.0
    ],
-   "heading": 133.5,
-   "place": null,
-   "doing": "walk_to",
-   "target": "fountain",
+   "heading": 105.1,
+   "place": "mender",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.05,
-    "weariness": 0.68,
-    "company": 0.04,
-    "itch": 1.0,
-    "nerves": 0.06,
-    "thirst": 0.13
+    "belly": 0.09,
+    "weariness": 0.71,
+    "company": 0.12,
+    "itch": 0.95,
+    "nerves": 0.15,
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": 0.41,
-    "energy": -0.09
+    "mood": 0.59,
+    "energy": 0.01
    },
-   "thought": "the water throws it at the bank and tells me where to stand",
+   "thought": "the dark feels heavy here; I need to know if they are still here before I move on",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796344494.3,
+  "now": 1796344794.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.5006842131746678,
-    "energy": 0.09237338243506005
+    "mood": 0.8089721776966206,
+    "energy": 0.4227677804857785
    },
    "interests": {},
    "threads": [
