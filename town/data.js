@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T04:13:07-05:00",
+ "asOf": "2026-12-04T04:18:07-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T04:13:06-05:00",
+   "iso": "2026-12-04T04:18:06-05:00",
    "hour": 4,
-   "minute": 13,
+   "minute": 18,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -39.8,
+   "sun": -39.1,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    1996.55,
+    1998.85,
     -0.6
    ],
-   "heading": 162.4,
-   "place": "shop_baking",
-   "doing": "hold_hunger",
-   "target": "",
+   "heading": 34.0,
+   "place": "shop_snacks",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.73,
-    "weariness": 0.3,
-    "company": 0.21,
+    "belly": 0.77,
+    "weariness": 0.33,
+    "company": 0.3,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.32
+    "thirst": 0.35
    },
    "feeling": {
-    "mood": 0.19,
-    "energy": -0.22
+    "mood": 0.08,
+    "energy": -0.15
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "too loud outside",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"The market floor is steady for me; you will walk when your balance returns on its own.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 49,
-  "now": 1796375587.3,
+  "now": 1796375887.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2944,8 +2944,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3880247332631171,
-    "energy": -0.009346012603270004
+    "mood": 0.26369135530251947,
+    "energy": -0.13369550404314356
    },
    "interests": {},
    "threads": [
