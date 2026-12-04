@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:10:57-05:00",
+ "asOf": "2026-12-04T11:15:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:10:56-05:00",
+   "iso": "2026-12-04T11:15:56-05:00",
    "hour": 11,
-   "minute": 10,
+   "minute": 15,
    "phase": "day",
    "words": "morning",
-   "sun": 12.7,
+   "sun": 12.9,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,23 +27,22 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.07,
-    "weariness": 0.51,
-    "company": 0.02,
-    "itch": 0.98,
-    "nerves": 0.15,
-    "thirst": 0.05
+    "belly": 0.12,
+    "weariness": 0.58,
+    "company": 0.1,
+    "itch": 0.92,
+    "nerves": 0.18,
+    "thirst": 0.08
    },
    "feeling": {
-    "mood": 0.56,
-    "energy": 0.04
+    "mood": 0.41,
+    "energy": -0.32
    },
-   "thought": "the lid feels like a drum too; it matches what I have.",
+   "thought": "my legs need rest, not movement",
    "said": null,
    "wants_sleep": false,
    "carrying": [
-    "a jar lid",
-    "a hand drum"
+    "a jar lid"
    ],
    "area": "town"
   },
@@ -627,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -638,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Oh hi Gilbert! Did you see the blue butterfly? It was so pretty... wait, did you drop your feather again? Oh bother.\"",
@@ -649,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -682,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -692,6 +691,15 @@ export default {
    }
   },
   "objects": [
+   {
+    "id": "o19-4553",
+    "name": "a hand drum",
+    "pos": [
+     -21.62731394706641,
+     47.69668480819407
+    ],
+    "state": "placed"
+   },
    {
     "id": "o21-4555",
     "name": "a backpack",
@@ -796,7 +804,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796400657.4,
+  "now": 1796400957.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2937,8 +2945,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.6107391155819211,
-    "energy": 0.146909807685221
+    "mood": 0.3052705159400469,
+    "energy": -0.33067087880046897
    },
    "interests": {},
    "threads": [
