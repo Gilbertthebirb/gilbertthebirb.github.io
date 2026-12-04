@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T19:24:54-05:00",
+ "asOf": "2026-12-03T19:29:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T19:24:54-05:00",
+   "iso": "2026-12-03T19:29:54-05:00",
    "hour": 19,
-   "minute": 24,
+   "minute": 29,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -24.2,
+   "sun": -25.0,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    978.0,
-    14.0
+    978.38,
+    7.5
    ],
-   "heading": -18.8,
-   "place": "garden",
-   "doing": null,
-   "target": null,
+   "heading": -3.4,
+   "place": null,
+   "doing": "walk_to",
+   "target": "garden",
    "asleep": false,
    "needs": {
-    "belly": 0.27,
-    "weariness": 0.64,
-    "company": 0.23,
-    "itch": 0.98,
-    "nerves": 0.0,
-    "thirst": 0.06
+    "belly": 0.31,
+    "weariness": 0.67,
+    "company": 0.32,
+    "itch": 0.91,
+    "nerves": 0.15,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": 0.39,
-    "energy": 0.08
+    "mood": 0.49,
+    "energy": -0.16
    },
-   "thought": "I feel the ground under my feet is solid, like a branch that went somewhere.",
+   "thought": "my legs need soft ground to dance with again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     1011.58,
+     -6.42
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -807,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796343894.2,
+  "now": 1796344194.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2912,8 +2912,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4472402744748577,
-    "energy": -0.16396528717557196
+    "mood": 0.5101984389528452,
+    "energy": -0.1396125224521126
    },
    "interests": {},
    "threads": [
