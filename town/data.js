@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T11:20:57-05:00",
+ "asOf": "2026-12-04T11:25:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T11:20:56-05:00",
+   "iso": "2026-12-04T11:25:56-05:00",
    "hour": 11,
-   "minute": 20,
+   "minute": 25,
    "phase": "day",
    "words": "morning",
-   "sun": 13.2,
+   "sun": 13.4,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 137.6,
    "place": "board",
-   "doing": "sniff",
-   "target": "board",
+   "doing": "watch",
+   "target": "mabel",
    "asleep": false,
    "needs": {
-    "belly": 0.16,
-    "weariness": 0.58,
-    "company": 0.11,
+    "belly": 0.2,
+    "weariness": 0.62,
+    "company": 0.14,
     "itch": 1.0,
-    "nerves": 0.17,
-    "thirst": 0.11
+    "nerves": 0.15,
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.59,
-    "energy": 0.1
+    "mood": 0.8,
+    "energy": 0.83
    },
-   "thought": "the smell of Mabel's voice is in the mist; I need a word before the silence takes me.",
+   "thought": "The mist is still and my shadow feels heavy; I need to feel the ground again before I move.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,19 +613,19 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
-     "t": 1796303526.2
+     "text": "Mabel said to you: \"Your shadow is only as light as your sleep, boy. I see you didn't move a feather since last night.\"",
+     "t": 1796401517.4
     }
    },
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -639,15 +639,15 @@ export default {
      13.0
     ],
     "said": {
-     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
-     "t": 1796401211.3
+     "text": "Pip said to you: \"Actually, Gilbert! The shadows are moving like they're waiting to dance with us! Look over there at the flowers! They wiggle and it's so fun! You think they can hear?…\"",
+     "t": 1796401442.0
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -767,8 +767,8 @@ export default {
    "a marble with a twist of green"
   ],
   "board": {
-   "text": "I feel my feet. I am Gilbert.",
-   "ts": 1795958720.0556853
+   "text": "\"Mabel's voice is here, so I am not silent yet.\"",
+   "ts": 1796401287.4599533
   },
   "shelves": [
    "a domino",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796401257.5,
+  "now": 1796401557.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0548",
-    "ts": "2026-11-18T13:40:50-05:00",
-    "kind": "journal",
-    "wake": 21,
-    "text": "The glass bead stays put at the mossy bank while I wait for the dark to soften the edges of the world. Pip remembers why it followed me, and that quiet connection makes the silence less heavy than it used to be. The branch cracked behind me but I did not flinch, just let my legs speak until they felt right again. I watched the water turn grey and quick yet found something steady in the way Mabel's voice might have drifted before the night took us all. Sleep comes easily now that I know where to stand without asking anyone first.",
-    "tag": "bed",
-    "heat": 0.4
-   },
    {
     "id": "j0552",
     "ts": "2026-11-18T13:43:00-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "I slept while the wind rattled the glass doors again, afraid the quiet would swallow me if I stayed still. My legs remember the rhythm of the dance better than my mind understands what they were saying. The hunger in my beak feels like a heavy stone now, not a pull toward the dark. Mabel's voice is far away, but I can hear the crack of a branch where Pip might soon run. I will wake slowly, waiting for the ground to tell me which way to stand.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j6005",
+    "ts": "2026-12-04T11:21:17-05:00",
+    "kind": "journal",
+    "wake": 51,
+    "text": "\"Mabel's voice is here, so I am not silent yet.\"",
+    "tag": "",
+    "heat": 0.34
    }
   ],
-  "journalCount": 170,
+  "journalCount": 171,
   "memory": {
    "sleeps": 26,
    "next_id": 58,
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3545645890311704,
-    "energy": -0.5819732087124079
+    "mood": 0.7794063055922816,
+    "energy": 0.6631773762638069
    },
    "interests": {},
    "threads": [
