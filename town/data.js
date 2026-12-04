@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T14:05:59-05:00",
+ "asOf": "2026-12-04T14:10:59-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T14:05:58-05:00",
+   "iso": "2026-12-04T14:10:58-05:00",
    "hour": 14,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 12.9,
+   "sun": 12.6,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "heading": 27.4,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.93,
-    "weariness": 0.45,
+    "belly": 0.97,
+    "weariness": 0.49,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.07,
-    "thirst": 0.25
+    "itch": 0.99,
+    "nerves": 0.05,
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.55,
-    "energy": -0.39
+    "mood": -0.23,
+    "energy": -0.56
    },
-   "thought": "the fire makes the ground quiet so I can listen for Mabel's voice or a branch breaking; my hunger needs something warm to hold in my beak until it has an edge",
+   "thought": "the heavy feeling is too still; I must let it have an edge so I can grip something real.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     14.23,
-     -3.45
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Yes. Always.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Actually, Gilbert! The shadows are moving like they're waiting to dance with us! Look over there at the flowers! They wiggle and it's so fun! You think they can hear?…\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796411159.5,
+  "now": 1796411459.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2960,8 +2960,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.32339715478700864,
-    "energy": -0.5194366192914418
+    "mood": -0.47389391833601807,
+    "energy": -0.5232264902698821
    },
    "interests": {},
    "threads": [
