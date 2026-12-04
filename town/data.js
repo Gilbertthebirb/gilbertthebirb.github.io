@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T20:09:54-05:00",
+ "asOf": "2026-12-03T20:14:54-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T20:09:54-05:00",
+   "iso": "2026-12-03T20:14:54-05:00",
    "hour": 20,
-   "minute": 9,
+   "minute": 14,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -31.1,
+   "sun": -31.8,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    1010.0,
-    27.0
+    973.38,
+    4.04
    ],
-   "heading": 89.2,
-   "place": "loft",
-   "doing": null,
-   "target": null,
+   "heading": -102.4,
+   "place": null,
+   "doing": "walk_to",
+   "target": "supermarket",
    "asleep": false,
    "needs": {
-    "belly": 0.34,
-    "weariness": 0.62,
-    "company": 0.24,
-    "itch": 0.78,
-    "nerves": 0.0,
-    "thirst": 0.1
+    "belly": 0.38,
+    "weariness": 0.65,
+    "company": 0.19,
+    "itch": 0.83,
+    "nerves": 0.18,
+    "thirst": 0.14
    },
    "feeling": {
-    "mood": 0.35,
-    "energy": -0.33
+    "mood": 0.79,
+    "energy": 0.3
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "I am tired but my legs want to poke at something real, not empty air.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     19.23,
+     24.75
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -22.24,
-     6.18
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"You are too loud for the market today. Please lower your voice so I can trade properly.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,19 +668,19 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
-     "t": 1796345930.5
+     "t": 1796346714.8
     }
    },
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     964.58,
+     23.03
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796346594.6,
+  "now": 1796346894.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0514",
-    "ts": "2026-11-18T12:55:55-05:00",
-    "kind": "event",
-    "wake": 20,
-    "text": "Pip said: \"Gilbert! Gilbert-Gilbert!\" and was gone before you could answer. You feel less alone.",
-    "tag": "",
-    "heat": 0.35
-   },
    {
     "id": "j0538",
     "ts": "2026-11-18T13:26:07-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "I feel slow and heavy in my burrow now, the hunger in my beak quiet but still there.\nThe rain kept hitting the wood like it wanted to be heard, a sound Mabel would love.\nMy legs are tired from dancing until they had words to say for so long.\nThe map shows I have been everywhere, yet here in the dark with just me and the smell of old wood, I feel found.\nI will close my eyes until the storm makes the ground quiet again.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j5831",
+    "ts": "2026-12-03T20:11:42-05:00",
+    "kind": "journal",
+    "wake": 49,
+    "text": "I am not from here yet. I hear Mabel calling. My body feels full of something new.",
+    "tag": "",
+    "heat": 0.44
    }
   ],
-  "journalCount": 166,
+  "journalCount": 167,
   "memory": {
    "sleeps": 25,
    "next_id": 53,
@@ -2916,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2435584939958476,
-    "energy": -0.2577176094707111
+    "mood": 0.8480820425504599,
+    "energy": 0.4525646859865695
    },
    "interests": {},
    "threads": [
