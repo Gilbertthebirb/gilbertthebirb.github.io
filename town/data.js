@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-03T21:04:55-05:00",
+ "asOf": "2026-12-03T21:09:55-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-03T21:04:54-05:00",
+   "iso": "2026-12-03T21:09:54-05:00",
    "hour": 21,
-   "minute": 4,
+   "minute": 9,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -39.3,
+   "sun": -40.1,
    "date": "2026-12-03",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    1996.55,
+    1994.2,
     -0.6
    ],
-   "heading": 90.0,
-   "place": "shop_baking",
-   "doing": null,
-   "target": null,
+   "heading": -90.0,
+   "place": "shop_breakfast",
+   "doing": "hide",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.8,
+    "belly": 0.84,
     "weariness": 0.85,
-    "company": 0.57,
+    "company": 0.5,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.47
+    "thirst": 0.5
    },
    "feeling": {
-    "mood": -0.16,
-    "energy": -0.65
+    "mood": -0.32,
+    "energy": -0.66
    },
-   "thought": "the sound of Mabel's voice is missing here; I need the crack of a branch or the rustle of leaves before I speak",
+   "thought": "Silence is too loud. I will wait until Pip finds me.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck opened one eye towards you and said: \"Mm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "The Twins said, both at once: \"Hello!\" and then: \"I said it first.\" \"You didn't.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 48,
-  "now": 1796349895.1,
+  "now": 1796350195.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2916,8 +2916,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.16658939265599643,
-    "energy": -0.5465687677457345
+    "mood": -0.13225678703610366,
+    "energy": -0.4392571540277786
    },
    "interests": {},
    "threads": [
