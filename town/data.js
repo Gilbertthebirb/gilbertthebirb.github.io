@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T10:00:56-05:00",
+ "asOf": "2026-12-04T10:05:56-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T10:00:56-05:00",
+   "iso": "2026-12-04T10:05:56-05:00",
    "hour": 10,
-   "minute": 0,
+   "minute": 5,
    "phase": "day",
    "words": "morning",
-   "sun": 7.5,
+   "sun": 8.0,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    1006.0,
-    10.0
+    986.08,
+    4.03
    ],
-   "heading": 7.9,
-   "place": "fountain",
-   "doing": "drink",
-   "target": "",
+   "heading": 141.0,
+   "place": null,
+   "doing": "walk_to",
+   "target": "tram_office",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
-    "weariness": 0.08,
+    "belly": 0.73,
+    "weariness": 0.12,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.22,
-    "thirst": 0.91
+    "itch": 0.93,
+    "nerves": 0.02,
+    "thirst": 0.34
    },
    "feeling": {
-    "mood": -0.98,
-    "energy": -0.33
+    "mood": -0.28,
+    "energy": -0.06
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the noise of a tram sounds like words I don't have yet",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36,
-     -12
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi hi! Look at that blue wren on the branch. Do you like it? It's such a pretty color. But wait, what was Gilbert saying again? Oh right hello! How…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"The market floor is steady for me; you will walk when your balance returns on its own.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29
+     1005.11,
+     17.89
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,12 +679,12 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14
+     1006.0,
+     10.0
     ],
     "said": {
-     "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
-     "t": 1796373188.8
+     "text": "Sister Kettle said: \"Quiet in here. You're welcome to it.\"",
+     "t": 1796396513.7
     }
    }
   },
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 50,
-  "now": 1796396456.7,
+  "now": 1796396756.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2952,8 +2952,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.9952190381665151,
-    "energy": -0.36861260884832053
+    "mood": -0.23915595702096418,
+    "energy": 0.054918039768565796
    },
    "interests": {},
    "threads": [
@@ -2964,7 +2964,7 @@ export default {
    "lastResult": "",
    "wake": 51,
    "awakeSince": "",
-   "lastDream": "I hit a hollow reed until I felt the dark listening, then saw something small run through the leaves and vanish, leaving rings on the water."
+   "lastDream": "A tiny bug with a long beak walked where Pip ran in the dark. The ground whispered words while I found my own legs to dance on."
   }
  }
 };
