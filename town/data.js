@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T04:48:07-05:00",
+ "asOf": "2026-12-04T04:53:07-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T04:48:06-05:00",
+   "iso": "2026-12-04T04:53:06-05:00",
    "hour": 4,
-   "minute": 48,
+   "minute": 53,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -34.6,
+   "sun": -33.8,
    "date": "2026-12-04",
    "shift_s": -21600,
    "offset_min": -300,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.51,
-    "company": 0.5,
+    "weariness": 0.54,
+    "company": 0.58,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.55
+    "thirst": 0.58
    },
    "feeling": {
-    "mood": -0.18,
-    "energy": -0.32
+    "mood": -0.25,
+    "energy": -0.35
    },
-   "thought": "the silence is too heavy for my quiet feet, so I rest here until Mabel speaks or a branch cracks.",
+   "thought": "The hunger is too heavy to carry alone; I need someone to watch it while it waits in my beak.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel came up close and said: \"You again. Good. I was counting.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 49,
-  "now": 1796377687.7,
+  "now": 1796377987.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2944,8 +2944,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.103355988368452,
-    "energy": -0.2736470650868852
+    "mood": -0.24465974045478767,
+    "energy": -0.3502113161041177
    },
    "interests": {},
    "threads": [
