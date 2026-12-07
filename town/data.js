@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-07T11:51:03-05:00",
+ "asOf": "2026-12-07T11:56:03-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-07T11:51:02-05:00",
+   "iso": "2026-12-07T11:56:02-05:00",
    "hour": 11,
-   "minute": 51,
+   "minute": 56,
    "phase": "day",
    "words": "morning",
-   "sun": 14.1,
+   "sun": 14.2,
    "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
@@ -28,17 +28,17 @@ export default {
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.66,
+    "weariness": 0.7,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.99,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.64
+    "mood": -0.43,
+    "energy": -0.68
    },
-   "thought": "I need to see where the ground ends and begins again before I feel full enough to stand",
+   "thought": "the hunger is too heavy to carry yet",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 51,
-  "now": 1796662263.5,
+  "now": 1796662563.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5207543471201104,
-    "energy": -0.6321043773398741
+    "mood": -0.42263383767717244,
+    "energy": -0.6789183347145804
    },
    "interests": {},
    "threads": [
