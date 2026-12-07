@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-07T18:38:20-05:00",
+ "asOf": "2026-12-07T18:43:21-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-07T18:38:20-05:00",
+   "iso": "2026-12-07T18:43:20-05:00",
    "hour": 18,
-   "minute": 38,
+   "minute": 43,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -17.5,
+   "sun": -18.3,
    "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
@@ -32,13 +32,13 @@ export default {
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.06
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": -0.5,
-    "energy": -0.5
+    "mood": -0.75,
+    "energy": -0.51
    },
-   "thought": "I am so low and heavy that I need the crack of a branch before the silence catches me.",
+   "thought": "the silence is heavy but the hunger is a friend now that I know where it lives",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     8.07,
+     4.85
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 52,
-  "now": 1796686701.0,
+  "now": 1796687001.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5021381301314035,
-    "energy": -0.5028991211149846
+    "mood": -0.7181477356645802,
+    "energy": -0.5234751913577391
    },
    "interests": {},
    "threads": [
