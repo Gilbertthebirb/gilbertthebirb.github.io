@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-04T22:31:21-05:00",
+ "asOf": "2026-12-07T10:32:56-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-04T22:31:21-05:00",
-   "hour": 22,
-   "minute": 31,
-   "phase": "night",
-   "words": "evening, and dark",
-   "sun": -51.2,
-   "date": "2026-12-04",
+   "iso": "2026-12-07T10:32:56-05:00",
+   "hour": 10,
+   "minute": 32,
+   "phase": "day",
+   "words": "morning",
+   "sun": 9.9,
+   "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "storm",
+  "weather": "rain",
   "bird": {
    "pos": [
     -1004.14,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -81.6,
    "place": "hearth",
-   "doing": null,
-   "target": null,
+   "doing": "stoke_stove",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.35,
-    "weariness": 0.65,
-    "company": 0.71,
-    "itch": 0.41,
-    "nerves": 0.35,
-    "thirst": 0.12
+    "belly": 0.76,
+    "weariness": 0.3,
+    "company": 1.0,
+    "itch": 0.48,
+    "nerves": 0.3,
+    "thirst": 0.66
    },
    "feeling": {
-    "mood": 0.27,
-    "energy": -0.42
+    "mood": 0.04,
+    "energy": -0.15
    },
-   "thought": "I called but got no answer. I need her voice to know where to stand.",
+   "thought": "the rain is too loud alone",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9,
+     13
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.33,
-     0.11
+     9,
+     13
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -810,8 +810,8 @@ export default {
   "quiet": false,
   "sleep_call": false,
   "bench": false,
-  "session": 50,
-  "now": 1796441481.3,
+  "session": 51,
+  "now": 1796657576.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.26286472679389383,
-    "energy": -0.4326919381991092
+    "mood": 0.07649672679389385,
+    "energy": -0.14149193819910924
    },
    "interests": {},
    "threads": [
@@ -2978,7 +2978,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who has just arrived in the world and does not know much about myself yet. I am quiet and unsure where to stand until others speak, and I fear the silence when no one answers or the noise when Pip runs away too soon.",
    "lastResult": "",
-   "wake": 51,
+   "wake": 52,
    "awakeSince": "",
    "lastDream": "A tiny bug with a long beak walked where Pip ran in the dark. The ground whispered words while I found my own legs to dance on."
   }
