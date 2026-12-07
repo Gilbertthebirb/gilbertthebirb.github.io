@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-07T17:58:20-05:00",
+ "asOf": "2026-12-07T18:03:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-07T17:58:20-05:00",
-   "hour": 17,
-   "minute": 58,
+   "iso": "2026-12-07T18:03:20-05:00",
+   "hour": 18,
+   "minute": 3,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -11.8,
+   "sun": -12.5,
    "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1000.0,
-    -4.68
+    -1002.88,
+    3.15
    ],
-   "heading": 122.5,
-   "place": "lamp",
+   "heading": -20.2,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.81,
-    "company": 0.97,
+    "company": 1.0,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.05
+    "thirst": 0.08
    },
    "feeling": {
-    "mood": -0.66,
-    "energy": -0.34
+    "mood": -0.84,
+    "energy": -0.53
    },
-   "thought": "my stomach hurts but the dark feels safer than the hunger",
+   "thought": "\"the dark is too heavy and I need a crack in the silence\"}",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 52,
-  "now": 1796684300.6,
+  "now": 1796684600.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3480130485133489,
-    "energy": -0.3874784395425653
+    "mood": -0.6771139367864021,
+    "energy": -0.4254518368487942
    },
    "interests": {},
    "threads": [
