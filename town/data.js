@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T15:51:33-05:00",
+ "asOf": "2026-12-08T15:56:33-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T15:51:32-05:00",
+   "iso": "2026-12-08T15:56:32-05:00",
    "hour": 15,
-   "minute": 51,
+   "minute": 56,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 4.0,
+   "sun": 3.5,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -118.0,
+   "heading": -48.8,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "call_out",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.61,
+    "weariness": 0.58,
     "company": 1.0,
-    "itch": 0.9,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.24
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.5,
-    "energy": -0.44
+    "mood": -0.32,
+    "energy": -0.1
    },
-   "thought": "to make the ground loud so it does not feel empty",
+   "thought": "I feel low and hungry, but the sudden quiet terrifies me more than the noise.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.14,
-     28.89
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796763093.4,
+  "now": 1796763393.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.36239936961769315,
-    "energy": -0.4000202430923577
+    "mood": -0.3618928684987736,
+    "energy": -0.46925620215550223
    },
    "interests": {},
    "threads": [
