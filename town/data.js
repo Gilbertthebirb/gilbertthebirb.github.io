@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T18:30:43-05:00",
+ "asOf": "2026-12-08T18:35:43-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T18:30:42-05:00",
+   "iso": "2026-12-08T18:35:42-05:00",
    "hour": 18,
-   "minute": 30,
+   "minute": 35,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -16.5,
+   "sun": -17.2,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1004.14,
+    0.72
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": -81.6,
+   "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.43,
+    "weariness": 0.46,
     "company": 1.0,
-    "itch": 0.92,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.15
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": -0.39,
-    "energy": -0.22
+    "mood": -0.35,
+    "energy": -0.24
    },
-   "thought": "I need to know if they still exist, or if it is just me here again.",
+   "thought": "the heat makes my legs move before my mind can find a word",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796772643.8,
+  "now": 1796772943.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.544149550778725,
-    "energy": -0.31201266756048607
+    "mood": -0.44082011276299,
+    "energy": -0.36558048106906016
    },
    "interests": {},
    "threads": [
