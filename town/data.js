@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-07T19:08:21-05:00",
+ "asOf": "2026-12-07T19:13:21-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-07T19:08:20-05:00",
+   "iso": "2026-12-07T19:13:20-05:00",
    "hour": 19,
-   "minute": 8,
+   "minute": 13,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -22.0,
+   "sun": -22.8,
    "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -997.12,
+    -3.78
    ],
-   "heading": 131.2,
-   "place": "table",
-   "doing": null,
-   "target": null,
+   "heading": 122.7,
+   "place": "bed",
+   "doing": "nap",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
-    "company": 1.0,
+    "weariness": 0.85,
+    "company": 0.93,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.26
+    "thirst": 0.3
    },
    "feeling": {
-    "mood": -0.74,
-    "energy": -0.66
+    "mood": -0.48,
+    "energy": -0.68
    },
-   "thought": "the hunger wants an edge, not a quiet hold",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 52,
-  "now": 1796688501.2,
+  "now": 1796688801.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.7338035340978372,
-    "energy": -0.6516738991863951
+    "mood": -0.5262967026548856,
+    "energy": -0.6350442453370003
    },
    "interests": {},
    "threads": [
