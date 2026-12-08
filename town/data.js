@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-07T20:43:22-05:00",
+ "asOf": "2026-12-07T20:48:22-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-07T20:43:22-05:00",
+   "iso": "2026-12-07T20:48:22-05:00",
    "hour": 20,
-   "minute": 43,
+   "minute": 48,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -36.5,
+   "sun": -37.2,
    "date": "2026-12-07",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": "sit",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.47,
+    "weariness": 0.5,
     "company": 1.0,
-    "itch": 0.95,
+    "itch": 0.9,
     "nerves": 0.0,
-    "thirst": 0.2
+    "thirst": 0.23
    },
    "feeling": {
     "mood": -0.48,
-    "energy": -0.34
+    "energy": -0.44
    },
-   "thought": "the dark feels too heavy here, my legs need someone else to speak for them first",
+   "thought": "my legs have something to say, even here",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 52,
-  "now": 1796694202.3,
+  "now": 1796694502.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2968,8 +2968,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4804909659337028,
-    "energy": -0.3427710480233903
+    "mood": -0.48180450918327866,
+    "energy": -0.44417928571079013
    },
    "interests": {},
    "threads": [
