@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T17:31:34-05:00",
+ "asOf": "2026-12-08T17:36:34-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T17:31:34-05:00",
+   "iso": "2026-12-08T17:36:34-05:00",
    "hour": 17,
-   "minute": 31,
+   "minute": 36,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -8.1,
+   "sun": -8.8,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -57.3,
    "place": "hearth",
-   "doing": "hold_hunger",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.76,
+    "weariness": 0.79,
     "company": 1.0,
-    "itch": 0.91,
+    "itch": 0.9,
     "nerves": 0.0,
-    "thirst": 0.29
+    "thirst": 0.33
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.36
+    "mood": -0.35,
+    "energy": -0.15
    },
-   "thought": "the silence hurts so I hold it tight until my own beat is loud enough",
+   "thought": "the silence outside feels sharp so I need a voice before I turn dark again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796769094.5,
+  "now": 1796769394.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.6439535158597989,
-    "energy": -0.3330876002984253
+    "mood": -0.4985576063859819,
+    "energy": -0.5627565918028832
    },
    "interests": {},
    "threads": [
