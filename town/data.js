@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T14:52:20-05:00",
+ "asOf": "2026-12-09T14:57:39-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T14:52:20-05:00",
+   "iso": "2026-12-09T14:57:38-05:00",
    "hour": 14,
-   "minute": 52,
+   "minute": 57,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 9.4,
+   "sun": 9.0,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "mist",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    16.0,
+    -9.0
    ],
-   "heading": -89.1,
-   "place": "creek",
-   "doing": "watch",
-   "target": "water",
+   "heading": 113.0,
+   "place": "shed",
+   "doing": "tinker",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.57,
-    "weariness": 0.48,
-    "company": 0.69,
-    "itch": 0.98,
-    "nerves": 0.08,
-    "thirst": 0.26
+    "belly": 0.61,
+    "weariness": 0.49,
+    "company": 0.78,
+    "itch": 1.0,
+    "nerves": 0.15,
+    "thirst": 0.3
    },
    "feeling": {
-    "mood": 0.16,
-    "energy": -0.53
+    "mood": 0.07,
+    "energy": -0.5
    },
-   "thought": "the water throws stones that might have an edge to hold my hunger.",
+   "thought": "I am hungry and the hunger has an edge I can grip with my beak, just like this piece of metal.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     18.6,
-     24.66
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Did you see that cloud? Oh wait, my feather is itchy.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -809,9 +809,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": false,
+  "bench": true,
   "session": 56,
-  "now": 1796845940.1,
+  "now": 1796846259.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2903,7 +2903,7 @@ export default {
     "status": "making",
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-hole/",
-    "note": "Gilbert drops his beak into the hole to listen for what waits underneath"
+    "note": "Gilbert drops his beak into the hole to listen for movement underneath, with a drum sound added"
    },
    "gilbert-leaves-sound": {
     "title": "gilbert leaves sound",
