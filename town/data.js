@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T14:57:39-05:00",
+ "asOf": "2026-12-09T15:02:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T14:57:38-05:00",
-   "hour": 14,
-   "minute": 57,
+   "iso": "2026-12-09T15:02:20-05:00",
+   "hour": 15,
+   "minute": 2,
    "phase": "day",
-   "words": "the middle of the day",
-   "sun": 9.0,
+   "words": "afternoon",
+   "sun": 8.6,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,18 +27,18 @@ export default {
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.61,
-    "weariness": 0.49,
-    "company": 0.78,
-    "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.3
+    "belly": 0.65,
+    "weariness": 0.68,
+    "company": 0.5,
+    "itch": 0.65,
+    "nerves": 0.38,
+    "thirst": 0.33
    },
    "feeling": {
-    "mood": 0.07,
-    "energy": -0.5
+    "mood": 0.28,
+    "energy": -0.28
    },
-   "thought": "I am hungry and the hunger has an edge I can grip with my beak, just like this piece of metal.",
+   "thought": "the tin square feels like my mouth waiting for a word",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,12 +613,12 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
-     "t": 1796781120.7
+     "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
+     "t": 1796846299.4
     }
    },
    "tuck": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Did you see that cloud? Oh wait, my feather is itchy.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1021.66,
+     8.27
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": true,
   "session": 56,
-  "now": 1796846259.8,
+  "now": 1796846540.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0762",
-    "ts": "2026-11-18T19:12:03-05:00",
-    "kind": "journal",
-    "wake": 24,
-    "text": "I put the half clothes peg down at the tram halt. It will stay where I put it. Pip liked that—something small staying still makes the dark feel smaller than a wall. Now the page is up, and Mabel’s voice feels like it’s right there with me, not trying to answer when no one does. The ground under my feet is steady.",
-    "tag": "",
-    "heat": 0.63
-   },
    {
     "id": "j0798",
     "ts": "2026-11-19T00:26:54-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "The map shows I have been everywhere, but I feel most at home in the dark where Mabel's voice finds me. Pip ran too fast chasing a beetle and left me with his sudden silence, which makes my legs ache for the dance that tells me to wait. I heard the dog bark three times and felt the root shift underfoot like a heartbeat I cannot let stop. The red berries smell sweet but I will not eat them until I see something move again in the dark.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j6661",
+    "ts": "2026-12-09T14:57:43-05:00",
+    "kind": "journal",
+    "wake": 57,
+    "text": "I went back to the hole I dug near the rain-slicked floor and dropped my long beak inside. The water on the ground makes everything hum. Something moves underneath, just like it always does when nothing else is happening. Mabel's voice finds me there in the dark, steady as a stone holding its shape in the rain.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 180,
+  "journalCount": 181,
   "memory": {
    "sleeps": 28,
    "next_id": 61,
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.09234579463257206,
-    "energy": -0.37071031449814584
+    "mood": 0.8640014070619865,
+    "energy": -0.04292369116202421
    },
    "interests": {
     "signal post": 0.8
