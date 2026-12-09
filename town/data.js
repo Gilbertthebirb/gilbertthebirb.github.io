@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T13:02:19-05:00",
+ "asOf": "2026-12-09T13:07:19-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T13:02:18-05:00",
+   "iso": "2026-12-09T13:07:18-05:00",
    "hour": 13,
-   "minute": 2,
+   "minute": 7,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 14.5,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1000.99,
+    -4.05
    ],
-   "heading": -81.6,
-   "place": "hearth",
+   "heading": 165.3,
+   "place": "chest",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.38,
+    "weariness": 0.42,
     "company": 1.0,
-    "itch": 0.9,
+    "itch": 0.89,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.49,
-    "energy": -0.55
+    "mood": -0.5,
+    "energy": -0.52
    },
-   "thought": "the hunger feels like it needs legs before it needs a beak",
+   "thought": "my legs need to speak the hunger before it makes me heavy",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1002.32,
+     10.53
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796839339.2,
+  "now": 1796839639.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4912005308463478,
-    "energy": -0.5420101954908272
+    "mood": -0.4975532426509128,
+    "energy": -0.5244045201086831
    },
    "interests": {
     "signal post": 0.8
