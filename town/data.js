@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T19:55:44-05:00",
+ "asOf": "2026-12-08T20:00:44-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T19:55:44-05:00",
-   "hour": 19,
-   "minute": 55,
+   "iso": "2026-12-08T20:00:44-05:00",
+   "hour": 20,
+   "minute": 0,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -29.3,
+   "sun": -30.1,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -12.46,
-    5.27
+    -24.0,
+    8.0
    ],
-   "heading": 103.3,
-   "place": null,
-   "doing": "walk_to",
-   "target": "ridge",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.4,
-    "company": 0.34,
-    "itch": 1.0,
+    "belly": 0.28,
+    "weariness": 0.43,
+    "company": 0.43,
+    "itch": 0.98,
     "nerves": 0.0,
-    "thirst": 0.19
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": 0.42,
-    "energy": 0.04
+    "mood": 0.3,
+    "energy": -0.06
    },
-   "thought": "",
+   "thought": "the dark makes my legs feel heavy, but the water sounds like a story waiting for me to read with my beak",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     984.04,
-     13.14
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796777744.5,
+  "now": 1796778044.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4290267358261758,
-    "energy": 0.059305882248712694
+    "mood": 0.3057135739641403,
+    "energy": 0.010070911640879032
    },
    "interests": {},
    "threads": [
