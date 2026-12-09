@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T21:07:55-05:00",
- "live": false,
+ "asOf": "2026-12-09T03:09:14-05:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T21:08:08-05:00",
-   "hour": 21,
-   "minute": 8,
+   "iso": "2026-12-09T03:09:14-05:00",
+   "hour": 3,
+   "minute": 9,
    "phase": "night",
-   "words": "evening, and dark",
-   "sun": -40.2,
-   "date": "2026-12-08",
+   "words": "the middle of the night",
+   "sun": -49.2,
+   "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "cloud",
   "bird": {
    "pos": [
     -997.12,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 161.2,
    "place": "bed",
-   "doing": null,
-   "target": null,
-   "asleep": true,
+   "doing": "dance",
+   "target": "",
+   "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.82,
-    "company": 0.2,
+    "belly": 0.64,
+    "weariness": 0.08,
+    "company": 0.34,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.21
+    "thirst": 0.54
    },
    "feeling": {
-    "mood": 0.34,
-    "energy": -0.36
+    "mood": 0.31,
+    "energy": -0.31
    },
-   "thought": "",
+   "thought": "the ground is quiet but my legs have words to say before I speak",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9,
+     13
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -24,
+     8
     ],
     "said": {
      "text": "Pip said to you: \"I know! The kiwi is green and the leaves are brown but wait did you see that worm?\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -808,10 +808,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 54,
-  "now": 1796782088.9,
+  "session": 55,
+  "now": 1796803754.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3016,7 +3016,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who finds the ground only when others speak to me. I love the sound of Mabel's voice and the crack of a branch that goes somewhere, but I fear the silence when no one answers or the sudden quiet when Mabel stops watching.",
    "lastResult": "",
-   "wake": 55,
+   "wake": 56,
    "awakeSince": "",
    "lastDream": "The water carried a letter inside it as the tram stopped beneath a cloud. I pushed the blue sky into the red box while the river ran backward and spoke my name in rustle."
   }
