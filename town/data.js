@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T18:37:22-05:00",
+ "asOf": "2026-12-09T18:42:22-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T18:37:22-05:00",
+   "iso": "2026-12-09T18:42:22-05:00",
    "hour": 18,
-   "minute": 37,
+   "minute": 42,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -17.5,
+   "sun": -18.3,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    14.0,
+    24.0
    ],
-   "heading": -8.7,
-   "place": "round_door",
-   "doing": "read_map",
+   "heading": 30.3,
+   "place": "log",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
+    "belly": 0.71,
     "weariness": 0.82,
     "company": 1.0,
-    "itch": 0.98,
-    "nerves": 0.0,
-    "thirst": 0.19
+    "itch": 1.0,
+    "nerves": 0.18,
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.61,
-    "energy": -0.63
+    "mood": -0.5,
+    "energy": -0.34
    },
-   "thought": "I don't know where I am or who I am yet, so I need to see the places I haven't been.",
+   "thought": "my heart is still beating hard from the branch; I need to wait for the sound to come back so I know where to stand.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "home"
+   "area": "town"
   },
   "places": {
    "burrow": {
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1013.3,
-     -4.59
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     991.49,
-     12.07
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796859442.8,
+  "now": 1796859742.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.46608817830534105,
-    "energy": -0.4922153577847249
+    "mood": -0.578358626289809,
+    "energy": -0.6549866761119242
    },
    "interests": {
     "signal post": 0.8
