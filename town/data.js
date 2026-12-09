@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T15:47:20-05:00",
+ "asOf": "2026-12-09T15:52:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T15:47:20-05:00",
+   "iso": "2026-12-09T15:52:20-05:00",
    "hour": 15,
-   "minute": 47,
+   "minute": 52,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 4.4,
+   "sun": 3.9,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1000.99,
-    -4.05
+    -999.28,
+    0.0
    ],
-   "heading": 165.3,
-   "place": "chest",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.57,
-    "company": 0.86,
-    "itch": 0.81,
+    "weariness": 0.58,
+    "company": 0.79,
+    "itch": 0.98,
     "nerves": 0.05,
-    "thirst": 0.19
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": -0.08,
-    "energy": -0.12
+    "mood": -0.21,
+    "energy": -0.33
    },
-   "thought": "hunger needs a hand to hold it now",
+   "thought": "the rain makes my legs feel too short for this quiet room",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Did you see that cloud? Oh wait, my feather is itchy.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796849240.7,
+  "now": 1796849540.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.33345155287102723,
-    "energy": -0.2852103868025272
+    "mood": -0.2814688104073255,
+    "energy": -0.42721412141400555
    },
    "interests": {
     "signal post": 0.8
