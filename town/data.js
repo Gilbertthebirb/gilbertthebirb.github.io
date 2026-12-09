@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T14:37:20-05:00",
+ "asOf": "2026-12-09T14:42:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T14:37:20-05:00",
+   "iso": "2026-12-09T14:42:20-05:00",
    "hour": 14,
-   "minute": 37,
+   "minute": 42,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.5,
+   "sun": 10.1,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    -24.0,
+    8.0
    ],
-   "heading": 45.0,
-   "place": "moss",
+   "heading": -135.0,
+   "place": "creek",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.74,
+    "belly": 0.78,
     "weariness": 0.44,
-    "company": 1.0,
-    "itch": 0.88,
-    "nerves": 0.15,
-    "thirst": 0.16
+    "company": 0.52,
+    "itch": 1.0,
+    "nerves": 0.01,
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.36,
-    "energy": -0.44
+    "mood": 0.04,
+    "energy": 0.28
    },
-   "thought": "the hunger is too heavy; I need to shake the ground until my legs know where they stand, so I can stop feeling small.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -24.0,
+     8.0
     ],
     "said": {
-     "text": "Pip said to you: \"I know! The kiwi is green and the leaves are brown but wait did you see that worm?\"",
-     "t": 1796781753.1
+     "text": "Pip said to you: \"Hi there! Did you see that cloud? Oh wait, my feather is itchy.\"",
+     "t": 1796845258.8
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796845040.0,
+  "now": 1796845340.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4485342229226613,
-    "energy": -0.25147790951512866
+    "mood": -0.3665834328092654,
+    "energy": -0.17643000038880977
    },
    "interests": {
     "signal post": 0.8
