@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T13:57:19-05:00",
+ "asOf": "2026-12-09T14:02:19-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T13:57:18-05:00",
-   "hour": 13,
-   "minute": 57,
+   "iso": "2026-12-09T14:02:18-05:00",
+   "hour": 14,
+   "minute": 2,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 12.8,
+   "sun": 12.6,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -1004.14,
+    0.72
    ],
-   "heading": -8.7,
-   "place": "round_door",
+   "heading": -81.6,
+   "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.49,
+    "weariness": 0.53,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.05,
-    "thirst": 0.23
+    "itch": 0.98,
+    "nerves": 0.0,
+    "thirst": 0.26
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.66
+    "mood": -0.45,
+    "energy": -0.59
    },
-   "thought": "the silence here is too heavy and Mabel's song needs an answer",
+   "thought": "the fire is warmer than the quiet walls",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"I know! The kiwi is green and the leaves are brown but wait did you see that worm?\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     992.96,
-     4.87
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796842639.6,
+  "now": 1796842939.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4792003706369832,
-    "energy": -0.6658515702982633
+    "mood": -0.45817084008838466,
+    "energy": -0.5995557454802694
    },
    "interests": {
     "signal post": 0.8
