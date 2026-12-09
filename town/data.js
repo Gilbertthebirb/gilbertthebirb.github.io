@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T19:40:44-05:00",
+ "asOf": "2026-12-08T19:45:44-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T19:40:44-05:00",
+   "iso": "2026-12-08T19:45:44-05:00",
    "hour": 19,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -27.0,
+   "sun": -27.8,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    67.41,
+    6.41
    ],
-   "heading": -98.7,
-   "place": "moss",
-   "doing": null,
-   "target": null,
+   "heading": 99.7,
+   "place": null,
+   "doing": "walk_to",
+   "target": "playground",
    "asleep": false,
    "needs": {
-    "belly": 0.72,
-    "weariness": 0.31,
-    "company": 0.9,
-    "itch": 0.89,
-    "nerves": 0.1,
-    "thirst": 0.09
+    "belly": 0.46,
+    "weariness": 0.32,
+    "company": 0.24,
+    "itch": 1.0,
+    "nerves": 0.0,
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": -0.33,
-    "energy": -0.05
+    "mood": 0.36,
+    "energy": 0.36
    },
-   "thought": "the dark feels heavy; I need to make my legs talk so they don't forget how to walk.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     14.0,
+     24.0
     ],
     "said": {
-     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
-     "t": 1796414221.3
+     "text": "Pip said to you: \"Oh hello Mabel! The wind is hungry so let's eat seeds but wait actually look at that cloud!\"",
+     "t": 1796776934.6
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796776844.4,
+  "now": 1796777144.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3601504384893712,
-    "energy": -0.021853326355827624
+    "mood": 0.26087665928264425,
+    "energy": 0.3962571535622832
    },
    "interests": {},
    "threads": [
