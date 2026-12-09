@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T17:52:22-05:00",
+ "asOf": "2026-12-09T17:57:22-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T17:52:22-05:00",
+   "iso": "2026-12-09T17:57:22-05:00",
    "hour": 17,
-   "minute": 52,
+   "minute": 57,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -11.1,
+   "sun": -11.8,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": 27.4,
+   "heading": 1.5,
    "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.72,
-    "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.01,
-    "thirst": 0.17
+    "weariness": 0.75,
+    "company": 0.9,
+    "itch": 0.99,
+    "nerves": 0.1,
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.58,
-    "energy": -0.25
+    "mood": -0.41,
+    "energy": -0.44
    },
-   "thought": "the hunger feels heavy in my beak but I need to find where it leads",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     19.0,
-     24.71
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796856742.2,
+  "now": 1796857042.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.41733374090103825,
-    "energy": -0.4024750314399402
+    "mood": -0.33855110986172476,
+    "energy": -0.17823379884990326
    },
    "interests": {
     "signal post": 0.8
