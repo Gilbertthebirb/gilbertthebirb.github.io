@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T07:54:10-05:00",
+ "asOf": "2026-12-09T08:57:31-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T07:54:10-05:00",
-   "hour": 7,
-   "minute": 54,
-   "phase": "night",
-   "words": "the last of the night",
-   "sun": -7.5,
+   "iso": "2026-12-09T08:57:31-05:00",
+   "hour": 8,
+   "minute": 57,
+   "phase": "dawn",
+   "words": "first light",
+   "sun": 0.5,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
-   "doing": "hold_hunger",
-   "target": "",
+   "heading": 27.4,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.89,
-    "weariness": 0.31,
-    "company": 0.87,
-    "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.12
+    "belly": 0.93,
+    "weariness": 0.34,
+    "company": 0.79,
+    "itch": 0.96,
+    "nerves": 0.05,
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": -0.06,
-    "energy": 0.06
+    "mood": -0.16,
+    "energy": -0.19
    },
-   "thought": "my stomach pulls tight and I need an edge before I dance again",
+   "thought": "I am lonely in the kitchen and want her voice again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796820851.0,
+  "now": 1796824651.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.19727896394059766,
-    "energy": 0.07821976121973642
+    "mood": -0.18363734314201777,
+    "energy": -0.05785705474536093
    },
    "interests": {
     "signal post": 0.8
