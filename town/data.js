@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T13:27:19-05:00",
+ "asOf": "2026-12-09T13:32:19-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T13:27:18-05:00",
+   "iso": "2026-12-09T13:32:18-05:00",
    "hour": 13,
-   "minute": 27,
+   "minute": 32,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.0,
+   "sun": 13.8,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -997.66,
-    -1.26
+    -999.28,
+    0.0
    ],
-   "heading": 127.9,
-   "place": "chair",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.52,
+    "weariness": 0.56,
     "company": 1.0,
-    "itch": 0.94,
+    "itch": 0.91,
     "nerves": 0.0,
-    "thirst": 0.03
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.36,
-    "energy": -0.58
+    "mood": -0.44,
+    "energy": -0.56
    },
-   "thought": "the hunger has an edge if I hold it tight until my legs are ready to speak",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"I know! The kiwi is green and the leaves are brown but wait did you see that worm?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     957.99,
-     29.11
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796840839.4,
+  "now": 1796841139.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3258783787200935,
-    "energy": -0.5679801108164235
+    "mood": -0.5307803360679718,
+    "energy": -0.6095124998233397
    },
    "interests": {
     "signal post": 0.8
