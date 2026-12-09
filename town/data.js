@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T20:25:44-05:00",
+ "asOf": "2026-12-08T20:30:44-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T20:25:44-05:00",
+   "iso": "2026-12-08T20:30:44-05:00",
    "hour": 20,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -33.9,
+   "sun": -34.6,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    14.0,
-    24.0
+    -18.0,
+    -22.0
    ],
-   "heading": 24.4,
-   "place": "log",
-   "doing": "watch",
-   "target": "pip",
+   "heading": -145.2,
+   "place": "post",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.19,
-    "weariness": 0.57,
-    "company": 0.23,
-    "itch": 1.0,
+    "belly": 0.23,
+    "weariness": 0.61,
+    "company": 0.32,
+    "itch": 0.66,
     "nerves": 0.0,
-    "thirst": 0.39
+    "thirst": 0.43
    },
    "feeling": {
-    "mood": 0.38,
-    "energy": -0.21
+    "mood": 0.6,
+    "energy": -0.12
    },
-   "thought": "the dark is heavy but Pip's rustle means the ground is still talking",
+   "thought": "my feet feel heavy but my nose knows the dark has places where sound lives",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Quiet isn't right; I heard a tree root shift yesterday and it's still twitching. Stay put until you see something move again.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     973.48,
+     29.83
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796779544.8,
+  "now": 1796779844.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.5464059202518077,
-    "energy": -0.005999581309115154
+    "mood": 0.33426997862728813,
+    "energy": -0.31056022085096013
    },
    "interests": {},
    "threads": [
