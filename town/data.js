@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T14:42:20-05:00",
+ "asOf": "2026-12-09T14:47:20-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T14:42:20-05:00",
+   "iso": "2026-12-09T14:47:20-05:00",
    "hour": 14,
-   "minute": 42,
+   "minute": 47,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.1,
+   "sun": 9.8,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "drizzle",
   "bird": {
    "pos": [
     -24.0,
     8.0
    ],
-   "heading": -135.0,
+   "heading": -89.1,
    "place": "creek",
-   "doing": null,
-   "target": null,
+   "doing": "probe",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.78,
-    "weariness": 0.44,
-    "company": 0.52,
+    "belly": 0.53,
+    "weariness": 0.45,
+    "company": 0.61,
     "itch": 1.0,
-    "nerves": 0.01,
-    "thirst": 0.2
+    "nerves": 0.15,
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": 0.04,
-    "energy": 0.28
+    "mood": 0.13,
+    "energy": -0.19
    },
-   "thought": "",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     16.24,
+     24.32
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi there! Did you see that cloud? Oh wait, my feather is itchy.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     986.39,
+     -6.26
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796845340.1,
+  "now": 1796845640.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3665834328092654,
-    "energy": -0.17643000038880977
+    "mood": 0.1333562783238283,
+    "energy": -0.17322098894941018
    },
    "interests": {
     "signal post": 0.8
