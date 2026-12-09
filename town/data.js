@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T16:12:21-05:00",
+ "asOf": "2026-12-09T16:17:21-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T16:12:20-05:00",
+   "iso": "2026-12-09T16:17:20-05:00",
    "hour": 16,
-   "minute": 12,
+   "minute": 17,
    "phase": "dusk",
    "words": "dusk",
-   "sun": 1.7,
+   "sun": 1.1,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.47,
-    "company": 0.97,
-    "itch": 0.91,
+    "weariness": 0.42,
+    "company": 1.0,
+    "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.01
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": -0.25,
-    "energy": 0.1
+    "mood": -0.51,
+    "energy": -0.26
    },
-   "thought": "the hunger feels sharp because the song is alone with me",
+   "thought": "my legs know more than my hungry beak right now",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     30.63,
-     -11.19
+     31.51,
+     -11.33
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     985.46,
-     -5.19
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796850741.1,
+  "now": 1796851041.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.34450229224219764,
-    "energy": 0.056220156932747234
+    "mood": -0.41793140068666657,
+    "energy": -0.2178008880902821
    },
    "interests": {
     "signal post": 0.8
