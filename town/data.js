@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T17:42:22-05:00",
+ "asOf": "2026-12-09T17:47:22-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T17:42:22-05:00",
+   "iso": "2026-12-09T17:47:22-05:00",
    "hour": 17,
-   "minute": 42,
+   "minute": 47,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -9.7,
+   "sun": -10.4,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -152.6,
+   "heading": -81.6,
    "place": "hearth",
-   "doing": "sit",
+   "doing": "stoke_stove",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.65,
+    "weariness": 0.68,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.1
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": -0.52,
+    "mood": -0.56,
     "energy": -0.48
    },
-   "thought": "I am full of hunger and the dark feels tight; I will stay here until the ground speaks.",
+   "thought": "I am hungry and alone, so I need the crack of something real to know where I stand.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796856142.2,
+  "now": 1796856442.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5150230546145076,
-    "energy": -0.4839802754730921
+    "mood": -0.43071043229341854,
+    "energy": -0.5513926715531119
    },
    "interests": {
     "signal post": 0.8
