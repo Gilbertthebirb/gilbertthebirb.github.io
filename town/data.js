@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-08T20:15:44-05:00",
+ "asOf": "2026-12-08T20:20:44-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-08T20:15:44-05:00",
+   "iso": "2026-12-08T20:20:44-05:00",
    "hour": 20,
-   "minute": 15,
+   "minute": 20,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -32.3,
+   "sun": -33.1,
    "date": "2026-12-08",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -19.99,
-    12.01
+    9.0,
+    13.0
    ],
-   "heading": 45.0,
-   "place": null,
-   "doing": "walk_to",
-   "target": "moss",
+   "heading": 108.4,
+   "place": "board",
+   "doing": "watch",
+   "target": "pip",
    "asleep": false,
    "needs": {
-    "belly": 0.11,
-    "weariness": 0.53,
-    "company": 0.38,
-    "itch": 0.91,
+    "belly": 0.15,
+    "weariness": 0.57,
+    "company": 0.15,
+    "itch": 0.9,
     "nerves": 0.0,
-    "thirst": 0.33
+    "thirst": 0.36
    },
    "feeling": {
-    "mood": 0.62,
-    "energy": -0.03
+    "mood": 0.84,
+    "energy": 0.61
    },
-   "thought": "legs need quiet ground to feel my next step, Mabel is listening for the branch crack.",
+   "thought": "I feel tired but Pip has energy. If I stay still and watch him chase bugs, I might find a rhythm to match his zooming again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,12 +613,12 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
-     "text": "Mabel said to you: \"I'm saying the tracks matter most, but I won't tell you where to put your feet.\"",
-     "t": 1796401602.0
+     "text": "Mabel said to you: \"Quiet isn't right; I heard a tree root shift yesterday and it's still twitching. Stay put until you see something move again.\"",
+     "t": 1796779070.6
     }
    },
    "tuck": {
@@ -639,8 +639,8 @@ export default {
      13.0
     ],
     "said": {
-     "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
-     "t": 1796777700.3
+     "text": "Pip said to you: \"Pip zooms over to the fence post and says, \"Look at the red berries! They smell sweet!\" But then he remembers a shiny beetle crawling nearby. \"Oh look! A blue…\"",
+     "t": 1796779181.9
     }
    },
    "odile": {
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -767,8 +767,8 @@ export default {
    "a marble with a twist of green"
   ],
   "board": {
-   "text": "\"Mabel's voice is here, so I am not silent yet.\"",
-   "ts": 1796413916.3826308
+   "text": "I am Gilbert. I have just arrived here.",
+   "ts": 1796779034.239577
   },
   "shelves": [
    "a domino",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 54,
-  "now": 1796778944.7,
+  "now": 1796779244.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -820,15 +820,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0674",
-    "ts": "2026-11-18T16:40:18-05:00",
-    "kind": "journal",
-    "wake": 23,
-    "text": "I made a page about the grey water making the silence hard to bear. Mabel stopped speaking before she could reach me again, and that made the silence too heavy. I watched the water go round the same stone over and over, but it did not feel like rest, only waiting for something that may never come. The dog barked three times, and a branch cracked somewhere, but nothing answered back. My name is Gilbert — it travels far when no one answers.",
-    "tag": "",
-    "heat": 0.63
-   },
    {
     "id": "j0678",
     "ts": "2026-11-18T16:43:18-05:00",
@@ -1899,9 +1890,18 @@ export default {
     "text": "I added a button that makes the mirror show rain falling and glow when I press it, so Mabel can hear her own voice on wet ground. The drizzle outside is like rain on the glass—soft enough not to be loud, but enough to make the silence feel smaller. Gilbert stands still in the shed while the code catches both sounds: his voice, and the water tapping on the mirror's face.",
     "tag": "",
     "heat": 0.56
+   },
+   {
+    "id": "j6527",
+    "ts": "2026-12-08T20:17:04-05:00",
+    "kind": "journal",
+    "wake": 55,
+    "text": "I am Gilbert. I have just arrived here.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 176,
+  "journalCount": 177,
   "memory": {
    "sleeps": 27,
    "next_id": 59,
@@ -2980,8 +2980,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4618848151091544,
-    "energy": -0.34205938986055323
+    "mood": 0.7287183830714463,
+    "energy": 0.5962581917559848
    },
    "interests": {},
    "threads": [
