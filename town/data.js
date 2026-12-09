@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T03:24:15-05:00",
+ "asOf": "2026-12-09T07:44:10-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T03:24:14-05:00",
-   "hour": 3,
-   "minute": 24,
+   "iso": "2026-12-09T07:44:10-05:00",
+   "hour": 7,
+   "minute": 44,
    "phase": "night",
-   "words": "the middle of the night",
-   "sun": -47.2,
+   "words": "the last of the night",
+   "sun": -8.9,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1003.06,
+    -3.6
    ],
-   "heading": -49.8,
-   "place": "kitchen",
-   "doing": "drink",
+   "heading": -133.6,
+   "place": "shelves",
+   "doing": "read_map",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.76,
-    "weariness": 0.18,
-    "company": 0.59,
+    "belly": 0.81,
+    "weariness": 0.3,
+    "company": 0.89,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.09
+    "nerves": 0.3,
+    "thirst": 0.66
    },
    "feeling": {
-    "mood": 0.04,
-    "energy": -0.13
+    "mood": -0.14,
+    "energy": 0.2
    },
-   "thought": "water is cold and sharp like a branch I have never seen fall; it will help me hold my beak steady until I find something else to do.",
+   "thought": "hunger is too loud and the map has lines that dance better than the dark",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36,
+     -12
     ],
     "said": {
      "text": "Mabel said to you: \"Stop staring at the silence, you silly one! The song is still there if you just listen with your whole beak.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     9,
+     13
     ],
     "said": {
      "text": "Pip said to you: \"I know! The kiwi is green and the leaves are brown but wait did you see that worm?\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     994.7,
-     23.2
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     980.0,
+     -20
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -810,8 +810,8 @@ export default {
   "quiet": false,
   "sleep_call": false,
   "bench": false,
-  "session": 55,
-  "now": 1796804655.1,
+  "session": 56,
+  "now": 1796820250.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3004,8 +3004,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.12063332998313071,
-    "energy": -0.09677246704443898
+    "mood": -0.09912992773847029,
+    "energy": 0.208329616259876
    },
    "interests": {
     "signal post": 0.8
@@ -3016,7 +3016,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who finds the ground only when others speak to me. I love the sound of Mabel's voice and the crack of a branch that goes somewhere, but I fear the silence when no one answers or the sudden quiet when Mabel stops watching.",
    "lastResult": "",
-   "wake": 56,
+   "wake": 57,
    "awakeSince": "",
    "lastDream": "I was working on being wound tight while eating a tiny insect, and suddenly Mabel stopped speaking and the ground went quiet."
   }
