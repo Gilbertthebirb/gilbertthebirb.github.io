@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T19:47:23-05:00",
+ "asOf": "2026-12-09T19:52:23-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T19:47:22-05:00",
+   "iso": "2026-12-09T19:52:22-05:00",
    "hour": 19,
-   "minute": 47,
+   "minute": 52,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.1,
+   "sun": -28.8,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    2002.7,
-    -2.75
+    1995.6,
+    2.4
    ],
-   "heading": -144.2,
-   "place": "shop_seeds",
-   "doing": null,
-   "target": null,
+   "heading": -83.1,
+   "place": "shop_tills",
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.66,
-    "weariness": 0.74,
-    "company": 0.16,
-    "itch": 0.88,
+    "belly": 0.7,
+    "weariness": 0.75,
+    "company": 0.24,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.21
+    "thirst": 0.24
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.38
+    "mood": 0.07,
+    "energy": -0.52
    },
-   "thought": "the dark is heavy but my legs know how to move",
+   "thought": "the ground is still making noise and I need my legs to find their words before the dark gets heavy",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796863643.6,
+  "now": 1796863943.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.26151406763860785,
-    "energy": -0.20074175866717672
+    "mood": 0.2809049024440772,
+    "energy": -0.42773613885706574
    },
    "interests": {
     "signal post": 0.8
