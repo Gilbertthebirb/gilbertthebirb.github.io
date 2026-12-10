@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T19:02:23-05:00",
+ "asOf": "2026-12-09T19:07:23-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T19:02:22-05:00",
+   "iso": "2026-12-09T19:07:22-05:00",
    "hour": 19,
-   "minute": 2,
+   "minute": 7,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -21.3,
+   "sun": -22.0,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    14.0,
-    24.0
+    -997.12,
+    -3.78
    ],
-   "heading": 30.3,
-   "place": "log",
+   "heading": 161.2,
+   "place": "bed",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.28,
-    "weariness": 0.84,
-    "company": 0.19,
+    "belly": 0.32,
+    "weariness": 0.85,
+    "company": 0.27,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.36
+    "thirst": 0.39
    },
    "feeling": {
-    "mood": 0.29,
-    "energy": -0.41
+    "mood": 0.18,
+    "energy": -0.58
    },
-   "thought": "I listen for the crack that means I am alive; Old Tuck is still here.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     994.17,
-     5.34
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said to you: \"New trade in the garden shed. Need fresh wool or maybe a shiny nut?\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796860943.2,
+  "now": 1796861243.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3139819211471727,
-    "energy": -0.36579352153773836
+    "mood": 0.177244428000445,
+    "energy": -0.5726476566216082
    },
    "interests": {
     "signal post": 0.8
