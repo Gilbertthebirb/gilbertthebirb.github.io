@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T19:37:23-05:00",
+ "asOf": "2026-12-09T19:42:23-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T19:37:22-05:00",
+   "iso": "2026-12-09T19:42:22-05:00",
    "hour": 19,
-   "minute": 37,
+   "minute": 42,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -26.6,
+   "sun": -27.3,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    1028.0,
-    -10.0
+    1022.0,
+    8.0
    ],
-   "heading": 109.7,
-   "place": "arcade",
+   "heading": -18.4,
+   "place": "chandlery",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.57,
-    "weariness": 0.67,
-    "company": 0.34,
-    "itch": 0.94,
-    "nerves": 0.19,
-    "thirst": 0.14
+    "belly": 0.61,
+    "weariness": 0.71,
+    "company": 0.07,
+    "itch": 0.9,
+    "nerves": 0.1,
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": 0.56,
+    "mood": 0.5,
     "energy": 0.02
    },
-   "thought": "your hunger needs a hold so it stops pulling you into the dark",
+   "thought": "the dark is loud with my own steps; I keep the ache tight in my beak so I can listen for the crack next without breaking.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     27.39,
+     -14.78
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -661,15 +661,15 @@ export default {
      -10.0
     ],
     "said": {
-     "text": "Bram said to you: \"That blade works fine; I'll sell it to the merchant for gold instead of keeping it.\"",
-     "t": 1796863009.2
+     "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
+     "t": 1796863045.5
     }
    },
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796863043.5,
+  "now": 1796863343.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.5173915579186267,
-    "energy": -0.06605923256481849
+    "mood": 0.547919321346866,
+    "energy": 0.15594903635011603
    },
    "interests": {
     "signal post": 0.8
