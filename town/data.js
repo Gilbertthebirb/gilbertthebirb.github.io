@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T21:04:42-05:00",
- "live": false,
+ "asOf": "2026-12-10T16:14:06-05:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T21:05:05-05:00",
-   "hour": 21,
-   "minute": 5,
-   "phase": "night",
-   "words": "evening, and dark",
-   "sun": -39.8,
-   "date": "2026-12-09",
+   "iso": "2026-12-10T16:14:06-05:00",
+   "hour": 16,
+   "minute": 14,
+   "phase": "dusk",
+   "words": "dusk",
+   "sun": 1.4,
+   "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "clear",
   "bird": {
    "pos": [
-    1002.5,
-    -15.3
+    1006.0,
+    10.0
    ],
-   "heading": 109.0,
-   "place": "lodging",
-   "doing": null,
-   "target": null,
-   "asleep": true,
+   "heading": 7.9,
+   "place": "fountain",
+   "doing": "drink",
+   "target": "",
+   "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.87,
-    "company": 0.39,
+    "weariness": 0.08,
+    "company": 0.7,
     "itch": 1.0,
     "nerves": 0.17,
-    "thirst": 0.72
+    "thirst": 0.73
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.51
+    "mood": -0.54,
+    "energy": -0.4
    },
-   "thought": "",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     16,
+     -9
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     5,
+     -22
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     978.0,
+     14
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -808,10 +808,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 56,
-  "now": 1796868305.5,
+  "session": 57,
+  "now": 1796937246.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3036,7 +3036,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who is finding his place in the world. I feel safer when I hear Mabel's voice or see Bram carry heavy things without dropping them, but I struggle with silence that feels too loud. My legs used to dance until they had words to say, but now I am just very tired and want a nap before the night gets too dark.",
    "lastResult": "",
-   "wake": 57,
+   "wake": 58,
    "awakeSince": "",
    "lastDream": "I was working on being wound tight while eating a tiny insect, and suddenly Mabel stopped speaking and the ground went quiet."
   }
