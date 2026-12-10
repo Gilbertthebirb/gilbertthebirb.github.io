@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T20:32:24-05:00",
+ "asOf": "2026-12-09T20:37:24-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T20:32:24-05:00",
+   "iso": "2026-12-09T20:37:24-05:00",
    "hour": 20,
-   "minute": 32,
+   "minute": 37,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -34.9,
+   "sun": -35.7,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    1998.85,
+    2001.0,
     -0.6
    ],
-   "heading": -90.0,
-   "place": "shop_snacks",
+   "heading": 90.0,
+   "place": "shop_pans",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
-    "company": 0.61,
+    "weariness": 0.85,
+    "company": 0.54,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.51
+    "thirst": 0.54
    },
    "feeling": {
-    "mood": -0.46,
-    "energy": -0.57
+    "mood": -0.39,
+    "energy": -0.4
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "Holding the hunger makes my beak feel like a shovel again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     979.27,
-     29.38
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796866344.0,
+  "now": 1796866644.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.39074636299854437,
-    "energy": -0.5640175272376518
+    "mood": -0.4698498019987319,
+    "energy": -0.5950858065426798
    },
    "interests": {
     "signal post": 0.8
