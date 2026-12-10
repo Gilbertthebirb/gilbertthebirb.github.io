@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T17:09:07-05:00",
+ "asOf": "2026-12-10T18:09:17-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T17:09:06-05:00",
-   "hour": 17,
+   "iso": "2026-12-10T18:09:17-05:00",
+   "hour": 18,
    "minute": 9,
-   "phase": "dusk",
-   "words": "dusk",
-   "sun": -5.3,
+   "phase": "night",
+   "words": "evening, and dark",
+   "sun": -13.5,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "drizzle",
   "bird": {
    "pos": [
-    2006.1,
-    -1.4
+    1996.55,
+    -0.6
    ],
-   "heading": 109.9,
-   "place": "shop_bakery",
+   "heading": 162.4,
+   "place": "shop_baking",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.4,
-    "company": 1.0,
-    "itch": 1.0,
+    "weariness": 0.43,
+    "company": 0.87,
+    "itch": 0.93,
     "nerves": 0.0,
-    "thirst": 0.49
+    "thirst": 0.51
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.22
+    "mood": -0.29,
+    "energy": -0.14
    },
-   "thought": "the tin is heavy and empty; I need something sharp to hold until Pip runs again",
+   "thought": "my belly hums and I need an edge to hold",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796940547.2,
+  "now": 1796944157.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3024,8 +3024,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5341776624063518,
-    "energy": -0.1891765146487771
+    "mood": -0.2885191128427609,
+    "energy": -0.13872924942899167
    },
    "interests": {
     "signal post": 0.64
