@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T18:44:17-05:00",
+ "asOf": "2026-12-10T18:49:17-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T18:44:16-05:00",
+   "iso": "2026-12-10T18:49:16-05:00",
    "hour": 18,
-   "minute": 44,
+   "minute": 49,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -18.6,
+   "sun": -19.4,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    2001.0,
-    -0.6
+    2005.55,
+    1.2
    ],
-   "heading": 90.0,
-   "place": "shop_pans",
-   "doing": null,
-   "target": null,
+   "heading": 35.8,
+   "place": "shop_fresh",
+   "doing": "hide",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.68,
-    "company": 0.87,
-    "itch": 0.89,
+    "company": 0.95,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.74
+    "thirst": 0.78
    },
    "feeling": {
-    "mood": -0.63,
-    "energy": -0.54
+    "mood": -0.74,
+    "energy": -0.51
    },
-   "thought": "the ground feels too still to hold me; i must move until my feet stop thinking",
+   "thought": "the dark is too heavy for now, I need to wait until Mabel calls again or I can feel my legs moving",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796946257.8,
+  "now": 1796946557.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3024,8 +3024,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5203741868012387,
-    "energy": -0.2520571879664766
+    "mood": -0.5751587003573977,
+    "energy": -0.47508662895034653
    },
    "interests": {
     "signal post": 0.64
