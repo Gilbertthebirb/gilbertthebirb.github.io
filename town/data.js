@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T16:59:07-05:00",
+ "asOf": "2026-12-10T17:04:07-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T16:59:06-05:00",
-   "hour": 16,
-   "minute": 59,
+   "iso": "2026-12-10T17:04:06-05:00",
+   "hour": 17,
+   "minute": 4,
    "phase": "dusk",
    "words": "dusk",
-   "sun": -4.0,
+   "sun": -4.6,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "cloud",
   "bird": {
    "pos": [
     1996.55,
     -0.6
    ],
-   "heading": -90.0,
+   "heading": 162.4,
    "place": "shop_baking",
-   "doing": null,
-   "target": null,
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.36,
+    "weariness": 0.37,
     "company": 1.0,
-    "itch": 0.88,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.43
+    "thirst": 0.46
    },
    "feeling": {
-    "mood": -0.54,
+    "mood": -0.56,
     "energy": -0.23
    },
-   "thought": "the hunger needs legs to move it instead of holding it still in my beak",
+   "thought": "the hunger needs to move so it doesn't go cold",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     12.2,
+     14.78
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796939947.1,
+  "now": 1796940247.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3024,8 +3024,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5416946967945789,
-    "energy": -0.22732563524191762
+    "mood": -0.522164958993477,
+    "energy": -0.1852391440181259
    },
    "interests": {
     "signal post": 0.64
