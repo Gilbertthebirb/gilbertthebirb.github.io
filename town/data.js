@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-09T20:52:24-05:00",
+ "asOf": "2026-12-09T20:57:24-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-09T20:52:24-05:00",
+   "iso": "2026-12-09T20:57:24-05:00",
    "hour": 20,
-   "minute": 52,
+   "minute": 57,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -37.9,
+   "sun": -38.7,
    "date": "2026-12-09",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    1996.55,
-    -0.6
+    1995.6,
+    2.4
    ],
-   "heading": -29.6,
-   "place": "shop_baking",
+   "heading": -17.6,
+   "place": "shop_tills",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.86,
-    "company": 0.34,
+    "weariness": 0.87,
+    "company": 0.42,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.64
+    "thirst": 0.67
    },
    "feeling": {
-    "mood": -0.4,
-    "energy": -0.44
+    "mood": -0.55,
+    "energy": -0.74
    },
-   "thought": "the tin feels full of things I haven't seen yet, and my hunger is too heavy to stay still",
+   "thought": "listen to the song again before the dark gets too thick",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"We went left then right! One flew here while one stayed there! Don't ask us again! We are busy now!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 56,
-  "now": 1796867544.3,
+  "now": 1796867844.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3012,8 +3012,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.38048143437678494,
-    "energy": -0.588440437032243
+    "mood": -0.5442525690730016,
+    "energy": -0.49997777271431026
    },
    "interests": {
     "signal post": 0.8
