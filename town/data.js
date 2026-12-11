@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T14:33:57-05:00",
+ "asOf": "2026-12-11T14:38:57-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T14:33:56-05:00",
+   "iso": "2026-12-11T14:38:56-05:00",
    "hour": 14,
-   "minute": 33,
+   "minute": 38,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.6,
+   "sun": 10.2,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -1002.93,
+    1.17
    ],
-   "heading": 161.2,
-   "place": "bed",
-   "doing": "nap",
-   "target": "",
+   "heading": -178.5,
+   "place": null,
+   "doing": "walk_to",
+   "target": "shelves",
    "asleep": false,
    "needs": {
-    "belly": 0.15,
-    "weariness": 0.85,
-    "company": 0.41,
-    "itch": 1.0,
+    "belly": 0.19,
+    "weariness": 0.48,
+    "company": 0.5,
+    "itch": 0.98,
     "nerves": 0.0,
-    "thirst": 0.19
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": 0.06,
-    "energy": -0.66
+    "mood": 0.45,
+    "energy": -0.72
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "I feel still and tired; I must touch what is waiting for me.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     986.46,
+     -0.1
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797017637.8,
+  "now": 1797017937.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.09857026236239386,
-    "energy": -0.7227124195633685
+    "mood": 0.4523297192794575,
+    "energy": -0.7223937648445428
    },
    "interests": {
     "signal post": 0.51
