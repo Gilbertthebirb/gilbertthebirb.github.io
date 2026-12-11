@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T08:30:10-05:00",
+ "asOf": "2026-12-11T08:35:10-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T08:30:10-05:00",
+   "iso": "2026-12-11T08:35:10-05:00",
    "hour": 8,
-   "minute": 30,
+   "minute": 35,
    "phase": "dawn",
    "words": "first light",
-   "sun": -3.0,
+   "sun": -2.3,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    1006.92,
-    -2.97
+    978.0,
+    14.0
    ],
-   "heading": 113.2,
-   "place": null,
-   "doing": "walk_to",
-   "target": "market",
+   "heading": -60.9,
+   "place": "garden",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.37,
-    "weariness": 0.26,
-    "company": 0.19,
+    "belly": 0.11,
+    "weariness": 0.3,
+    "company": 0.28,
     "itch": 0.94,
-    "nerves": 0.23,
-    "thirst": 0.09
+    "nerves": 0.0,
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": 0.32,
-    "energy": 0.32
+    "mood": 0.33,
+    "energy": 0.3
    },
-   "thought": "hunger feels like a crack in the ground; I need to feel it again before I run",
+   "thought": "The ground hums, Mabel is watching; I need to feel the edge before it stops.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1004.61,
+     10.55
     ],
     "said": {
      "text": "Sister Kettle said to you: \"Gilbert's mud on my combs must stay clean or I shall find no flowers for you.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796995810.1,
+  "now": 1796996110.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3036,8 +3036,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.41273797511490995,
-    "energy": 0.5190615144849537
+    "mood": 0.23866462465989852,
+    "energy": 0.15601354218073593
    },
    "interests": {
     "signal post": 0.51
