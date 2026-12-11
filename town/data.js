@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T17:54:00-05:00",
+ "asOf": "2026-12-11T17:59:00-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T17:54:00-05:00",
+   "iso": "2026-12-11T17:59:00-05:00",
    "hour": 17,
-   "minute": 54,
+   "minute": 59,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -11.4,
+   "sun": -12.1,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,31 +18,31 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -12.0,
-    20.0
+    -997.12,
+    -3.78
    ],
-   "heading": 45.0,
-   "place": "moss",
-   "doing": "sit",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.23,
-    "weariness": 0.84,
-    "company": 0.14,
+    "belly": 0.27,
+    "weariness": 0.85,
+    "company": 0.22,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.1
+    "thirst": 0.14
    },
    "feeling": {
-    "mood": 0.3,
-    "energy": 0.02
+    "mood": 0.19,
+    "energy": -0.42
    },
-   "thought": "your legs feel too tired for running yet; you want to feel the moss under your feet first",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Crunch. Hello. Quiet here. Sleepy time.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797029640.3,
+  "now": 1797029940.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3038842125908551,
-    "energy": 0.06140441174985711
+    "mood": 0.19220733050563069,
+    "energy": -0.42847585106328273
    },
    "interests": {
     "signal post": 1.51
