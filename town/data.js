@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T19:14:18-05:00",
+ "asOf": "2026-12-10T19:19:18-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T19:14:18-05:00",
+   "iso": "2026-12-10T19:19:18-05:00",
    "hour": 19,
-   "minute": 14,
+   "minute": 19,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -23.1,
+   "sun": -23.9,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    2005.55,
-    1.2
+    2006.1,
+    -1.4
    ],
-   "heading": 81.0,
-   "place": "shop_fresh",
+   "heading": 168.1,
+   "place": "shop_bakery",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.82,
-    "company": 1.0,
+    "weariness": 0.83,
+    "company": 0.88,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.94
+    "thirst": 0.98
    },
    "feeling": {
-    "mood": -0.97,
-    "energy": -0.46
+    "mood": -0.85,
+    "energy": -0.48
    },
-   "thought": "The silence is getting too heavy; I need Mabel's voice or just another sound.",
+   "thought": "the dark feels heavy; I need something solid in my beak before I go out.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796948058.0,
+  "now": 1796948358.0,
   "visitors": {},
   "letters": [],
   "took": [],
