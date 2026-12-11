@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T17:34:00-05:00",
+ "asOf": "2026-12-11T17:39:00-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T17:34:00-05:00",
+   "iso": "2026-12-11T17:39:00-05:00",
    "hour": 17,
-   "minute": 34,
+   "minute": 39,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -8.6,
+   "sun": -9.3,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -9.4,
-    -3.3
+    -24.0,
+    8.0
    ],
-   "heading": -109.3,
-   "place": "plot",
+   "heading": -71.6,
+   "place": "creek",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.07,
-    "weariness": 0.82,
-    "company": 0.25,
+    "belly": 0.11,
+    "weariness": 0.83,
+    "company": 0.18,
     "itch": 1.0,
     "nerves": 0.1,
-    "thirst": 0.25
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": 0.16,
-    "energy": -0.25
+    "mood": 0.21,
+    "energy": -0.39
    },
-   "thought": "to hear if it answers, like last time",
+   "thought": "the water throws it at the bank and tells me where to stand",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Crunch. Hello. Quiet here. Sleepy time.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797028440.0,
+  "now": 1797028740.1,
   "visitors": {},
   "letters": [],
   "took": [],
