@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T09:40:16-05:00",
+ "asOf": "2026-12-11T09:45:16-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T09:40:16-05:00",
+   "iso": "2026-12-11T09:45:16-05:00",
    "hour": 9,
-   "minute": 40,
+   "minute": 45,
    "phase": "dawn",
    "words": "first light",
-   "sun": 4.9,
+   "sun": 5.4,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    1006.0,
-    10.0
+    1000.0,
+    0.0
    ],
-   "heading": -26.6,
-   "place": "fountain",
-   "doing": "dance",
-   "target": "",
+   "heading": -149.0,
+   "place": "square",
+   "doing": "ride_tram",
+   "target": "town",
    "asleep": false,
    "needs": {
-    "belly": 0.19,
-    "weariness": 0.56,
-    "company": 0.25,
+    "belly": 0.23,
+    "weariness": 0.59,
+    "company": 0.23,
     "itch": 1.0,
-    "nerves": 0.07,
-    "thirst": 0.07
+    "nerves": 0.34,
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": 0.33,
-    "energy": -0.33
+    "mood": 0.58,
+    "energy": -0.14
    },
-   "thought": "my legs need words before the mist gets heavier",
+   "thought": "the music stopped and my legs still want to dance; I need the tram to find the sound again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -604,7 +604,13 @@ export default {
     "area": "shop"
    }
   },
-  "tram": null,
+  "tram": {
+   "to": "town",
+   "from": "city",
+   "departs": 1797000599.9999793,
+   "arrives": 1797000839.9999793,
+   "aboard": false
+  },
   "city_x": 1000.0,
   "home_x": -1000.0,
   "shop_x": 2000.0,
@@ -635,8 +641,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -13.38,
+     -2.99
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +652,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     984.96,
+     0.64
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +663,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1023.79,
-     2.63
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +674,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +821,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797000016.4,
+  "now": 1797000316.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3046,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3400935651770668,
-    "energy": -0.32236701251516714
+    "mood": 0.38109417778638166,
+    "energy": -0.18538778367289765
    },
    "interests": {
     "signal post": 0.51
