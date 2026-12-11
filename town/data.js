@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T17:13:59-05:00",
+ "asOf": "2026-12-11T17:18:59-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T17:13:58-05:00",
+   "iso": "2026-12-11T17:18:58-05:00",
    "hour": 17,
-   "minute": 13,
-   "phase": "dusk",
-   "words": "dusk",
-   "sun": -6.0,
+   "minute": 18,
+   "phase": "night",
+   "words": "evening, and dark",
+   "sun": -6.6,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -76.7,
    "place": "creek",
-   "doing": null,
-   "target": null,
+   "doing": "watch",
+   "target": "water",
    "asleep": false,
    "needs": {
-    "belly": 0.2,
-    "weariness": 0.75,
-    "company": 0.15,
-    "itch": 0.96,
+    "belly": 0.24,
+    "weariness": 0.78,
+    "company": 0.24,
+    "itch": 0.92,
     "nerves": 0.1,
-    "thirst": 0.12
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.4,
+    "mood": 0.42,
     "energy": -0.28
    },
-   "thought": "wait for the song to fill the quiet again",
+   "thought": "the song is there if I just wait",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Crunch. Hello. Quiet here. Sleepy time.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hello! Did you see the bird? No, wait, did you eat that fruit? Oh, hello again!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     967.4,
-     21.13
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797027239.7,
+  "now": 1797027539.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.502887171364696,
-    "energy": 0.05246975713379992
+    "mood": 0.37109675020469457,
+    "energy": -0.3206695007494933
    },
    "interests": {
     "signal post": 1.51
