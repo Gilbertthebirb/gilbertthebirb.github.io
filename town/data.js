@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T20:59:40-05:00",
+ "asOf": "2026-12-10T21:04:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T20:59:40-05:00",
-   "hour": 20,
-   "minute": 59,
+   "iso": "2026-12-10T21:04:40-05:00",
+   "hour": 21,
+   "minute": 4,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -39.1,
+   "sun": -39.8,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,13 +18,13 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    1998.85,
+    1996.55,
     -0.6
    ],
-   "heading": 90.0,
-   "place": "shop_snacks",
-   "doing": null,
-   "target": null,
+   "heading": 162.4,
+   "place": "shop_baking",
+   "doing": "hide",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
@@ -36,9 +36,9 @@ export default {
    },
    "feeling": {
     "mood": -1.0,
-    "energy": -0.53
+    "energy": -0.33
    },
-   "thought": "the dark is getting too heavy and I am alone.",
+   "thought": "the dark is too loud when Pip isn't here, I need to wait for the ground to give me words again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     999.82,
-     16.12
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1000.0,
-     0.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796954380.4,
+  "now": 1796954680.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3025,7 +3025,7 @@ export default {
   "now": {
    "feeling": {
     "mood": -1.0,
-    "energy": -0.551546535259809
+    "energy": -0.5489665905459453
    },
    "interests": {
     "signal post": 0.64
