@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T09:30:16-05:00",
+ "asOf": "2026-12-11T09:35:16-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T09:30:16-05:00",
+   "iso": "2026-12-11T09:35:16-05:00",
    "hour": 9,
-   "minute": 30,
+   "minute": 35,
    "phase": "dawn",
    "words": "first light",
-   "sun": 3.9,
+   "sun": 4.4,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "mist",
   "bird": {
    "pos": [
-    1006.0,
-    10.0
+    1000.0,
+    0.0
    ],
-   "heading": -82.9,
-   "place": "fountain",
-   "doing": "watch",
-   "target": "water",
+   "heading": -149.0,
+   "place": "square",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.11,
-    "weariness": 0.52,
-    "company": 0.22,
-    "itch": 0.95,
+    "belly": 0.15,
+    "weariness": 0.55,
+    "company": 0.17,
+    "itch": 0.94,
     "nerves": 0.24,
-    "thirst": 0.01
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": 0.56,
-    "energy": 0.08
+    "mood": 0.49,
+    "energy": 0.24
    },
-   "thought": "listen for the song before I go anywhere else",
+   "thought": "heron at stall is still, but my beak needs a crack and ground to push into; she knows the square's shake.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     13.13,
-     -19.38
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,19 +646,19 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
-     "text": "Odile said to you: \"I have a stall to run and a bird to feed. Go find the kiwi, Mabel wants her melody.\"",
-     "t": 1796997069.0
+     "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
+     "t": 1796999551.5
     }
    },
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     998.0,
+     26.56
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796999416.3,
+  "now": 1796999716.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4306404091594387,
-    "energy": 0.11215524307831529
+    "mood": 0.45786673378303994,
+    "energy": 0.46180820063257055
    },
    "interests": {
     "signal post": 0.51
