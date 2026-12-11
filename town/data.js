@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T13:14:15-05:00",
+ "asOf": "2026-12-11T13:28:47-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T13:14:14-05:00",
+   "iso": "2026-12-11T13:28:47-05:00",
    "hour": 13,
-   "minute": 14,
+   "minute": 28,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.2,
+   "sun": 13.8,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "mist",
+  "weather": "drizzle",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -1.82,
+    3.04
    ],
-   "heading": -135.0,
-   "place": "creek",
-   "doing": "greet",
-   "target": "pip",
+   "heading": 149.0,
+   "place": null,
+   "doing": "walk_to",
+   "target": "burrow",
    "asleep": false,
    "needs": {
-    "belly": 0.08,
-    "weariness": 0.84,
-    "company": 0.62,
+    "belly": 0.11,
+    "weariness": 0.85,
+    "company": 0.33,
     "itch": 1.0,
-    "nerves": 0.37,
-    "thirst": 0.13
+    "nerves": 0.35,
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": -0.07,
-    "energy": -0.45
+    "mood": 0.14,
+    "energy": -0.55
    },
-   "thought": "Pip is here; I need him before the silence gets too heavy.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
-     "t": 1797004042.2
+     "t": 1797012865.8
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797012855.9,
+  "now": 1797013727.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.06101717980430746,
-    "energy": -0.4140523479969991
+    "mood": 0.23159138154482709,
+    "energy": -0.35724027235095274
    },
    "interests": {
     "signal post": 0.51
