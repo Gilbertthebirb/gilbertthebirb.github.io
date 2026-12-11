@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T15:13:58-05:00",
+ "asOf": "2026-12-11T15:18:58-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T15:13:58-05:00",
+   "iso": "2026-12-11T15:18:58-05:00",
    "hour": 15,
-   "minute": 13,
+   "minute": 18,
    "phase": "day",
    "words": "afternoon",
-   "sun": 7.4,
+   "sun": 7.0,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": 27.4,
-   "place": "kitchen",
+   "heading": 131.2,
+   "place": "table",
    "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.48,
-    "weariness": 0.51,
+    "belly": 0.53,
+    "weariness": 0.55,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.1,
-    "thirst": 0.14
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": -0.0,
-    "energy": -0.58
+    "mood": -0.04,
+    "energy": -0.6
    },
-   "thought": "\"I need to hear the branch break before I know where to stand\" \"then\": \"follow the noise to the window\"",
+   "thought": "my legs feel too heavy to dance and I need to wait for the wind to stop before I make a sound",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797020038.3,
+  "now": 1797020338.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.05417064374560189,
-    "energy": -0.40112345473243616
+    "mood": 0.1804410359012553,
+    "energy": -0.5890400441206641
    },
    "interests": {
     "signal post": 0.51
