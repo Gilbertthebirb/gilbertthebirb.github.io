@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T19:39:18-05:00",
+ "asOf": "2026-12-10T19:44:18-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T19:39:18-05:00",
+   "iso": "2026-12-10T19:44:18-05:00",
    "hour": 19,
-   "minute": 39,
+   "minute": 44,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -26.9,
+   "sun": -27.7,
    "date": "2026-12-10",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,11 +18,11 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    1994.2,
-    -0.6
+    2005.55,
+    1.2
    ],
-   "heading": -90.0,
-   "place": "shop_breakfast",
+   "heading": 81.0,
+   "place": "shop_fresh",
    "doing": null,
    "target": null,
    "asleep": false,
@@ -35,10 +35,10 @@ export default {
     "thirst": 1.0
    },
    "feeling": {
-    "mood": -0.93,
-    "energy": -0.72
+    "mood": -1.0,
+    "energy": -0.82
    },
-   "thought": "the sound of dry goods rustling feels like my own voice waiting for a word",
+   "thought": "the rain makes my legs feel too long and I need to stop moving before the dark gets inside me.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 57,
-  "now": 1796949558.2,
+  "now": 1796949858.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3024,8 +3024,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -1.0,
-    "energy": -0.6124823017069728
+    "mood": -0.9960893995408953,
+    "energy": -0.6700517534368038
    },
    "interests": {
     "signal post": 0.64
