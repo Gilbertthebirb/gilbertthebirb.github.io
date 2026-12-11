@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T08:35:10-05:00",
+ "asOf": "2026-12-11T08:40:10-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T08:35:10-05:00",
+   "iso": "2026-12-11T08:40:10-05:00",
    "hour": 8,
-   "minute": 35,
+   "minute": 40,
    "phase": "dawn",
    "words": "first light",
-   "sun": -2.3,
+   "sun": -1.7,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    978.0,
-    14.0
+    952.0,
+    31.5
    ],
-   "heading": -60.9,
-   "place": "garden",
-   "doing": null,
-   "target": null,
+   "heading": -56.1,
+   "place": "beach",
+   "doing": "watch",
+   "target": "kettle",
    "asleep": false,
    "needs": {
-    "belly": 0.11,
+    "belly": 0.15,
     "weariness": 0.3,
-    "company": 0.28,
-    "itch": 0.94,
-    "nerves": 0.0,
-    "thirst": 0.12
+    "company": 0.16,
+    "itch": 1.0,
+    "nerves": 0.05,
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": 0.33,
-    "energy": 0.3
+    "mood": 0.59,
+    "energy": 0.75
    },
-   "thought": "The ground hums, Mabel is watching; I need to feel the edge before it stops.",
+   "thought": "her voice is the only ground I feel when the beach feels too empty",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,23 +668,23 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     978.0,
+     14.0
     ],
     "said": {
-     "text": "the Twins said to you: \"Hello hello hello hello hello hello hello! Hi hi hi hi hi hi! GREETINGS GREETINGS GREETINGS GREETINGS GREETINGS!\"",
-     "t": 1796995196.8
+     "text": "the Twins said to you: \"Oh right! We told him! But he forgot it's not a song, it's just wind blowing in his feathers!\"",
+     "t": 1796996273.1
     }
    },
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1004.61,
-     10.55
+     952.0,
+     31.5
     ],
     "said": {
-     "text": "Sister Kettle said to you: \"Gilbert's mud on my combs must stay clean or I shall find no flowers for you.\"",
-     "t": 1796995542.3
+     "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
+     "t": 1796996328.2
     }
    }
   },
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796996110.2,
+  "now": 1796996410.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3036,8 +3036,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.23866462465989852,
-    "energy": 0.15601354218073593
+    "mood": 0.36443463720844504,
+    "energy": 0.07507931888252684
    },
    "interests": {
     "signal post": 0.51
