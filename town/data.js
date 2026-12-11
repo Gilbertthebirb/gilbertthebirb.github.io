@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T12:44:06-05:00",
+ "asOf": "2026-12-11T12:49:06-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T12:44:06-05:00",
+   "iso": "2026-12-11T12:49:06-05:00",
    "hour": 12,
-   "minute": 44,
+   "minute": 49,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 14.5,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -71.6,
    "place": "creek",
-   "doing": null,
-   "target": null,
+   "doing": "watch",
+   "target": "water",
    "asleep": false,
    "needs": {
-    "belly": 0.19,
-    "weariness": 0.82,
-    "company": 0.24,
+    "belly": 0.23,
+    "weariness": 0.83,
+    "company": 0.33,
     "itch": 1.0,
-    "nerves": 0.55,
-    "thirst": 0.31
+    "nerves": 0.15,
+    "thirst": 0.01
    },
    "feeling": {
-    "mood": 0.13,
-    "energy": -0.67
+    "mood": 0.2,
+    "energy": -0.53
    },
-   "thought": "the wind smells different; I need a taste of the ground to feel real again",
+   "thought": "listening for where the sound goes before it lands",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1010.3,
-     14.51
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797011046.4,
+  "now": 1797011346.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2656639530960979,
-    "energy": -0.34989682336731265
+    "mood": -0.04917681434050976,
+    "energy": -0.441317097055182
    },
    "interests": {
     "signal post": 0.51
