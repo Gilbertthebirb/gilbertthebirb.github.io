@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T08:20:10-05:00",
+ "asOf": "2026-12-11T08:25:10-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T08:20:08-05:00",
+   "iso": "2026-12-11T08:25:08-05:00",
    "hour": 8,
-   "minute": 20,
+   "minute": 25,
    "phase": "dawn",
    "words": "first light",
-   "sun": -4.2,
+   "sun": -3.6,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 123.9,
    "place": "garden",
-   "doing": "probe",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.59,
-    "weariness": 0.22,
-    "company": 0.11,
-    "itch": 0.9,
+    "belly": 0.33,
+    "weariness": 0.23,
+    "company": 0.19,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": 0.43,
-    "energy": 0.72
+    "mood": 0.39,
+    "energy": 0.45
    },
-   "thought": "The ground here is soft and it feels like something needs to be found before the hunger gets louder.",
+   "thought": "the sound of Mabel is gone; I must make my own noise so I don't forget I am here.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said: \"Nothing on my stall is free. Looking is free.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"Hello hello hello hello hello hello hello! Hi hi hi hi hi hi! GREETINGS GREETINGS GREETINGS GREETINGS GREETINGS!\"",
@@ -679,12 +679,12 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
-     "t": 1796994373.6
+     "t": 1796995351.3
     }
    }
   },
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796995210.0,
+  "now": 1796995510.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3036,8 +3036,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.263808737679279,
-    "energy": 0.7582667444843654
+    "mood": 0.30020166768792633,
+    "energy": 0.4016804794683079
    },
    "interests": {
     "signal post": 0.51
