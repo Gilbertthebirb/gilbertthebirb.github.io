@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T11:11:41-05:00",
+ "asOf": "2026-12-11T12:18:40-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T11:11:41-05:00",
-   "hour": 11,
-   "minute": 11,
+   "iso": "2026-12-11T12:18:40-05:00",
+   "hour": 12,
+   "minute": 18,
    "phase": "day",
-   "words": "morning",
-   "sun": 12.1,
+   "words": "the middle of the day",
+   "sun": 14.4,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "cloud",
   "bird": {
    "pos": [
     -24.0,
@@ -31,7 +31,7 @@ export default {
     "weariness": 0.82,
     "company": 0.23,
     "itch": 1.0,
-    "nerves": 0.55,
+    "nerves": 0.45,
     "thirst": 0.31
    },
    "feeling": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     12.65,
+     -12.96
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     25.72,
+     25.67
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     6.53,
+     1.42
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1011.29,
+     -0.59
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     1008.56,
+     12.79
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797005501.6,
+  "now": 1797009520.2,
   "visitors": {},
   "letters": [],
   "took": [],
