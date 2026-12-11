@@ -1,34 +1,34 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-10T21:09:28-05:00",
- "live": false,
+ "asOf": "2026-12-11T05:27:37-05:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-10T21:09:39-05:00",
-   "hour": 21,
-   "minute": 9,
+   "iso": "2026-12-11T05:27:36-05:00",
+   "hour": 5,
+   "minute": 27,
    "phase": "night",
-   "words": "evening, and dark",
-   "sun": -40.6,
-   "date": "2026-12-10",
+   "words": "the last of the night",
+   "sun": -29.1,
+   "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "mist",
   "bird": {
    "pos": [
-    1002.5,
-    -15.3
+    982.5,
+    0.75
    ],
-   "heading": 109.0,
-   "place": "lodging",
-   "doing": null,
-   "target": null,
-   "asleep": true,
+   "heading": -51.3,
+   "place": "tea",
+   "doing": "drink",
+   "target": "",
+   "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.89,
+    "weariness": 0.08,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.17,
@@ -36,9 +36,9 @@ export default {
    },
    "feeling": {
     "mood": -1.0,
-    "energy": -0.54
+    "energy": -0.43
    },
-   "thought": "",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36,
+     -12
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28,
+     26
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5,
+     -22
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -647,7 +647,7 @@ export default {
     "name": "Odile",
     "pos": [
      1006.0,
-     10.0
+     10
     ],
     "said": {
      "text": "Odile said to you: \"That shell is hard enough for any bird to open. Come back when you have a stone in your beak.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1014.0,
+     -6
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -808,10 +808,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 57,
-  "now": 1796954979.6,
+  "session": 58,
+  "now": 1796984857.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3048,7 +3048,7 @@ export default {
    ],
    "about": "I am a small kiwi who is finding out who I am by living. I am quiet and unsure where to stand, but I find the ground when others speak. I do not know much about myself yet.",
    "lastResult": "",
-   "wake": 58,
+   "wake": 59,
    "awakeSince": "",
    "lastDream": "Mabel's vibration in the dirt feels like the Twin's endless hello, making the ground shake where I am waking up."
   }
