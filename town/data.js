@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T16:48:59-05:00",
+ "asOf": "2026-12-11T16:53:59-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T16:48:58-05:00",
+   "iso": "2026-12-11T16:53:58-05:00",
    "hour": 16,
-   "minute": 48,
+   "minute": 53,
    "phase": "dusk",
    "words": "dusk",
-   "sun": -2.8,
+   "sun": -3.4,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -18.0,
-    -22.0
+    -24.0,
+    8.0
    ],
-   "heading": 168.7,
-   "place": "post",
+   "heading": -71.6,
+   "place": "creek",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.29,
-    "weariness": 0.63,
-    "company": 0.22,
-    "itch": 0.74,
+    "belly": 0.33,
+    "weariness": 0.67,
+    "company": 0.31,
+    "itch": 0.79,
     "nerves": 0.0,
-    "thirst": 0.44
+    "thirst": 0.47
    },
    "feeling": {
-    "mood": 0.79,
-    "energy": -0.0
+    "mood": 0.35,
+    "energy": -0.37
    },
-   "thought": "the drizzle is too light, but I need to feel the ground under my feet before I go anywhere; the worms in my belly are a good sign.",
+   "thought": "the hunger is sharp but the water makes me feel quiet, so I will test the ground with my beak first to see what is waiting there before I drink or eat anything",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Crunch. Hello. Quiet here. Sleepy time.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797025739.4,
+  "now": 1797026039.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,11 +3040,11 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.44292658645893956,
-    "energy": -0.009178867078076969
+    "mood": 0.42708579937150926,
+    "energy": -0.24248522942917977
    },
    "interests": {
-    "signal post": 0.51
+    "signal post": 1.51
    },
    "threads": [
     "What makes me feel alive when nothing is happening?",
