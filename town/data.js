@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T08:15:09-05:00",
+ "asOf": "2026-12-11T08:20:10-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T08:15:08-05:00",
+   "iso": "2026-12-11T08:20:08-05:00",
    "hour": 8,
-   "minute": 15,
+   "minute": 20,
    "phase": "dawn",
    "words": "first light",
-   "sun": -4.9,
+   "sun": -4.2,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    964.89,
-    -0.89
+    978.0,
+    14.0
    ],
-   "heading": -80.9,
-   "place": null,
-   "doing": "walk_to",
-   "target": "supermarket",
+   "heading": 123.9,
+   "place": "garden",
+   "doing": "probe",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.85,
-    "weariness": 0.19,
-    "company": 0.18,
-    "itch": 1.0,
-    "nerves": 0.15,
-    "thirst": 0.52
+    "belly": 0.59,
+    "weariness": 0.22,
+    "company": 0.11,
+    "itch": 0.9,
+    "nerves": 0.0,
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.04,
-    "energy": 0.11
+    "mood": 0.43,
+    "energy": 0.72
    },
-   "thought": "hunger needs an edge; water must be found",
+   "thought": "The ground here is soft and it feels like something needs to be found before the hunger gets louder.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"Back for more? Everything's for something.\"",
@@ -668,19 +668,19 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     978.0,
+     14.0
     ],
     "said": {
-     "text": "the Twins said to you: \"The crunch is always sharp! Well, sometimes it's dull when I land right here, but you're wrong about that part!\"",
-     "t": 1796994347.6
+     "text": "the Twins said to you: \"Hello hello hello hello hello hello hello! Hi hi hi hi hi hi! GREETINGS GREETINGS GREETINGS GREETINGS GREETINGS!\"",
+     "t": 1796995196.8
     }
    },
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said: \"Wipe your feet before the beds, please.\"",
@@ -811,7 +811,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796994909.9,
+  "now": 1796995210.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3036,8 +3036,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.04068175705949853,
-    "energy": 0.11769481049619407
+    "mood": 0.263808737679279,
+    "energy": 0.7582667444843654
    },
    "interests": {
     "signal post": 0.51
