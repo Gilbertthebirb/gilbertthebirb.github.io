@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T09:05:09-05:00",
+ "asOf": "2026-12-11T09:10:16-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T09:05:09-05:00",
+   "iso": "2026-12-11T09:10:16-05:00",
    "hour": 9,
-   "minute": 5,
+   "minute": 10,
    "phase": "dawn",
    "words": "first light",
-   "sun": 1.2,
+   "sun": 1.8,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -30,15 +30,15 @@ export default {
     "belly": 0.27,
     "weariness": 0.44,
     "company": 0.14,
-    "itch": 0.74,
-    "nerves": 0.33,
+    "itch": 0.75,
+    "nerves": 0.36,
     "thirst": 0.25
    },
    "feeling": {
-    "mood": 0.62,
-    "energy": 0.3
+    "mood": 0.15,
+    "energy": -0.07
    },
-   "thought": "your nose pulls towards the rustle of new things before your legs can move",
+   "thought": "I want to know what makes me feel alive when nothing is happening, and Bram saw the look in my eyes.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     27.29,
+     -3.94
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     25.75,
+     25.68
     ],
     "said": {
      "text": "Old Tuck said: \"Still here.\" It was not clear which of you he meant.",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -15.61,
+     16.39
     ],
     "said": {
      "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     993.55,
+     5.1
     ],
     "said": {
      "text": "Odile said to you: \"I have a stall to run and a bird to feed. Go find the kiwi, Mabel wants her melody.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1020.47,
+     -0.82
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     979.3,
+     -8.15
     ],
     "said": {
      "text": "One Twin said \"It's the kiwi,\" and the other said \"It's a kiwi.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1001.68,
-     10.62
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1796997909.8,
+  "now": 1796998216.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.6442828578279431,
-    "energy": 0.7628700347946896
+    "mood": 0.15311595438584744,
+    "energy": -0.0731135105977131
    },
    "interests": {
     "signal post": 0.51
