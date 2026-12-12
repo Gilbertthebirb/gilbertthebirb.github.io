@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T23:19:03-05:00",
+ "asOf": "2026-12-11T23:24:03-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T23:19:02-05:00",
+   "iso": "2026-12-11T23:24:02-05:00",
    "hour": 23,
-   "minute": 19,
+   "minute": 24,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -56.9,
+   "sun": -57.3,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -3.98,
-    1.33
+    -24.0,
+    8.0
    ],
    "heading": -71.6,
-   "place": null,
-   "doing": "walk_to",
-   "target": "creek",
+   "place": "creek",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.27,
+    "belly": 0.01,
     "weariness": 0.85,
-    "company": 0.31,
+    "company": 0.4,
     "itch": 1.0,
-    "nerves": 0.1,
-    "thirst": 0.17
+    "nerves": 0.0,
+    "thirst": 0.2
    },
    "feeling": {
     "mood": 0.01,
-    "energy": -0.32
+    "energy": -0.51
    },
-   "thought": "the wind is too loud here; I need the rhythm of water first before I try to make anything again.",
+   "thought": "the water feels heavy and cold but the ground under my beak might have something that moves like the beetle did before",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"You need that scratchy bit of moss right there, it tickles your feathers! Move just a step and the rain will stop feeling so heavy!\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -7.25,
+     13.96
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     982.33,
-     19.42
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797049143.8,
+  "now": 1797049443.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.16656131048775932,
-    "energy": -0.45439096814124375
+    "mood": 0.032076503802138334,
+    "energy": -0.3647564193422226
    },
    "interests": {
     "signal post": 1.51
