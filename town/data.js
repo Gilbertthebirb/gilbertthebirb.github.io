@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T20:04:01-05:00",
+ "asOf": "2026-12-11T20:09:01-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T20:04:00-05:00",
+   "iso": "2026-12-11T20:09:00-05:00",
    "hour": 20,
-   "minute": 4,
+   "minute": 9,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -30.7,
+   "sun": -31.5,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.24,
-    "weariness": 0.83,
-    "company": 0.29,
+    "belly": 0.28,
+    "weariness": 0.84,
+    "company": 0.37,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.01
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": 0.34,
-    "energy": 0.02
+    "mood": 0.33,
+    "energy": -0.32
    },
-   "thought": "tired and listening for Mabel",
+   "thought": "he looks too bright for his own good and I need to see him move again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Quiet crunch here. Slow days. Rest now.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797037441.7,
+  "now": 1797037741.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.4254113175752404,
-    "energy": -0.034296195693279796
+    "mood": 0.2338769894944711,
+    "energy": -0.41230762720358216
    },
    "interests": {
     "signal post": 1.51
