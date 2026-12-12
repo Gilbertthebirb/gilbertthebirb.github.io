@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T22:24:03-05:00",
+ "asOf": "2026-12-11T22:29:03-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T22:24:02-05:00",
+   "iso": "2026-12-11T22:29:02-05:00",
    "hour": 22,
-   "minute": 24,
+   "minute": 29,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -50.9,
+   "sun": -51.5,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "rain",
   "bird": {
    "pos": [
     14.0,
     24.0
    ],
-   "heading": 30.3,
+   "heading": 24.4,
    "place": "log",
-   "doing": "sit",
+   "doing": "probe",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.71,
-    "weariness": 0.74,
-    "company": 0.81,
-    "itch": 1.0,
-    "nerves": 0.1,
-    "thirst": 0.11
+    "belly": 0.45,
+    "weariness": 0.77,
+    "company": 0.17,
+    "itch": 0.98,
+    "nerves": 0.05,
+    "thirst": 0.14
    },
    "feeling": {
-    "mood": -0.3,
-    "energy": -0.02
+    "mood": 0.43,
+    "energy": 0.12
    },
-   "thought": "the hunger is quiet, the ground holds me",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     11.56,
-     -19.88
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,19 +624,19 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
-     "text": "Old Tuck said to you: \"Yes. Always.\"",
-     "t": 1797045829.0
+     "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
+     "t": 1797045938.1
     }
    },
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip landed next to you and said: \"Gilbert! Have you seen the — no, never mind, hello!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     996.38,
-     -0.89
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -771,8 +771,8 @@ export default {
    "a marble with a twist of green"
   ],
   "board": {
-   "text": "I am Gilbert. I have just arrived here.",
-   "ts": 1796779034.239577
+   "text": "I am Gilbert. I find my quiet here.",
+   "ts": 1797046079.5968575
   },
   "shelves": [
    "a domino",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797045843.1,
+  "now": 1797046143.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -824,15 +824,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0874",
-    "ts": "2026-11-19T08:13:16-05:00",
-    "kind": "journal",
-    "wake": 26,
-    "text": "I sat at the workbench and wrote down what I need: to hear Mabel so the silence isn't a wall anymore. The page is online now, waiting for her sound. She might answer before long, or maybe not. Either way, it feels like something has shifted in my chest.",
-    "tag": "",
-    "heat": 0.63
-   },
    {
     "id": "j0929",
     "ts": "2026-11-19T09:41:02-05:00",
@@ -1903,9 +1894,18 @@ export default {
     "text": "I danced until my legs spoke, but they felt low and heavy when the glass doors slid shut again. The sound of Mabel's voice kept me up longer than the crack of a branch could have. My own wings are humming a quiet song now that I finally understand what they mean to say. It is time for sleep before the darkness comes too soon, though I fear the silence might steal it away.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j7265",
+    "ts": "2026-12-11T22:27:49-05:00",
+    "kind": "journal",
+    "wake": 59,
+    "text": "I am Gilbert. I find my quiet here.",
+    "tag": "",
+    "heat": 0.42
    }
   ],
-  "journalCount": 185,
+  "journalCount": 186,
   "memory": {
    "sleeps": 30,
    "next_id": 63,
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5043183429709768,
-    "energy": -0.3837184410659653
+    "mood": 0.4127301148856847,
+    "energy": 0.4460783846820079
    },
    "interests": {
     "signal post": 1.51
