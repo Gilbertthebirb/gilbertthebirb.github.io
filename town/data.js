@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T23:04:03-05:00",
+ "asOf": "2026-12-11T23:09:03-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T23:04:02-05:00",
+   "iso": "2026-12-11T23:09:02-05:00",
    "hour": 23,
-   "minute": 4,
+   "minute": 9,
    "phase": "night",
    "words": "the middle of the night",
-   "sun": -55.4,
+   "sun": -55.9,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "wind",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -12.0,
+    20.0
    ],
-   "heading": -135.0,
-   "place": "creek",
-   "doing": "watch",
-   "target": "water",
+   "heading": 45.0,
+   "place": "moss",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.14,
-    "weariness": 0.83,
-    "company": 0.06,
+    "belly": 0.18,
+    "weariness": 0.84,
+    "company": 0.15,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.07
+    "nerves": 0.1,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": 0.25,
-    "energy": -0.33
+    "mood": 0.06,
+    "energy": -0.38
    },
-   "thought": "I need to see how the water moves before I decide if the night is safe to go on.",
+   "thought": "the mossy bank feels like ground that remembers how to hold things, and I am tired of looking for food in dirt.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     12.18,
+     3.0
     ],
     "said": {
      "text": "Mabel said to you: \"You need that scratchy bit of moss right there, it tickles your feathers! Move just a step and the rain will stop feeling so heavy!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     -9.74,
+     14.41
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     998.49,
+     0.06
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     976.69,
+     29.58
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797048243.7,
+  "now": 1797048543.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.2469001918040241,
-    "energy": -0.3271124303597657
+    "mood": 0.05024698374657337,
+    "energy": -0.3715905730170355
    },
    "interests": {
     "signal post": 1.51
