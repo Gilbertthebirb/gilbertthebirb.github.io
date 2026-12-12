@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T21:29:02-05:00",
+ "asOf": "2026-12-11T21:34:02-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T21:29:02-05:00",
+   "iso": "2026-12-11T21:34:02-05:00",
    "hour": 21,
-   "minute": 29,
+   "minute": 34,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -43.4,
+   "sun": -44.2,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
    "zone": "laptop"
   },
-  "weather": "rain",
+  "weather": "cloud",
   "bird": {
    "pos": [
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": -118.0,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.65,
-    "weariness": 0.48,
+    "belly": 0.69,
+    "weariness": 0.51,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.05,
-    "thirst": 0.07
+    "itch": 0.97,
+    "nerves": 0.0,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": -0.06,
-    "energy": -0.35
+    "mood": -0.08,
+    "energy": -0.43
    },
-   "thought": "I am full of quiet hunger; the rain makes my throat tight.",
+   "thought": "to let it feel heavy until it is mine",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Quiet crunch here. Slow days. Rest now.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797042542.5,
+  "now": 1797042842.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.06078813652927967,
-    "energy": -0.3462242490595601
+    "mood": -0.11234367133237157,
+    "energy": -0.3157689480940261
    },
    "interests": {
     "signal post": 1.51
