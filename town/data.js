@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-11T19:44:01-05:00",
+ "asOf": "2026-12-11T19:49:01-05:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-11T19:44:00-05:00",
+   "iso": "2026-12-11T19:49:00-05:00",
    "hour": 19,
-   "minute": 44,
+   "minute": 49,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -27.7,
+   "sun": -28.4,
    "date": "2026-12-11",
    "shift_s": -21600,
    "offset_min": -300,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    42.0,
-    -2.88
+    112.33,
+    2.01
    ],
-   "heading": 93.9,
+   "heading": -77.4,
    "place": null,
    "doing": "walk_to",
-   "target": "playground",
+   "target": "log",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
-    "weariness": 0.81,
-    "company": 0.96,
-    "itch": 0.95,
-    "nerves": 0.05,
-    "thirst": 0.27
+    "belly": 0.71,
+    "weariness": 0.82,
+    "company": 1.0,
+    "itch": 1.0,
+    "nerves": 0.06,
+    "thirst": 0.3
    },
    "feeling": {
-    "mood": -0.47,
-    "energy": -0.44
+    "mood": -0.41,
+    "energy": -0.41
    },
-   "thought": "",
+   "thought": "I am hungry and need a meal; the log feels like ground I can work on.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.23,
+     -17.0
     ],
     "said": {
      "text": "Mabel said: \"Something's been moved. Not by you? Hm.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! Hello there! Nice to meet you, nice to see you!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 58,
-  "now": 1797036241.5,
+  "now": 1797036541.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3040,8 +3040,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4877773904760203,
-    "energy": -0.44663020950161947
+    "mood": -0.40097502674919705,
+    "energy": -0.4202991032415976
    },
    "interests": {
     "signal post": 1.51
