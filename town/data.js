@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-14T18:51:48+02:00",
+ "asOf": "2026-12-14T18:56:48+02:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-14T18:51:48+02:00",
+   "iso": "2026-12-14T18:56:48+02:00",
    "hour": 18,
-   "minute": 51,
+   "minute": 56,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -19.9,
+   "sun": -20.7,
    "date": "2026-12-14",
    "shift_s": 3600,
    "offset_min": 120,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -1004.14,
+    0.72
    ],
-   "heading": 161.2,
-   "place": "bed",
+   "heading": -152.6,
+   "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.76,
-    "weariness": 0.08,
-    "company": 0.76,
+    "belly": 0.8,
+    "weariness": 0.12,
+    "company": 0.84,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.66
+    "thirst": 0.09
    },
    "feeling": {
-    "mood": 0.08,
-    "energy": -0.34
+    "mood": -0.05,
+    "energy": -0.08
    },
-   "thought": "",
+   "thought": "the hunger needs a place it can hold against the dark",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36,
-     -12
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"You need that scratchy bit of moss right there, it tickles your feathers! Move just a step and the rain will stop feeling so heavy!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14,
-     24
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24,
-     8
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 59,
-  "now": 1797267108.3,
+  "now": 1797267408.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3045,8 +3045,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.07714580463835514,
-    "energy": -0.33610579762021153
+    "mood": -0.04184450258908373,
+    "energy": -0.07872472067072682
    },
    "interests": {
     "signal post": 1.21
@@ -3059,7 +3059,7 @@ export default {
    "lastResult": "",
    "wake": 60,
    "awakeSince": "",
-   "lastDream": "Mabel's voice felt like solid ground while Mabel was gone, and a hollow reed sang the dark until I hit it just to see if the song would come back."
+   "lastDream": "My long beak dug a hole in the dark while my nose drew invisible lines for feet I didn't feel walking. The insect sang with the scent of rain before I even woke up to stand still."
   }
  }
 };
