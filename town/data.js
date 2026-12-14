@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-14T21:21:50+02:00",
+ "asOf": "2026-12-14T21:26:50+02:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-14T21:21:50+02:00",
+   "iso": "2026-12-14T21:26:50+02:00",
    "hour": 21,
-   "minute": 21,
+   "minute": 26,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -42.5,
+   "sun": -43.3,
    "date": "2026-12-14",
    "shift_s": 3600,
    "offset_min": 120,
@@ -18,25 +18,25 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    0.55,
-    -2.43
+    6.0,
+    -20.82
    ],
-   "heading": 167.2,
+   "heading": 40.2,
    "place": null,
    "doing": "walk_to",
-   "target": "drift",
+   "target": "shed",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
-    "weariness": 0.4,
-    "company": 0.94,
-    "itch": 0.94,
+    "belly": 0.43,
+    "weariness": 0.43,
+    "company": 0.14,
+    "itch": 0.91,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.35,
-    "energy": -0.08
+    "mood": 0.46,
+    "energy": 0.58
    },
    "thought": "",
    "said": null,
@@ -613,12 +613,12 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     8.35,
-     7.32
+     5.0,
+     -22.0
     ],
     "said": {
-     "text": "Mabel said to you: \"You need that scratchy bit of moss right there, it tickles your feathers! Move just a step and the rain will stop feeling so heavy!\"",
-     "t": 1797047002.1
+     "text": "Mabel said to you: \"Did you hear that ring? Something must be wrong with the fence again, I think I heard something move.\"",
+     "t": 1797276310.4
     }
    },
    "tuck": {
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 59,
-  "now": 1797276110.1,
+  "now": 1797276410.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3045,8 +3045,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.34663122605822166,
-    "energy": -0.07906477471610918
+    "mood": 0.21804347434333385,
+    "energy": 0.5863623168979715
    },
    "interests": {
     "signal post": 1.21
