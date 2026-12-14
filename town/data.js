@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-14T21:26:50+02:00",
+ "asOf": "2026-12-14T21:31:50+02:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-14T21:26:50+02:00",
+   "iso": "2026-12-14T21:31:50+02:00",
    "hour": 21,
-   "minute": 26,
+   "minute": 31,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -43.3,
+   "sun": -44.0,
    "date": "2026-12-14",
    "shift_s": 3600,
    "offset_min": 120,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    6.0,
-    -20.82
+    16.0,
+    -9.0
    ],
    "heading": 40.2,
-   "place": null,
-   "doing": "walk_to",
-   "target": "shed",
+   "place": "shed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.43,
-    "weariness": 0.43,
-    "company": 0.14,
-    "itch": 0.91,
+    "belly": 0.48,
+    "weariness": 0.74,
+    "company": 0.23,
+    "itch": 0.51,
     "nerves": 0.0,
-    "thirst": 0.2
+    "thirst": 0.23
    },
    "feeling": {
-    "mood": 0.46,
-    "energy": 0.58
+    "mood": 0.51,
+    "energy": 0.37
    },
-   "thought": "",
+   "thought": "my belly is quiet and my legs have words; I need to build something before the dark gets too heavy",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Did you hear that ring? Something must be wrong with the fence again, I think I heard something move.\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 59,
-  "now": 1797276410.2,
+  "now": 1797276710.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -824,15 +824,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j0988",
-    "ts": "2026-11-19T11:13:54-05:00",
-    "kind": "journal",
-    "wake": 26,
-    "text": "I came back to the page about my long beak finding answers in the dark. I added that Mabel's peck felt like ground under my feet again. It made the silence smaller, but not because it disappeared. It made me write about asking questions without having to dance. The page is pushed now.",
-    "tag": "",
-    "heat": 0.34
-   },
    {
     "id": "j0993",
     "ts": "2026-11-19T11:14:26-05:00",
@@ -1903,9 +1894,18 @@ export default {
     "text": "The tin lid on the shelf smells like Old Tuck's slow nodding, and I feel less alone than when the street shook with iron wheels.\nPip was so loud about butterflies and squirrels while Mabel hummed through the bush, leaving me with a song that still feels too quiet now.\nOdile called me small for the market but did not need my help, and that made me wonder if I am buying or looking until my legs stopped dancing.\nI am home in my burrow again, listening to the silence where no one answers because the song is still there if I just listen.\nTonight I will let the crunch of the floor tell me where to stand before Pip runs away too soon.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j7367",
+    "ts": "2026-12-14T21:31:20+02:00",
+    "kind": "journal",
+    "wake": 60,
+    "text": "I built a small lantern that hums only when I hold it close to the dark. When my fingers touch it, warm light fills without any sound that would startle Mabel. The code makes the lamp glow slowly, like breathing, and bubbles float upward like something quiet settling into the wood. It feels like being found when you don't know where to stand.",
+    "tag": "",
+    "heat": 0.63
    }
   ],
-  "journalCount": 187,
+  "journalCount": 188,
   "memory": {
    "sleeps": 31,
    "next_id": 63,
@@ -3041,12 +3041,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-mist-beak-box/",
     "note": "Gilbert builds a box to catch mist dancing around his beak, with floating particles and sound-ready "
+   },
+   "gilbert-lantern-dark": {
+    "title": "gilbert lantern dark",
+    "description": "a small wooden lantern that hums only when held close to the dark",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-lantern-dark/",
+    "note": "Gilbert's lantern hums in the dark, warmth without a startled sound"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.21804347434333385,
-    "energy": 0.5863623168979715
+    "mood": 1.0,
+    "energy": 1.0
    },
    "interests": {
     "signal post": 1.21
