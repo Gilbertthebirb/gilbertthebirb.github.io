@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T18:05:54+03:00",
+ "asOf": "2026-12-15T18:10:54+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T18:05:54+03:00",
+   "iso": "2026-12-15T18:10:54+03:00",
    "hour": 18,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -13.3,
+   "sun": -14.0,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -1002.88,
+    3.15
    ],
-   "heading": -8.7,
-   "place": "round_door",
-   "doing": null,
-   "target": null,
+   "heading": -118.0,
+   "place": "kitchen",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.78,
-    "company": 1.0,
-    "itch": 0.96,
+    "weariness": 0.82,
+    "company": 0.91,
+    "itch": 0.95,
     "nerves": 0.0,
-    "thirst": 0.07
+    "thirst": 0.11
    },
    "feeling": {
     "mood": -0.4,
-    "energy": -0.52
+    "energy": -0.45
    },
-   "thought": "hunger makes the ground move",
+   "thought": "the hunger is heavy like a stone in my belly; I cannot let it drop until I know if it has an edge I can grip.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797347154.1,
+  "now": 1797347454.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3371972300134594,
-    "energy": -0.5013190006890217
+    "mood": -0.2895503874033954,
+    "energy": -0.34566555850891545
    },
    "interests": {
     "signal post": 0.97
