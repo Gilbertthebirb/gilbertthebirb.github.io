@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T14:10:51+03:00",
+ "asOf": "2026-12-15T14:15:51+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T14:10:50+03:00",
+   "iso": "2026-12-15T14:15:50+03:00",
    "hour": 14,
-   "minute": 10,
+   "minute": 15,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 11.8,
+   "sun": 11.5,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -48.8,
    "place": "kitchen",
-   "doing": "sit",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.63,
     "company": 1.0,
-    "itch": 0.97,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.52,
-    "energy": -0.71
+    "mood": -0.48,
+    "energy": -0.67
    },
-   "thought": "the noise is better than the silence",
+   "thought": "I need to let my feet feel the floor without the strap pulling me tight.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -711,8 +711,8 @@ export default {
     "id": "o21-4555",
     "name": "a backpack",
     "pos": [
-     -1003.2564607325037,
-     1.954618738327175
+     -1003.8622713462586,
+     4.063089368252795
     ],
     "state": "placed"
    }
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797333051.4,
+  "now": 1797333351.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.527524928033391,
-    "energy": -0.7141148941126599
+    "mood": -0.36761988244770505,
+    "energy": -0.6004308733224374
    },
    "interests": {
     "signal post": 0.97
