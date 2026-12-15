@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T14:50:51+03:00",
+ "asOf": "2026-12-15T14:55:51+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T14:50:50+03:00",
+   "iso": "2026-12-15T14:55:50+03:00",
    "hour": 14,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 9.1,
+   "sun": 8.8,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": 1.5,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.6,
+    "weariness": 0.64,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.04,
-    "thirst": 0.07
+    "itch": 0.97,
+    "nerves": 0.05,
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.53
+    "mood": -0.64,
+    "energy": -0.38
    },
-   "thought": "My voice sounds like the branch breaking.",
+   "thought": "the rain is too loud for hunger alone, so I wait until Mabel speaks again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797335451.9,
+  "now": 1797335751.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.33236796685314957,
-    "energy": -0.5756625416205613
+    "mood": -0.49054187000214305,
+    "energy": -0.5921806807370832
    },
    "interests": {
     "signal post": 0.97
