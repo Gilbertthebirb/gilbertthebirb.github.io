@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T20:25:55+03:00",
+ "asOf": "2026-12-15T20:30:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T20:25:54+03:00",
+   "iso": "2026-12-15T20:30:54+03:00",
    "hour": 20,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -34.2,
+   "sun": -35.0,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,32 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1003.81,
-    1.36
+    -1002.88,
+    3.15
    ],
    "heading": 27.4,
-   "place": null,
-   "doing": "walk_to",
-   "target": "kitchen",
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.78,
+    "weariness": 0.79,
     "company": 1.0,
-    "itch": 0.98,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.51,
-    "energy": -0.5
+    "mood": -0.61,
+    "energy": -0.55
    },
-   "thought": "the dark feels too heavy here; I need to find a crack where the hunger will fit my beak.",
+   "thought": "hunger feels heavy in my beak until I stop moving, so I rest here while the dark waits.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.46120102599067,
      48.15955114838972
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1002.1607505344979,
+     4.398330379430506
     ],
     "state": "placed"
    }
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797355555.6,
+  "now": 1797355855.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4594580913063246,
-    "energy": -0.45416958573696004
+    "mood": -0.6036085973829635,
+    "energy": -0.5533873707524888
    },
    "interests": {
     "signal post": 0.97
