@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T05:15:45+03:00",
+ "asOf": "2026-12-15T05:20:45+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T05:15:44+03:00",
+   "iso": "2026-12-15T05:20:44+03:00",
    "hour": 5,
-   "minute": 15,
+   "minute": 20,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -31.1,
+   "sun": -30.3,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1004.14,
+    0.72
    ],
-   "heading": -48.8,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": -81.6,
+   "place": "hearth",
+   "doing": "stoke_stove",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.69,
-    "weariness": 0.12,
-    "company": 0.64,
-    "itch": 0.86,
+    "belly": 0.73,
+    "weariness": 0.15,
+    "company": 0.57,
+    "itch": 0.91,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": 0.19,
-    "energy": -0.11
+    "mood": 0.34,
+    "energy": -0.22
    },
-   "thought": "Mabel is waiting with something warm, and my throat needs filling.",
+   "thought": "Mabel's voice needs something warm to hold it, and my hunger is a quiet thing waiting for someone else to make it real.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36,
-     -12
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     23.65,
+     25.38
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -1.51,
-     6.66
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797300945.6,
+  "now": 1797301245.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.06028610120654458,
-    "energy": -0.5922852511107627
+    "mood": 0.29857760269989886,
+    "energy": -0.20869445992355593
    },
    "interests": {
     "signal post": 0.97
@@ -3076,7 +3076,7 @@ export default {
    "lastResult": "",
    "wake": 61,
    "awakeSince": "",
-   "lastDream": "My long beak dug a hole in the dark while my nose drew invisible lines for feet I didn't feel walking. The insect sang with the scent of rain before I even woke up to stand still."
+   "lastDream": "I remember my nose finding invisible trails and my name calling out into a silence that expects no reply. I wake and feel the sudden weight of being alone in this world where Mabel is not yet watching."
   }
  }
 };
