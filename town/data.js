@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T19:50:55+03:00",
+ "asOf": "2026-12-15T19:55:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T19:50:54+03:00",
+   "iso": "2026-12-15T19:55:54+03:00",
    "hour": 19,
-   "minute": 50,
+   "minute": 55,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.9,
+   "sun": -29.7,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "mist",
+  "weather": "drizzle",
   "bird": {
    "pos": [
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": -14.7,
    "place": "kitchen",
-   "doing": "hold_hunger",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.6,
+    "weariness": 0.63,
     "company": 1.0,
-    "itch": 0.97,
+    "itch": 0.94,
     "nerves": 0.0,
-    "thirst": 0.19
+    "thirst": 0.22
    },
    "feeling": {
-    "mood": -0.44,
-    "energy": -0.38
+    "mood": -0.35,
+    "energy": -0.47
    },
-   "thought": "the dark makes the hunger too loud",
+   "thought": "I have nowhere new to go yet, so I will wait for Mabel's voice to tell me what the ground wants.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -22.0,
-     5.93
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797353455.3,
+  "now": 1797353755.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4082275501055662,
-    "energy": -0.3637751089081105
+    "mood": -0.491202912503479,
+    "energy": -0.4145414807892767
    },
    "interests": {
     "signal post": 0.97
