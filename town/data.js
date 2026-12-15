@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T09:25:48+03:00",
+ "asOf": "2026-12-15T09:30:48+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T09:25:48+03:00",
+   "iso": "2026-12-15T09:30:48+03:00",
    "hour": 9,
-   "minute": 25,
+   "minute": 30,
    "phase": "dawn",
    "words": "first light",
-   "sun": 3.3,
+   "sun": 3.8,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -997.66,
+    -1.26
    ],
-   "heading": -152.6,
-   "place": "hearth",
+   "heading": 127.9,
+   "place": "chair",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.36,
+    "weariness": 0.34,
     "company": 1.0,
-    "itch": 0.94,
+    "itch": 0.89,
     "nerves": 0.05,
-    "thirst": 0.28
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.38,
-    "energy": -0.1
+    "mood": -0.39,
+    "energy": -0.18
    },
-   "thought": "let hunger leave my beak and feel the weight less",
+   "thought": "my legs know they need to move before I can make sense of this hunger and the quiet chair",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     6.84,
+     -5.93
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.71,
+     22.73
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797315948.2,
+  "now": 1797316248.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.34521706778573064,
-    "energy": -0.05574817302938001
+    "mood": -0.2771401134107506,
+    "energy": -0.15586277040104315
    },
    "interests": {
     "signal post": 0.97
