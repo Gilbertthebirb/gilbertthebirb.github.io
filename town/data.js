@@ -1,47 +1,49 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T06:40:46+03:00",
+ "asOf": "2026-12-15T06:45:46+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T06:40:46+03:00",
+   "iso": "2026-12-15T06:45:46+03:00",
    "hour": 6,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -18.2,
+   "sun": -17.5,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1003.06,
+    -3.6
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "heading": -133.6,
+   "place": "shelves",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.18,
-    "company": 1.0,
-    "itch": 0.93,
-    "nerves": 0.0,
-    "thirst": 0.05
+    "company": 0.86,
+    "itch": 1.0,
+    "nerves": 0.05,
+    "thirst": 0.08
    },
    "feeling": {
-    "mood": -0.36,
-    "energy": -0.05
+    "mood": -0.33,
+    "energy": 0.03
    },
-   "thought": "my hunger is sharp and the dark makes it worse, I need something burning before I go back to sleep",
+   "thought": "I need something heavy to hold my hunger until it has an edge.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a backpack"
+   ],
    "area": "home"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1007.82,
+     8.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -22.46120102599067,
      48.15955114838972
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     -1002.6072446110529,
-     4.072865479712162
     ],
     "state": "placed"
    }
@@ -815,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797306046.5,
+  "now": 1797306346.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.44739499344397893,
-    "energy": 0.11683872469945203
+    "mood": -0.3299403176876749,
+    "energy": 0.03184163819333646
    },
    "interests": {
     "signal post": 0.97
