@@ -1,49 +1,47 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T12:05:49+03:00",
+ "asOf": "2026-12-15T12:10:49+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T12:05:48+03:00",
+   "iso": "2026-12-15T12:10:48+03:00",
    "hour": 12,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 13.9,
+   "sun": 14.0,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -1003.06,
-    -3.6
+    -999.28,
+    0.0
    ],
-   "heading": -133.6,
-   "place": "shelves",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.54,
+    "weariness": 0.57,
     "company": 1.0,
-    "itch": 0.94,
-    "nerves": 0.1,
-    "thirst": 0.24
+    "itch": 0.93,
+    "nerves": 0.05,
+    "thirst": 0.27
    },
    "feeling": {
-    "mood": -0.39,
-    "energy": -0.47
+    "mood": -0.46,
+    "energy": -0.51
    },
-   "thought": "The silence is too heavy; I need her sound again before the hunger gets stronger.",
+   "thought": "hunger feels like a stone in my beak; if I move it will break. let the rain wash me down first.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -787,7 +785,8 @@ export default {
    "a map of where you have not been",
    "a scrap of sailcloth",
    "a cork",
-   "a marble with a twist of green"
+   "a marble with a twist of green",
+   "a backpack"
   ],
   "chest": [],
   "kitchen": {
@@ -808,7 +807,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797325549.8,
+  "now": 1797325849.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3061,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.48314769926929696,
-    "energy": -0.5823907244607541
+    "mood": -0.522765279756561,
+    "energy": -0.45556333256738346
    },
    "interests": {
     "signal post": 0.97
