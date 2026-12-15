@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T19:40:55+03:00",
+ "asOf": "2026-12-15T19:45:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T19:40:54+03:00",
+   "iso": "2026-12-15T19:45:54+03:00",
    "hour": 19,
-   "minute": 40,
+   "minute": 45,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -27.4,
+   "sun": -28.1,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -152.6,
-   "place": "hearth",
+   "heading": 98.4,
+   "place": "table",
    "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.59,
+    "weariness": 0.62,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.42,
-    "energy": -0.49
+    "mood": -0.38,
+    "energy": -0.35
    },
-   "thought": "The dark feels too heavy; I will wait for Mabel's voice before I move again.",
+   "thought": "hold the hunger until it has an edge",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     8.83,
+     11.53
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1010.69,
-     -5.29
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797352855.1,
+  "now": 1797353155.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3135893273480246,
-    "energy": -0.2486242397815743
+    "mood": -0.4078778573573263,
+    "energy": -0.5445485389728579
    },
    "interests": {
     "signal post": 0.97
