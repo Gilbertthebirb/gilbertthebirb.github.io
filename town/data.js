@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T18:10:54+03:00",
+ "asOf": "2026-12-15T18:15:54+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T18:10:54+03:00",
+   "iso": "2026-12-15T18:15:54+03:00",
    "hour": 18,
-   "minute": 10,
+   "minute": 15,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -14.0,
+   "sun": -14.7,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1004.14,
+    0.72
    ],
-   "heading": -118.0,
-   "place": "kitchen",
-   "doing": "hold_hunger",
-   "target": "",
+   "heading": -152.6,
+   "place": "hearth",
+   "doing": "pick_up",
+   "target": "o21-4555",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.82,
-    "company": 0.91,
-    "itch": 0.95,
+    "company": 1.0,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.11
+    "thirst": 0.14
    },
    "feeling": {
-    "mood": -0.4,
-    "energy": -0.45
+    "mood": -0.42,
+    "energy": -0.51
    },
-   "thought": "the hunger is heavy like a stone in my belly; I cannot let it drop until I know if it has an edge I can grip.",
+   "thought": "my chest feels heavy and empty; I will carry this weight while I walk.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     976.63,
+     21.69
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797347454.1,
+  "now": 1797347754.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.2895503874033954,
-    "energy": -0.34566555850891545
+    "mood": -0.521725127989677,
+    "energy": -0.6365015497330033
    },
    "interests": {
     "signal post": 0.97
