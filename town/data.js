@@ -1,49 +1,47 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T11:50:49+03:00",
+ "asOf": "2026-12-15T11:55:49+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T11:50:48+03:00",
+   "iso": "2026-12-15T11:55:48+03:00",
    "hour": 11,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "morning",
-   "sun": 13.5,
+   "sun": 13.7,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "wind",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": -48.8,
-   "place": "kitchen",
+   "heading": 131.2,
+   "place": "table",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.65,
+    "weariness": 0.53,
     "company": 1.0,
-    "itch": 0.94,
-    "nerves": 0.0,
-    "thirst": 0.14
+    "itch": 1.0,
+    "nerves": 0.1,
+    "thirst": 0.17
    },
    "feeling": {
-    "mood": -0.35,
-    "energy": -0.48
+    "mood": -0.56,
+    "energy": -0.47
    },
-   "thought": "the water throws it at the bank; I need to catch Mabel's voice before the silence takes me again.",
+   "thought": "The wind makes me shake, but I need to hold my hunger like a stone before I run.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -22.46120102599067,
      48.15955114838972
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -999.1581041186936,
+     0.7101830291324713
     ],
     "state": "placed"
    }
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797324649.7,
+  "now": 1797324949.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3473896228989529,
-    "energy": -0.48022034019863963
+    "mood": -0.5596514720794841,
+    "energy": -0.4681770470364677
    },
    "interests": {
     "signal post": 0.97
