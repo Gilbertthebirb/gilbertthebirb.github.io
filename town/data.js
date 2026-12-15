@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T07:20:46+03:00",
+ "asOf": "2026-12-15T07:25:46+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T07:20:46+03:00",
+   "iso": "2026-12-15T07:25:46+03:00",
    "hour": 7,
-   "minute": 20,
+   "minute": 25,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -12.4,
+   "sun": -11.7,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -152.6,
    "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.22,
-    "company": 1.0,
+    "weariness": 0.25,
+    "company": 0.9,
     "itch": 1.0,
-    "nerves": 0.35,
-    "thirst": 0.01
+    "nerves": 0.33,
+    "thirst": 0.04
    },
    "feeling": {
-    "mood": -0.38,
-    "energy": 0.13
+    "mood": -0.37,
+    "energy": -0.08
    },
-   "thought": "the fire is the only sound that doesn't leave me empty",
+   "thought": "the fire will speak before me",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797308446.8,
+  "now": 1797308746.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4311551135795251,
-    "energy": 0.1325978981842525
+    "mood": -0.21820230302929627,
+    "energy": -0.10893155765049017
    },
    "interests": {
     "signal post": 0.97
