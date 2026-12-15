@@ -1,47 +1,49 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T16:30:53+03:00",
+ "asOf": "2026-12-15T16:35:53+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T16:30:52+03:00",
+   "iso": "2026-12-15T16:35:52+03:00",
    "hour": 16,
-   "minute": 30,
+   "minute": 35,
    "phase": "dusk",
    "words": "dusk",
-   "sun": -0.8,
+   "sun": -1.3,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -1002.65,
-    2.28
+    -1002.88,
+    3.15
    ],
-   "heading": 165.3,
-   "place": null,
-   "doing": "walk_to",
-   "target": "chest",
+   "heading": -14.7,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.76,
-    "company": 1.0,
+    "weariness": 0.79,
+    "company": 0.86,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": -0.6,
-    "energy": -0.47
+    "mood": -0.43,
+    "energy": -0.61
    },
-   "thought": "my hunger has an edge I can grip; something to hold until it tells me how to be",
+   "thought": "I am so low and heavy; I need the sound to tell me where I stand.",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a backpack"
+   ],
    "area": "home"
   },
   "places": {
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -22.46120102599067,
      48.15955114838972
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     -1002.9034249713875,
-     4.4638227627813345
     ],
     "state": "placed"
    }
@@ -815,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797341453.1,
+  "now": 1797341753.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.43825407388922066,
-    "energy": -0.47177960693495363
+    "mood": -0.41273383804880615,
+    "energy": -0.6180938043265538
    },
    "interests": {
     "signal post": 0.97
