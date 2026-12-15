@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T07:35:47+03:00",
+ "asOf": "2026-12-15T07:40:47+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T07:35:46+03:00",
+   "iso": "2026-12-15T07:40:46+03:00",
    "hour": 7,
-   "minute": 35,
+   "minute": 40,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -10.3,
+   "sun": -9.6,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "storm",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -997.66,
+    -1.26
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "stoke_stove",
+   "heading": 127.9,
+   "place": "chair",
+   "doing": "hide",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.23,
+    "weariness": 0.26,
     "company": 1.0,
-    "itch": 1.0,
-    "nerves": 0.35,
-    "thirst": 0.11
+    "itch": 0.98,
+    "nerves": 0.3,
+    "thirst": 0.14
    },
    "feeling": {
-    "mood": -0.43,
-    "energy": 0.0
+    "mood": -0.44,
+    "energy": -0.08
    },
-   "thought": "the fire makes the dark feel less heavy than the silence",
+   "thought": "the thunder is too loud and I feel alone, so I will make no noise until Mabel speaks again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     13.72,
+     -1.85
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1005.62,
-     21.23
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797309347.0,
+  "now": 1797309647.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.45191229480096123,
-    "energy": 0.008834581928867435
+    "mood": -0.45954685573451,
+    "energy": 0.169901575623726
    },
    "interests": {
     "signal post": 0.97
