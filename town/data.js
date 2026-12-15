@@ -1,28 +1,28 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T20:45:55+03:00",
+ "asOf": "2026-12-15T20:50:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T20:45:54+03:00",
+   "iso": "2026-12-15T20:50:54+03:00",
    "hour": 20,
-   "minute": 45,
+   "minute": 50,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -37.3,
+   "sun": -38.0,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "wind",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
+   "heading": 27.4,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
@@ -30,15 +30,15 @@ export default {
     "belly": 1.0,
     "weariness": 0.8,
     "company": 1.0,
-    "itch": 0.96,
-    "nerves": 0.0,
-    "thirst": 0.26
+    "itch": 1.0,
+    "nerves": 0.05,
+    "thirst": 0.3
    },
    "feeling": {
-    "mood": -0.5,
-    "energy": -0.47
+    "mood": -0.63,
+    "energy": -0.35
    },
-   "thought": "my feet are cold and my belly is empty; fire is the ground I know. let me dance here again.",
+   "thought": "The dark feels too heavy in my beak; I need to know where the song goes before the hunger eats me.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     20.73,
-     24.96
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797356755.9,
+  "now": 1797357055.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.50098964837693,
-    "energy": -0.4666018655648626
+    "mood": -0.6305076082687708,
+    "energy": -0.32744283762836246
    },
    "interests": {
     "signal post": 0.97
