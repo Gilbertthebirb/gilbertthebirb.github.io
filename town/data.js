@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T09:40:48+03:00",
+ "asOf": "2026-12-15T09:45:48+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T09:40:48+03:00",
+   "iso": "2026-12-15T09:45:48+03:00",
    "hour": 9,
-   "minute": 40,
+   "minute": 45,
    "phase": "dawn",
    "words": "first light",
-   "sun": 4.8,
+   "sun": 5.3,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1000.99,
+    -4.05
    ],
-   "heading": 131.2,
-   "place": "table",
-   "doing": null,
-   "target": null,
+   "heading": -57.5,
+   "place": "chest",
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.35,
     "company": 1.0,
-    "itch": 0.89,
-    "nerves": 0.05,
-    "thirst": 0.09
+    "itch": 1.0,
+    "nerves": 0.11,
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": -0.48,
-    "energy": -0.21
+    "mood": -0.6,
+    "energy": 0.01
    },
-   "thought": "my hunger needs movement first",
+   "thought": "the hunger needs ground",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.75,
+     -0.32
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797316848.3,
+  "now": 1797317148.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3069,8 +3069,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.327576457245666,
-    "energy": 0.019801207857505304
+    "mood": -0.5339875515772835,
+    "energy": -0.21782828364896226
    },
    "interests": {
     "signal post": 0.97
