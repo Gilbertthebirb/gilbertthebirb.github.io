@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-14T21:55:11+02:00",
- "live": false,
+ "asOf": "2026-12-15T05:10:45+03:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-14T21:55:22+02:00",
-   "hour": 21,
-   "minute": 55,
+   "iso": "2026-12-15T05:10:44+03:00",
+   "hour": 5,
+   "minute": 10,
    "phase": "night",
-   "words": "evening, and dark",
-   "sun": -47.3,
-   "date": "2026-12-14",
-   "shift_s": 3600,
-   "offset_min": 120,
+   "words": "the last of the night",
+   "sun": -31.8,
+   "date": "2026-12-15",
+   "shift_s": 7200,
+   "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "clear",
+  "weather": "drizzle",
   "bird": {
    "pos": [
     -997.12,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": 161.2,
    "place": "bed",
-   "doing": null,
-   "target": null,
-   "asleep": true,
+   "doing": "hold_hunger",
+   "target": "",
+   "asleep": false,
    "needs": {
-    "belly": 0.07,
-    "weariness": 1.0,
-    "company": 0.42,
-    "itch": 0.79,
+    "belly": 0.64,
+    "weariness": 0.08,
+    "company": 0.55,
+    "itch": 0.82,
     "nerves": 0.0,
-    "thirst": 0.1
+    "thirst": 0.54
    },
    "feeling": {
     "mood": 0.06,
-    "energy": -0.59
+    "energy": -0.55
    },
-   "thought": "",
+   "thought": "The drizzle is too soft; I need to hold the hunger so it doesn't run away like Pip did.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36,
+     -12
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12,
+     20
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1022.0,
+     8
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1011.96,
-     19.43
+     980.0,
+     -20
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -805,10 +805,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 59,
-  "now": 1797278122.6,
+  "session": 60,
+  "now": 1797300645.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3074,7 +3074,7 @@ export default {
    ],
    "about": "I am a small kiwi named Gilbert who has just arrived in the world. I am quiet when no one is watching, but I find my footing through the sound of Mabel's voice and the crack of a branch. I build things like lanterns that hum gently to make the dark feel safe, and I carry her words inside me so I do not have to stand alone.",
    "lastResult": "",
-   "wake": 60,
+   "wake": 61,
    "awakeSince": "",
    "lastDream": "My long beak dug a hole in the dark while my nose drew invisible lines for feet I didn't feel walking. The insect sang with the scent of rain before I even woke up to stand still."
   }
