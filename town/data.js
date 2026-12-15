@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T17:25:53+03:00",
+ "asOf": "2026-12-15T17:30:53+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T17:25:52+03:00",
+   "iso": "2026-12-15T17:30:52+03:00",
    "hour": 17,
-   "minute": 25,
+   "minute": 30,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -7.7,
+   "sun": -8.4,
    "date": "2026-12-15",
    "shift_s": 7200,
    "offset_min": 180,
@@ -21,24 +21,24 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -48.8,
+   "heading": 27.4,
    "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.72,
+    "weariness": 0.75,
     "company": 1.0,
     "itch": 0.96,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.42,
-    "energy": -0.53
+    "mood": -0.34,
+    "energy": -0.46
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the heat is fading and my beak needs work before I can hold it again",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1003.66,
-     18.21
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 60,
-  "now": 1797344753.6,
+  "now": 1797345053.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3062,8 +3062,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.38804820737021783,
-    "energy": -0.3898229540701228
+    "mood": -0.5231240853201549,
+    "energy": -0.6720821179490116
    },
    "interests": {
     "signal post": 0.97
