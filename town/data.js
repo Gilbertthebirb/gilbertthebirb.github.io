@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T11:50:36+03:00",
+ "asOf": "2026-12-16T11:55:36+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T11:50:36+03:00",
+   "iso": "2026-12-16T11:55:36+03:00",
    "hour": 11,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "morning",
-   "sun": 13.5,
+   "sun": 13.6,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,31 +18,31 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    16.0,
-    -9.0
+    -997.12,
+    -3.78
    ],
-   "heading": 119.4,
-   "place": "shed",
-   "doing": "tinker",
-   "target": "",
+   "heading": 161.2,
+   "place": "bed",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.18,
-    "weariness": 0.84,
-    "company": 0.32,
-    "itch": 1.0,
-    "nerves": 0.2,
-    "thirst": 0.3
+    "belly": 0.22,
+    "weariness": 0.6,
+    "company": 0.41,
+    "itch": 0.63,
+    "nerves": 0.02,
+    "thirst": 0.33
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.53
+    "mood": 0.73,
+    "energy": -0.13
    },
-   "thought": "My feet feel too heavy. The workbench is where I can poke at a bent teaspoon until it feels right again.",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     979.88,
+     20.4
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -806,9 +806,9 @@ export default {
   "letters_waiting": 0,
   "quiet": false,
   "sleep_call": false,
-  "bench": true,
+  "bench": false,
   "session": 61,
-  "now": 1797411036.5,
+  "now": 1797411336.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -817,15 +817,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j1031",
-    "ts": "2026-11-19T12:04:36-05:00",
-    "kind": "journal",
-    "wake": 27,
-    "text": "I sat at the workbench and put a new page online. The mist felt soft on my long beak when I walked alone, and I wanted to write that down for myself so I wouldn't forget how it feels to be just me in the light without trying to match anything else.",
-    "tag": "",
-    "heat": 0.63
-   },
    {
     "id": "j1045",
     "ts": "2026-11-19T12:30:08-05:00",
@@ -1896,9 +1887,18 @@ export default {
     "text": "The map showed I had stood everywhere yet felt nothing new under my feet. Earth whispered through the roof where something walked, but the silence after the song was too heavy for my small chest. I danced until my legs told me to stop, leaving only the quiet of the burrow and the feeling that no place here is truly mine yet.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j7879",
+    "ts": "2026-12-16T11:51:30+03:00",
+    "kind": "journal",
+    "wake": 62,
+    "text": "The rain fell hard enough to make me stop moving. I sat at the workbench and built a pouch that holds the feeling of the ground when it presses against me. The rain in the code felt like Mabel's voice, but heavier, slower, like the kind of silence that doesn't feel empty—it feels full of something waiting. When I press the button to fill it, little particles fall and the pouch hums. It's not about fixing anything, just feeling it.",
+    "tag": "",
+    "heat": 0.38
    }
   ],
-  "journalCount": 190,
+  "journalCount": 191,
   "memory": {
    "sleeps": 33,
    "next_id": 65,
@@ -3060,12 +3060,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-mabel-voice-box/",
     "note": "Gilbert builds a box that catches Mabel's voice in the dark, with buttons to play sounds when nothin"
+   },
+   "gilbert-rain-pouch": {
+    "title": "gilbert rain pouch",
+    "description": "a pouch that holds the feeling of the ground when rain falls hard enough to stop me",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-rain-pouch/",
+    "note": "Gilbert's rain pouch holds the feeling of the ground when it stops me moving"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.1744499793135107,
-    "energy": -0.7498366832863773
+    "mood": 0.33227019015320136,
+    "energy": -0.6470488545436696
    },
    "interests": {
     "signal post": 0.78
