@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T11:05:35+03:00",
+ "asOf": "2026-12-16T11:10:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T11:05:34+03:00",
+   "iso": "2026-12-16T11:10:34+03:00",
    "hour": 11,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "morning",
-   "sun": 11.5,
+   "sun": 11.8,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -27,18 +27,18 @@ export default {
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.4,
-    "weariness": 0.73,
+    "belly": 0.14,
+    "weariness": 0.77,
     "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.38,
-    "thirst": 0.0
+    "nerves": 0.23,
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": -0.15,
-    "energy": -0.57
+    "mood": -0.07,
+    "energy": -0.46
    },
-   "thought": "the rain makes me feel heavy, but the water here feels like it knows where I stand",
+   "thought": "the rain is heavy and I am tired; hiding feels safer than wandering where no one answers.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797408335.9,
+  "now": 1797408636.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3064,8 +3064,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.14750514740905446,
-    "energy": -0.5570342148918755
+    "mood": 0.019033714113754985,
+    "energy": -0.38090590062604035
    },
    "interests": {
     "signal post": 0.78
