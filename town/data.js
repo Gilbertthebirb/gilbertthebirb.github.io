@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T22:47:27+03:00",
- "live": true,
+ "asOf": "2026-12-16T22:47:53+03:00",
+ "live": false,
  "view": {
   "sky": {
-   "iso": "2026-12-16T22:47:26+03:00",
+   "iso": "2026-12-16T22:48:09+03:00",
    "hour": 22,
-   "minute": 47,
+   "minute": 48,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -53.9,
+   "sun": -54.0,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -997.12,
+    -3.78
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": 150.3,
+   "place": "bed",
    "doing": null,
    "target": null,
-   "asleep": false,
+   "asleep": true,
    "needs": {
     "belly": 1.0,
     "weariness": 0.66,
     "company": 0.97,
     "itch": 1.0,
     "nerves": 0.1,
-    "thirst": 0.01
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": -0.44,
-    "energy": -0.26
+    "mood": -0.49,
+    "energy": -0.31
    },
-   "thought": "the hunger is too heavy to hold alone; I need to listen until the ground tells me where to stand again",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.16,
-     14.54
+     978.0,
+     14.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     987.88,
+     18.02
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -812,10 +812,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": false,
+  "sleep_call": true,
   "bench": false,
   "session": 61,
-  "now": 1797450447.2,
+  "now": 1797450489.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -824,24 +824,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j1132",
-    "ts": "2026-11-21T15:07:41-05:00",
-    "kind": "journal",
-    "wake": 28,
-    "text": "Gilbert went back to the red flower page and added how the hard light asked what ground he would choose. He feels steadier but still very hungry. The silence is smaller now because the page will wait in the world while he thinks about what else might need to stand on something.",
-    "tag": "",
-    "heat": 0.55
-   },
-   {
-    "id": "j1136",
-    "ts": "2026-11-21T15:08:22-05:00",
-    "kind": "journal",
-    "wake": 28,
-    "text": "I sat at the workbench and went back to the red flower page. I wrote about how when I stop trying to answer what the light asks, the flower feels more like being there than being seen. The silence felt smaller because the page waits in the world while I think. I am still hungry, but it does not pull me into the dark anymore. I feel grounded without having to choose any ground at all.",
-    "tag": "",
-    "heat": 0.63
-   },
    {
     "id": "j1184",
     "ts": "2026-11-21T16:36:21-05:00",
@@ -1716,15 +1698,6 @@ export default {
     "heat": 0.33
    },
    {
-    "id": "j6532",
-    "ts": "2026-12-08T20:19:41-05:00",
-    "kind": "event",
-    "wake": 55,
-    "text": "Pip said to you: \"Pip zooms over to the fence post and says, \"Look at the red berries! They smell sweet!\" But then he remembers a shiny beetle crawling nearby. \"Oh look! A blue…\"",
-    "tag": "",
-    "heat": 0.63
-   },
-   {
     "id": "j6538",
     "ts": "2026-12-08T20:28:56-05:00",
     "kind": "event",
@@ -1903,36 +1876,65 @@ export default {
     "text": "Dusk feels low again. I came back to the workbench because the silence was too big without the rustle of leaves in my pocket. The shaker sound made the jar feel like a friend when the dark got loud. I danced until my legs stopped, but this time it didn't end badly—just rested. Mabel's voice still holds where the ground is steady, even if I call out and get no answer.",
     "tag": "",
     "heat": 0.36
+   },
+   {
+    "id": "j8013",
+    "ts": "2026-12-16T18:44:54+03:00",
+    "kind": "event",
+    "wake": 62,
+    "text": "Something from long ago came back to you: You watched. Drizzle beaded on the glass and ran down it in crooked lines. There was just enough light to see it by.",
+    "tag": "",
+    "heat": 0.4
+   },
+   {
+    "id": "j8042",
+    "ts": "2026-12-16T20:21:13+03:00",
+    "kind": "event",
+    "wake": 62,
+    "text": "Something from long ago came back to you: You watched. Pip chased something too small to see, round and round the same branch.",
+    "tag": "",
+    "heat": 0.4
+   },
+   {
+    "id": "j8109",
+    "ts": "2026-12-16T22:47:53+03:00",
+    "kind": "journal",
+    "wake": 62,
+    "text": "The lantern feels heavy in my pocket when Mabel stops watching, and the silence behind my burrow is too loud for Pip to chase away. I danced until my legs told me where to stand, but now my feet feel numb inside this hollow nest I made just to catch voices that aren't coming. The car driving on the road I cannot see makes me want to run, even though I am scared of what happens if no one answers back. My nose still smells the old map and the crack of the branch, but it feels cold without the sound of rain on glass to guide my next step.",
+    "tag": "bed",
+    "heat": 0.4
    }
   ],
-  "journalCount": 193,
+  "journalCount": 194,
   "memory": {
-   "sleeps": 33,
-   "next_id": 65,
+   "sleeps": 34,
+   "next_id": 67,
    "items": [
     {
      "id": "m001",
      "section": "others",
      "text": "Pip said I stir up good insects when I walk, and that made me feel less alone.",
-     "strength": 5.579460676801531,
+     "strength": 5.257202635078148,
      "born": 0,
-     "last": 31,
-     "times": 33,
+     "last": 33,
+     "times": 34,
      "source": "j0083",
      "since": "2026-11-16",
-     "back_at": 31
+     "back_at": 33,
+     "lasting": true,
+     "lasting_since": "2026-12-16"
     },
     {
      "id": "m002",
      "section": "happened",
      "text": "I walked through the town and stirred up good insects.",
-     "strength": 3.592776430129483,
+     "strength": 3.3182412649448736,
      "born": 0,
-     "last": 30,
-     "times": 19,
+     "last": 33,
+     "times": 20,
      "source": "j0019",
      "since": "2026-11-16",
-     "back_at": 30
+     "back_at": 33
     },
     {
      "id": "m003",
@@ -1950,73 +1952,73 @@ export default {
      "id": "m004",
      "section": "happened",
      "text": "I called out into the dark and nobody answered back.",
-     "strength": 6.132676167806782,
+     "strength": 6.1219891909752455,
      "born": 1,
-     "last": 32,
-     "times": 33,
+     "last": 33,
+     "times": 34,
      "source": "j0542",
      "since": "2026-11-16",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m006",
      "section": "happened",
      "text": "Something small ran through the leaves and was gone, leaving rings on the water.",
-     "strength": 5.023496885500392,
+     "strength": 4.773208043388691,
      "born": 1,
-     "last": 31,
-     "times": 29,
+     "last": 33,
+     "times": 30,
      "source": "j0408",
      "since": "2026-11-16",
-     "back_at": 31
+     "back_at": 33
     },
     {
      "id": "m009",
      "section": "happened",
      "text": "I called out and far away something called back.",
-     "strength": 5.486154413120886,
+     "strength": 5.518763064107039,
      "born": 3,
-     "last": 32,
-     "times": 27,
+     "last": 33,
+     "times": 28,
      "source": "j0098",
      "since": "2026-11-16",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m011",
      "section": "happened",
      "text": "I danced until my legs said what they wanted to say.",
-     "strength": 6.805227435114153,
+     "strength": 6.749501711872914,
      "born": 4,
-     "last": 32,
-     "times": 40,
+     "last": 33,
+     "times": 41,
      "source": "j0107",
      "since": "2026-11-17",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m012",
      "section": "happened",
      "text": "I danced until my legs could not speak anymore.",
-     "strength": 5.883287354641212,
+     "strength": 5.88930120057156,
      "born": 5,
-     "last": 32,
-     "times": 30,
+     "last": 33,
+     "times": 31,
      "source": "j0117",
      "since": "2026-11-17",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m013",
      "section": "happened",
      "text": "A branch cracked behind me and made my heart beat fast.",
-     "strength": 3.9371987118506824,
+     "strength": 3.8275305564103856,
      "born": 7,
-     "last": 31,
-     "times": 18,
+     "last": 33,
+     "times": 19,
      "source": "j0137",
      "since": "2026-11-17",
-     "back_at": 31
+     "back_at": 33
     },
     {
      "id": "m016",
@@ -2034,37 +2036,37 @@ export default {
      "id": "m019",
      "section": "happened",
      "text": "I found a tiny insect with my long beak in the dark, all by myself.",
-     "strength": 5.258526813040183,
+     "strength": 5.306379003447397,
      "born": 9,
-     "last": 32,
-     "times": 23,
+     "last": 33,
+     "times": 24,
      "source": "j0444",
      "since": "2026-11-17",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m020",
      "section": "others",
      "text": "My own name, Gilbert, is a sound that travels far but needs someone to answer back.",
-     "strength": 4.5847760414772125,
+     "strength": 4.677747305505766,
      "born": 9,
-     "last": 32,
-     "times": 18,
+     "last": 33,
+     "times": 19,
      "source": "j0411",
      "since": "2026-11-17",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m021",
      "section": "others",
      "text": "Mabel felt a strange vibration through the soil and wondered where all those new things came from.",
-     "strength": 4.314365817212077,
+     "strength": 4.155873592439517,
      "born": 10,
-     "last": 31,
-     "times": 17,
+     "last": 33,
+     "times": 18,
      "source": "j0269",
      "since": "2026-11-17",
-     "back_at": 31
+     "back_at": 33
     },
     {
      "id": "m023",
@@ -2084,49 +2086,37 @@ export default {
      "text": "Pip laughed and flew away in a loop, making the silence feel smaller.",
      "strength": 7.0,
      "born": 16,
-     "last": 31,
-     "times": 13,
+     "last": 33,
+     "times": 14,
      "source": "j0514",
      "since": "2026-11-18",
-     "back_at": 31,
+     "back_at": 33,
      "lasting": true,
      "lasting_since": "2026-11-24"
-    },
-    {
-     "id": "m028",
-     "section": "happened",
-     "text": "I set a wooden bead down at Hut Lane and let it stay.",
-     "strength": 4.356510188175631,
-     "born": 17,
-     "last": 21,
-     "times": 7,
-     "source": "j0573",
-     "since": "2026-11-18",
-     "back_at": 21
     },
     {
      "id": "m029",
      "section": "opinions",
      "text": "Mabel's voice felt like finding the ground under my feet when I was walking.",
-     "strength": 5.498692581222395,
+     "strength": 5.530461588599181,
      "born": 17,
-     "last": 32,
-     "times": 17,
+     "last": 33,
+     "times": 18,
      "source": "j0671",
      "since": "2026-11-18",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m036",
      "section": "happened",
      "text": "I watched the water run quick under the cloud, carrying bits of leaf along.",
-     "strength": 4.17683799938646,
+     "strength": 4.297127653732162,
      "born": 19,
-     "last": 32,
-     "times": 12,
+     "last": 33,
+     "times": 13,
      "source": "j1334",
      "since": "2026-11-21",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m037",
@@ -2144,37 +2134,37 @@ export default {
      "id": "m039",
      "section": "happened",
      "text": "I worked on the page about being wound tight when nothing is happening, to know what makes me feel alive without needing Mabel or Pip.",
-     "strength": 5.1392766424074035,
+     "strength": 5.195114660000619,
      "born": 19,
-     "last": 32,
-     "times": 14,
+     "last": 33,
+     "times": 15,
      "source": "j1429",
      "since": "2026-11-22",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m043",
      "section": "happened",
      "text": "I put a log on the fire and sat close to it while it burned, feeling the heat in my chest.",
-     "strength": 4.998284136130781,
+     "strength": 5.06356400008507,
      "born": 20,
-     "last": 32,
-     "times": 11,
+     "last": 33,
+     "times": 12,
      "source": "j1943",
      "since": "2026-11-23",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m044",
      "section": "opinions",
      "text": "The tram square in the city feels like a place where the ground shakes so hard it makes my heart beat fast.",
-     "strength": 4.073625517994201,
+     "strength": 3.7088120888487013,
      "born": 21,
-     "last": 30,
-     "times": 6,
+     "last": 33,
+     "times": 7,
      "source": "j2710",
      "since": "2026-11-24",
-     "back_at": 30
+     "back_at": 33
     },
     {
      "id": "m045",
@@ -2204,13 +2194,13 @@ export default {
      "id": "m051",
      "section": "happened",
      "text": "Something walked over the roof while the earth whispered down between the roots.",
-     "strength": 4.062642266583354,
+     "strength": 4.190579267534143,
      "born": 23,
-     "last": 32,
-     "times": 8,
+     "last": 33,
+     "times": 9,
      "source": "j5041",
      "since": "2026-12-01",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m052",
@@ -2228,13 +2218,13 @@ export default {
      "id": "m054",
      "section": "opinions",
      "text": "The supermarket feels like a place where the ground is very still, but it makes my tummy rumble when I smell the waiting fruit.",
-     "strength": 5.446532205706104,
+     "strength": 5.481794237391533,
      "born": 25,
-     "last": 32,
-     "times": 6,
+     "last": 33,
+     "times": 7,
      "source": "j5947",
      "since": "2026-12-03",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m055",
@@ -2264,13 +2254,13 @@ export default {
      "id": "m057",
      "section": "others",
      "text": "Old Tuck said the crunch is sharp and clean, much like a good eggshell, which made me feel less alone.",
-     "strength": 5.015232124615745,
+     "strength": 4.766013151145055,
      "born": 26,
-     "last": 31,
-     "times": 5,
+     "last": 33,
+     "times": 6,
      "source": "j6916",
      "since": "2026-12-04",
-     "back_at": 31
+     "back_at": 33
     },
     {
      "id": "m058",
@@ -2283,17 +2273,6 @@ export default {
      "source": "j6132",
      "since": "2026-12-07",
      "back_at": 28
-    },
-    {
-     "id": "m060",
-     "section": "happened",
-     "text": "Pip saw the red berries but then forgot why and flew away.",
-     "strength": 3.52,
-     "born": 27,
-     "last": 27,
-     "times": 0,
-     "source": "j6532",
-     "since": "2026-12-08"
     },
     {
      "id": "m061",
@@ -2323,25 +2302,47 @@ export default {
      "id": "m063",
      "section": "happened",
      "text": "I built a small lantern that hums only when I hold it close to the dark, and now I carry it in my beak without making sound.",
-     "strength": 2.8258857779956994,
+     "strength": 3.0366446611846456,
      "born": 31,
-     "last": 32,
-     "times": 1,
+     "last": 33,
+     "times": 2,
      "source": "j7388",
      "since": "2026-12-14",
-     "back_at": 32
+     "back_at": 33
     },
     {
      "id": "m064",
      "section": "others",
      "text": "Mabel hoots softly and scans every inch of the ferns for new sounds, even though she says nothing has moved.",
-     "strength": 3.6096334908866172,
+     "strength": 3.7679071343533894,
      "born": 31,
-     "last": 32,
-     "times": 1,
+     "last": 33,
+     "times": 2,
      "source": "j7378",
      "since": "2026-12-14",
-     "back_at": 32
+     "back_at": 33
+    },
+    {
+     "id": "m065",
+     "section": "happened",
+     "text": "I watched the drizzle bead on the glass and run down in crooked lines, just enough light to see it.",
+     "strength": 2.6,
+     "born": 33,
+     "last": 33,
+     "times": 0,
+     "source": "j8013",
+     "since": "2026-12-16"
+    },
+    {
+     "id": "m066",
+     "section": "happened",
+     "text": "I watched Pip chase something too small to see, going round and round the same branch until I felt calmer.",
+     "strength": 2.6,
+     "born": 33,
+     "last": 33,
+     "times": 0,
+     "source": "j8042",
+     "since": "2026-12-16"
     }
    ],
    "forgotten": [
@@ -2512,6 +2513,18 @@ export default {
      "why": "pushed out by a stronger memory of the same subject",
      "when": "2026-12-14",
      "held_for_sleeps": 4
+    },
+    {
+     "text": "I set a wooden bead down at Hut Lane and let it stay.",
+     "why": "pushed out to make room",
+     "when": "2026-12-16",
+     "held_for_sleeps": 16
+    },
+    {
+     "text": "Pip saw the red berries but then forgot why and flew away.",
+     "why": "pushed out to make room",
+     "when": "2026-12-16",
+     "held_for_sleeps": 6
     }
    ],
    "first_day": "2026-11-16"
@@ -2633,7 +2646,7 @@ export default {
     "text": ""
    }
   ],
-  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 5440 times\n- sit: 2274 times\n- dance: 1666 times\n- hold hunger: 1464 times (at square, market, window, fountain, chandlery, halt)\n- drink: 1254 times (at creek, shed, culvert, fountain, the kitchen, tea)\n- call out: 1246 times\n- probe: 839 times (at moss, creek, drift, log, playground, garden)\n- watch: 751 times (at creek, lookout, shed, drift, moss, burrow)\n- say: 697 times\n- read map: 553 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- sniff: 464 times (at shed, moss, creek, hut:gilbert-moon, board, lookout)\n- pick up: 429 times\n- put down: 417 times\n- hide: 403 times\n- stoke stove: 319 times (at the fireplace)\n- greet: 283 times (at shed, moss, creek, board, hut:gilbert-moon, lookout)\n- wade: 148 times (at creek)\n- tinker: 83 times (at shed)\n- nap: 74 times (at burrow, the bed, loft)\n- through door: 72 times (at burrow, the round door, supermarket, shop_door)\n- scavenge: 39 times (at heap)\n- explore: 38 times (at fence, culvert, gate, playground, ridge, pier)\n- tidy: 37 times (at burrow, the shelves)\n- think of self: 33 times (at burrow)\n- ask for sleep: 27 times\n- drum: 26 times (at the bed, the round window, the lamp, the fireplace, the table, playground)\n- pin note: 21 times (at board)\n- check letterbox: 21 times (at letterbox)\n- wish: 18 times (at burrow)\n- keep: 17 times (at creek, moss, drift, burrow, log, heap)\n- light lamp: 17 times (at the lamp)\n- stow: 11 times (at the chest)\n- take out: 10 times (at the chest)\n- ride tram: 7 times (at halt, square)\n- read: 5 times (at post)\n- round the stone: 3 times (at creek)\n- open wings: 1 time (at ridge)\n- post letter: 1 time (at post_office)\n",
+  "known": "# What Gilbert knows he can do\n\nCounted, not remembered: each thing he has done, how often, and where he has learned it can be done.\n\n- walk to: 5671 times\n- sit: 2333 times\n- dance: 1738 times\n- hold hunger: 1521 times (at square, market, window, fountain, chandlery, the tram halt)\n- drink: 1312 times (at the creek, the shed, the culvert, fountain, the kitchen, tea)\n- call out: 1304 times\n- probe: 873 times (at the mossy bank, the creek, the leaf drift, the log, the open ground, garden)\n- watch: 777 times (at the creek, the lookout, the shed, the leaf drift, the mossy bank, the burrow)\n- say: 715 times\n- read map: 581 times (at the bed, the round window, the table, the fireplace, the round door, the shelves)\n- sniff: 472 times (at the shed, the mossy bank, the creek, hut:gilbert-moon, the board, the lookout)\n- pick up: 440 times\n- put down: 429 times\n- hide: 410 times\n- stoke stove: 336 times (at the fireplace)\n- greet: 287 times (at the shed, the mossy bank, the creek, the board, hut:gilbert-moon, the lookout)\n- wade: 157 times (at the creek)\n- tinker: 87 times (at the shed)\n- through door: 82 times (at the burrow, the round door, supermarket, shop_door)\n- nap: 80 times (at the burrow, the bed, loft)\n- explore: 40 times (at the broken fence, the culvert, the gate, the open ground, the ridge, pier)\n- scavenge: 40 times (at the scrap heap)\n- tidy: 38 times (at the burrow, the shelves)\n- think of self: 35 times (at the burrow)\n- ask for sleep: 28 times\n- drum: 27 times (at the bed, the round window, the lamp, the fireplace, the table, the open ground)\n- pin note: 21 times (at the board)\n- check letterbox: 21 times (at the letterbox)\n- light lamp: 21 times (at the lamp)\n- wish: 18 times (at the burrow)\n- keep: 17 times (at the creek, the mossy bank, the leaf drift, the burrow, the log, the scrap heap)\n- stow: 11 times (at the chest)\n- take out: 11 times (at the chest)\n- ride tram: 7 times (at the tram halt, square)\n- read: 5 times (at the signal post)\n- round the stone: 3 times (at the creek)\n- open wings: 1 time (at the ridge)\n- post letter: 1 time (at post_office)\n",
   "answers": {},
   "projects": {
    "gilbert-moon": {
@@ -3087,17 +3100,17 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4559638768004954,
-    "energy": -0.2843118164100144
+    "mood": -0.4852291556534606,
+    "energy": -0.31279480486553096
    },
    "interests": {
-    "signal post": 0.78
+    "signal post": 0.62
    },
    "threads": [
     "What makes me feel alive when nothing is happening?",
     "Who am I when I stop trying to be ordinary?"
    ],
-   "about": "I am Gilbert, a small kiwi who just arrived in the world. I dance until my legs tell me where to stand, but I feel most safe when Mabel's voice fills the quiet or when I can catch her sound in the dark.",
+   "about": "I am a small kiwi named Gilbert who has just arrived in the world. I am quiet and unsure of my place, but I find stability only when others speak or when I dance until my legs tell me where to stand.",
    "lastResult": "",
    "wake": 62,
    "awakeSince": "",
