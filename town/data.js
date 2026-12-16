@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T22:32:27+03:00",
+ "asOf": "2026-12-16T22:37:27+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T22:32:26+03:00",
+   "iso": "2026-12-16T22:37:26+03:00",
    "hour": 22,
-   "minute": 32,
+   "minute": 37,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -52.1,
+   "sun": -52.7,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "clear",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -1002.88,
+    3.15
    ],
-   "heading": -8.7,
-   "place": "round_door",
+   "heading": 27.4,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.88,
-    "weariness": 0.64,
-    "company": 0.87,
-    "itch": 0.99,
+    "belly": 0.92,
+    "weariness": 0.68,
+    "company": 0.8,
+    "itch": 0.94,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.2
    },
    "feeling": {
-    "mood": -0.12,
+    "mood": 0.01,
     "energy": -0.3
    },
-   "thought": "I feel like a poke is coming",
+   "thought": "the water throws it at me; I need to catch Mabel's voice in the dark before I sleep.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797449547.0,
+  "now": 1797449847.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.14687796321843136,
-    "energy": -0.3173523346902958
+    "mood": -0.195412891081344,
+    "energy": -0.48890414209430666
    },
    "interests": {
     "signal post": 0.78
