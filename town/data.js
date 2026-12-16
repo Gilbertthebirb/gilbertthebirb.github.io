@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T20:11:55+03:00",
+ "asOf": "2026-12-16T20:16:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T20:11:54+03:00",
+   "iso": "2026-12-16T20:16:54+03:00",
    "hour": 20,
-   "minute": 11,
+   "minute": 16,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -32.1,
+   "sun": -32.9,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,33 +18,33 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    5.0,
+    -22.0
    ],
-   "heading": 131.2,
-   "place": "table",
-   "doing": null,
-   "target": null,
+   "heading": 167.2,
+   "place": "drift",
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 1.0,
-    "weariness": 0.71,
-    "company": 1.0,
-    "itch": 0.93,
-    "nerves": 0.0,
-    "thirst": 0.22
+    "belly": 0.72,
+    "weariness": 0.72,
+    "company": 0.86,
+    "itch": 1.0,
+    "nerves": 0.3,
+    "thirst": 0.25
    },
    "feeling": {
-    "mood": -0.44,
-    "energy": -0.45
+    "mood": -0.13,
+    "energy": -0.25
    },
-   "thought": "Because my beak needs work and I feel too low here.",
+   "thought": "the dark is too loud now; I need to keep still so the beetle larva can settle.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
     "a backpack"
    ],
-   "area": "home"
+   "area": "town"
   },
   "places": {
    "burrow": {
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -641,15 +641,15 @@ export default {
      -22.0
     ],
     "said": {
-     "text": "Pip said to you: \"Oh, the sun! Look at that birdie, it's like a tiny kiwi tree, I saw a flower, wait, the sky?\"",
-     "t": 1797419557.1
+     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
+     "t": 1797441273.5
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797441115.1,
+  "now": 1797441415.1,
   "visitors": {},
   "letters": [],
   "took": [],
