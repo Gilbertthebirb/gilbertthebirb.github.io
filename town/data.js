@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T21:21:56+03:00",
+ "asOf": "2026-12-16T21:26:56+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T21:21:54+03:00",
+   "iso": "2026-12-16T21:26:56+03:00",
    "hour": 21,
-   "minute": 21,
+   "minute": 26,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -42.6,
+   "sun": -43.3,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "heading": -48.8,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.36,
-    "weariness": 0.52,
-    "company": 0.9,
-    "itch": 0.91,
-    "nerves": 0.0,
-    "thirst": 0.01
+    "belly": 0.4,
+    "weariness": 0.44,
+    "company": 0.98,
+    "itch": 0.89,
+    "nerves": 0.02,
+    "thirst": 0.05
    },
    "feeling": {
-    "mood": 0.38,
-    "energy": -0.32
+    "mood": 0.12,
+    "energy": -0.28
    },
-   "thought": "the dark is too quiet.",
+   "thought": "the legs want to find the ground before I let the dark win",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797445316.0,
+  "now": 1797445616.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.14860408266725206,
-    "energy": -0.31075015460016747
+    "mood": 0.417813686462927,
+    "energy": -0.2463810220752335
    },
    "interests": {
     "signal post": 0.78
