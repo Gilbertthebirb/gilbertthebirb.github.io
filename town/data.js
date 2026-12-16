@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T19:38:32+03:00",
+ "asOf": "2026-12-16T19:43:32+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T19:38:32+03:00",
+   "iso": "2026-12-16T19:43:32+03:00",
    "hour": 19,
-   "minute": 38,
+   "minute": 43,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -27.0,
+   "sun": -27.8,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,32 +18,30 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": 27.4,
-   "place": "kitchen",
+   "heading": 131.2,
+   "place": "table",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.7,
+    "weariness": 0.67,
     "company": 1.0,
-    "itch": 0.96,
-    "nerves": 0.1,
-    "thirst": 0.1
+    "itch": 1.0,
+    "nerves": 0.0,
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": -0.32,
-    "energy": -0.32
+    "mood": -0.54,
+    "energy": -0.46
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the hunger is too heavy in my beak; I need to feel the table before I sleep",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh, the sun! Look at that birdie, it's like a tiny kiwi tree, I saw a flower, wait, the sky?\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      2.6995875223278003,
      38.97488983464977
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1000.1328102907356,
+     1.277393470072175
     ],
     "state": "placed"
    }
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797439112.5,
+  "now": 1797439412.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3080,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.40809483560494786,
-    "energy": -0.34376193048848747
+    "mood": -0.46480760826259965,
+    "energy": -0.3870863520196316
    },
    "interests": {
     "signal post": 0.78
