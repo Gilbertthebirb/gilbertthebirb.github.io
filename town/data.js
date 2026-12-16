@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T10:40:35+03:00",
+ "asOf": "2026-12-16T10:45:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T10:40:34+03:00",
+   "iso": "2026-12-16T10:45:34+03:00",
    "hour": 10,
-   "minute": 40,
+   "minute": 45,
    "phase": "day",
    "words": "morning",
-   "sun": 9.9,
+   "sun": 10.2,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -1.58,
+    39.65
    ],
-   "heading": -71.6,
-   "place": "creek",
-   "doing": null,
-   "target": null,
+   "heading": -70.2,
+   "place": null,
+   "doing": "walk_to",
+   "target": "culvert",
    "asleep": false,
    "needs": {
-    "belly": 0.19,
-    "weariness": 0.58,
+    "belly": 0.24,
+    "weariness": 0.59,
     "company": 1.0,
-    "itch": 0.95,
-    "nerves": 0.13,
-    "thirst": 0.15
+    "itch": 1.0,
+    "nerves": 0.2,
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.34
+    "mood": -0.25,
+    "energy": -0.29
    },
-   "thought": "The quiet here feels heavy, but the sound of water will tell me if I am still real or just a shadow in my own head.",
+   "thought": "the rain is loud enough here to fill the quiet, and I can listen while I go",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -2.49,
-     -14.26
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1003.81,
+     12.42
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797406835.7,
+  "now": 1797407135.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3064,8 +3064,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.08534700994119951,
-    "energy": -0.31673566139729126
+    "mood": 0.03709742105003856,
+    "energy": -0.43218834762526726
    },
    "interests": {
     "signal post": 0.78
