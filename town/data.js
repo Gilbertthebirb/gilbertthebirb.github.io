@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T22:07:26+03:00",
+ "asOf": "2026-12-16T22:12:26+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T22:07:26+03:00",
+   "iso": "2026-12-16T22:12:26+03:00",
    "hour": 22,
-   "minute": 7,
+   "minute": 12,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -49.0,
+   "sun": -49.6,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -21,24 +21,24 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": -86.3,
+   "heading": 27.4,
    "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.67,
-    "weariness": 0.5,
+    "belly": 0.71,
+    "weariness": 0.53,
     "company": 1.0,
-    "itch": 0.96,
+    "itch": 0.9,
     "nerves": 0.0,
-    "thirst": 0.26
+    "thirst": 0.03
    },
    "feeling": {
-    "mood": -0.11,
-    "energy": -0.17
+    "mood": 0.11,
+    "energy": -0.23
    },
-   "thought": "the ground feels heavy now, I must wait for Mabel's voice to tell me what the dark holds.",
+   "thought": "hunger has an edge now and I must hold it",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11.0
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797448046.7,
+  "now": 1797448346.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.039469004804184415,
-    "energy": -0.4041118583130671
+    "mood": -0.001833503699497696,
+    "energy": -0.16632981606689773
    },
    "interests": {
     "signal post": 0.78
