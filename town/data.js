@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T14:26:02+03:00",
+ "asOf": "2026-12-16T14:31:02+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T14:26:02+03:00",
+   "iso": "2026-12-16T14:31:02+03:00",
    "hour": 14,
-   "minute": 26,
+   "minute": 31,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.8,
+   "sun": 10.5,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -999.28,
+    0.0
    ],
-   "heading": -60.6,
-   "place": "round_door",
-   "doing": null,
-   "target": null,
+   "heading": -29.7,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.33,
-    "weariness": 1.0,
-    "company": 0.33,
-    "itch": 0.53,
-    "nerves": 0.25,
-    "thirst": 0.31
+    "belly": 0.37,
+    "weariness": 0.63,
+    "company": 0.42,
+    "itch": 0.57,
+    "nerves": 0.0,
+    "thirst": 0.34
    },
    "feeling": {
-    "mood": 0.76,
-    "energy": 0.03
+    "mood": 0.58,
+    "energy": -0.62
    },
-   "thought": "my bed is inside",
+   "thought": "The rain is too loud; I need to wait for Mabel's voice again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     9.0,
-     13.0
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh, the sun! Look at that birdie, it's like a tiny kiwi tree, I saw a flower, wait, the sky?\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797420362.6,
+  "now": 1797420662.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3080,8 +3080,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 1.0,
-    "energy": 0.028790562412777332
+    "mood": 0.42269988696758776,
+    "energy": -0.4569452681805466
    },
    "interests": {
     "signal post": 0.78
