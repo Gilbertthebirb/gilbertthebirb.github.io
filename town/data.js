@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T22:17:26+03:00",
+ "asOf": "2026-12-16T22:22:26+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T22:17:26+03:00",
+   "iso": "2026-12-16T22:22:26+03:00",
    "hour": 22,
-   "minute": 17,
+   "minute": 22,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -50.3,
+   "sun": -50.9,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -21,24 +21,24 @@ export default {
     -1004.14,
     0.72
    ],
-   "heading": -152.6,
+   "heading": -14.0,
    "place": "hearth",
-   "doing": null,
-   "target": null,
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.75,
-    "weariness": 0.54,
-    "company": 1.0,
+    "belly": 0.79,
+    "weariness": 0.57,
+    "company": 0.9,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.06
+    "thirst": 0.1
    },
    "feeling": {
-    "mood": -0.14,
-    "energy": -0.4
+    "mood": -0.11,
+    "energy": -0.34
    },
-   "thought": "the sound of leaves rustling is still out there, but I need something warmer to hold my hunger now.",
+   "thought": "let me wait for Mabel's voice first before I move",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -23.76,
+     7.75
     ],
     "said": {
      "text": "Pip said to you: \"Pip can't stay! He wants to fly away but remembers Gilbert needs his help. Oh wait, he forgot why we are here!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1002.87,
-     4.79
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     980.0,
-     -20.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797448646.9,
+  "now": 1797448946.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.09032350930330185,
-    "energy": -0.24069813005431515
+    "mood": 0.01554125417272989,
+    "energy": -0.2574094590054854
    },
    "interests": {
     "signal post": 0.78
