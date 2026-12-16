@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T15:10:05+03:00",
+ "asOf": "2026-12-16T15:39:04+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T15:10:04+03:00",
+   "iso": "2026-12-16T15:39:04+03:00",
    "hour": 15,
-   "minute": 10,
-   "phase": "day",
-   "words": "afternoon",
-   "sun": 7.5,
+   "minute": 39,
+   "phase": "dusk",
+   "words": "dusk",
+   "sun": 4.9,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,20 +18,20 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1001.23,
+    -1.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": 122.7,
+   "place": null,
+   "doing": "walk_to",
+   "target": "bed",
    "asleep": false,
    "needs": {
-    "belly": 0.59,
+    "belly": 0.6,
     "weariness": 0.6,
-    "company": 0.86,
-    "itch": 0.99,
-    "nerves": 0.0,
+    "company": 0.87,
+    "itch": 1.0,
+    "nerves": 0.1,
     "thirst": 0.14
    },
    "feeling": {
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797423005.9,
+  "now": 1797424744.5,
   "visitors": {},
   "letters": [],
   "took": [],
