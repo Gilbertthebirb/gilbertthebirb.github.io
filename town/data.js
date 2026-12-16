@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T15:00:05+03:00",
+ "asOf": "2026-12-16T15:05:05+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T15:00:04+03:00",
+   "iso": "2026-12-16T15:05:04+03:00",
    "hour": 15,
-   "minute": 0,
+   "minute": 5,
    "phase": "day",
    "words": "afternoon",
-   "sun": 8.4,
+   "sun": 8.0,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1002.88,
+    3.15
    ],
-   "heading": 131.2,
-   "place": "table",
+   "heading": -48.8,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.51,
-    "weariness": 0.56,
-    "company": 0.7,
-    "itch": 0.77,
-    "nerves": 0.0,
-    "thirst": 0.07
+    "belly": 0.55,
+    "weariness": 0.59,
+    "company": 0.78,
+    "itch": 0.82,
+    "nerves": 0.01,
+    "thirst": 0.11
    },
    "feeling": {
-    "mood": 0.35,
-    "energy": -0.69
+    "mood": 0.21,
+    "energy": -0.65
    },
-   "thought": "the ground tells me where to stand while Mabel is gone",
+   "thought": "I need someone to answer before I forget how my own name sounds.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     994.0,
+     18.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797422405.8,
+  "now": 1797422705.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3080,8 +3080,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.28884148901672085,
-    "energy": -0.7731404167385835
+    "mood": 0.19359650865486988,
+    "energy": -0.7047770402865261
    },
    "interests": {
     "signal post": 0.78
