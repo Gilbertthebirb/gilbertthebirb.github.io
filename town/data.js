@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T10:55:35+03:00",
+ "asOf": "2026-12-16T11:00:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T10:55:34+03:00",
-   "hour": 10,
-   "minute": 55,
+   "iso": "2026-12-16T11:00:34+03:00",
+   "hour": 11,
+   "minute": 0,
    "phase": "day",
    "words": "morning",
-   "sun": 10.9,
+   "sun": 11.2,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    70.27,
-    9.42
+    167.66,
+    -37.3
    ],
-   "heading": 113.0,
+   "heading": -76.7,
    "place": null,
    "doing": "walk_to",
-   "target": "ridge",
+   "target": "creek",
    "asleep": false,
    "needs": {
-    "belly": 0.32,
-    "weariness": 0.63,
-    "company": 0.97,
+    "belly": 0.36,
+    "weariness": 0.73,
+    "company": 1.0,
     "itch": 1.0,
     "nerves": 0.2,
-    "thirst": 0.25
+    "thirst": 0.29
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.6
+    "mood": -0.1,
+    "energy": -0.47
    },
-   "thought": "",
+   "thought": "I need to hear the water throw itself again so I can catch Mabel's voice in the dark.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797407735.8,
+  "now": 1797408035.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3064,8 +3064,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.03013669973905464,
-    "energy": -0.574607773218563
+    "mood": -0.162736815892646,
+    "energy": -0.3245309047168556
    },
    "interests": {
     "signal post": 0.78
