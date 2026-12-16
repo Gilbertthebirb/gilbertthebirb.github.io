@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-15T21:11:09+03:00",
- "live": false,
+ "asOf": "2026-12-16T09:45:35+03:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-15T21:11:24+03:00",
-   "hour": 21,
-   "minute": 11,
-   "phase": "night",
-   "words": "evening, and dark",
-   "sun": -41.1,
-   "date": "2026-12-15",
+   "iso": "2026-12-16T09:45:34+03:00",
+   "hour": 9,
+   "minute": 45,
+   "phase": "dawn",
+   "words": "first light",
+   "sun": 5.2,
+   "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "mist",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -1002.88,
+    3.15
    ],
-   "heading": 91.7,
-   "place": "bed",
+   "heading": -39.7,
+   "place": "kitchen",
    "doing": null,
    "target": null,
-   "asleep": true,
+   "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.82,
+    "weariness": 0.08,
     "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.1,
-    "thirst": 0.13
+    "nerves": 0.0,
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.71,
-    "energy": -0.64
+    "mood": -0.7,
+    "energy": -0.59
    },
-   "thought": "",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16,
+     -9
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14,
+     24
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     1016.0,
+     22
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -680,7 +680,7 @@ export default {
     "name": "Sister Kettle",
     "pos": [
      1010.0,
-     27.0
+     27
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -805,10 +805,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 60,
-  "now": 1797358284.1,
+  "session": 61,
+  "now": 1797403535.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3076,7 +3076,7 @@ export default {
    ],
    "about": "I am Gilbert, a small kiwi who just arrived in the world. I dance until my legs tell me where to stand, but I feel most safe when Mabel's voice fills the quiet or when I can catch her sound in the dark.",
    "lastResult": "",
-   "wake": 61,
+   "wake": 62,
    "awakeSince": "",
    "lastDream": "I remember my nose finding invisible trails and my name calling out into a silence that expects no reply. I wake and feel the sudden weight of being alone in this world where Mabel is not yet watching."
   }
