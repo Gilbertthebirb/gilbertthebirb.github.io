@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T18:34:06+03:00",
+ "asOf": "2026-12-16T18:39:06+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T18:34:06+03:00",
+   "iso": "2026-12-16T18:39:06+03:00",
    "hour": 18,
-   "minute": 34,
+   "minute": 39,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -17.4,
+   "sun": -18.1,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,32 +18,30 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -997.12,
+    -3.78
    ],
-   "heading": 27.4,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
+    "weariness": 0.85,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.03
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.58,
-    "energy": -0.27
+    "mood": -0.59,
+    "energy": -0.54
    },
    "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     6.34,
+     -10.29
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      2.6995875223278003,
      38.97488983464977
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1000.3965838740183,
+     5.913463265219574
     ],
     "state": "placed"
    }
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797435246.5,
+  "now": 1797435546.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3080,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.49512125595569234,
-    "energy": -0.4545983730531377
+    "mood": -0.5753525783939734,
+    "energy": -0.5284987671886947
    },
    "interests": {
     "signal post": 0.78
