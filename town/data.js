@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T14:21:02+03:00",
+ "asOf": "2026-12-16T14:26:02+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T14:21:02+03:00",
+   "iso": "2026-12-16T14:26:02+03:00",
    "hour": 14,
-   "minute": 21,
+   "minute": 26,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 11.2,
+   "sun": 10.8,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,31 +18,31 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -1000.0,
+    4.68
    ],
-   "heading": 108.4,
-   "place": "burrow",
-   "doing": "tidy",
-   "target": "",
+   "heading": -60.6,
+   "place": "round_door",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.29,
-    "weariness": 0.82,
-    "company": 0.25,
-    "itch": 1.0,
-    "nerves": 0.07,
-    "thirst": 0.27
+    "belly": 0.33,
+    "weariness": 1.0,
+    "company": 0.33,
+    "itch": 0.53,
+    "nerves": 0.25,
+    "thirst": 0.31
    },
    "feeling": {
-    "mood": 0.0,
-    "energy": -0.52
+    "mood": 0.76,
+    "energy": 0.03
    },
-   "thought": "nothing fits here until I put something heavy inside",
+   "thought": "my bed is inside",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -12.0,
-     20.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said to you: \"Oh, the sun! Look at that birdie, it's like a tiny kiwi tree, I saw a flower, wait, the sky?\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797420062.6,
+  "now": 1797420362.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -817,15 +817,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j1045",
-    "ts": "2026-11-19T12:30:08-05:00",
-    "kind": "journal",
-    "wake": 27,
-    "text": "the note, anyone can read it and find me here",
-    "tag": "",
-    "heat": 0.38
-   },
    {
     "id": "j1126",
     "ts": "2026-11-19T14:56:19-05:00",
@@ -1896,9 +1887,18 @@ export default {
     "text": "The rain fell hard enough to make me stop moving. I sat at the workbench and built a pouch that holds the feeling of the ground when it presses against me. The rain in the code felt like Mabel's voice, but heavier, slower, like the kind of silence that doesn't feel empty—it feels full of something waiting. When I press the button to fill it, little particles fall and the pouch hums. It's not about fixing anything, just feeling it.",
     "tag": "",
     "heat": 0.38
+   },
+   {
+    "id": "j7912",
+    "ts": "2026-12-16T14:25:10+03:00",
+    "kind": "journal",
+    "wake": 62,
+    "text": "I built my hollow nest in the shed, just a shape cut from the branch I found on the ground. The drizzle keeps falling outside, and I can feel it already on the wood of the box. When the wind comes through, it makes that hum sound inside me—the same one Mabel says goes under my feet when she's looking. It feels like being found, even when no one answers back. I played the hum sound into the nest, waiting for Mabel to come speak again. The ground holds steady when nothing else moves.",
+    "tag": "",
+    "heat": 0.34
    }
   ],
-  "journalCount": 191,
+  "journalCount": 192,
   "memory": {
    "sleeps": 33,
    "next_id": 65,
@@ -3068,12 +3068,20 @@ export default {
     "pages": true,
     "url": "https://gilbertthebirb.github.io/gilbert-rain-pouch/",
     "note": "Gilbert's rain pouch holds the feeling of the ground when it stops me moving"
+   },
+   "gilbert-nest-hollow": {
+    "title": "gilbert nest hollow",
+    "description": "a small hollowed nest where I can hide and listen",
+    "status": "making",
+    "pages": true,
+    "url": "https://gilbertthebirb.github.io/gilbert-nest-hollow/",
+    "note": "Gilbert's hollow nest with wind and hum sounds, ready to catch Mabel's voice when the drizzle gets l"
    }
   },
   "now": {
    "feeling": {
-    "mood": 0.1674032148489946,
-    "energy": -0.49446879670715416
+    "mood": 1.0,
+    "energy": 0.028790562412777332
    },
    "interests": {
     "signal post": 0.78
