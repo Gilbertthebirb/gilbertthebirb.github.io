@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T19:48:32+03:00",
+ "asOf": "2026-12-16T20:06:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T19:48:32+03:00",
-   "hour": 19,
-   "minute": 48,
+   "iso": "2026-12-16T20:06:55+03:00",
+   "hour": 20,
+   "minute": 6,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -28.6,
+   "sun": -31.4,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "stoke_stove",
-   "target": "",
+   "heading": 131.2,
+   "place": "table",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.7,
+    "weariness": 0.74,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.88,
     "nerves": 0.0,
-    "thirst": 0.17
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": -0.49,
-    "energy": -0.58
+    "mood": -0.47,
+    "energy": -0.49
    },
-   "thought": "the cold is heavy in my chest but fire makes room in it again",
+   "thought": "my feet find the floor under the table while my stomach hurts",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     989.27,
+     26.21
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797439712.6,
+  "now": 1797440815.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.36843597432260533,
-    "energy": -0.4559464991445394
+    "mood": -0.4535890032369846,
+    "energy": -0.4882080837722126
    },
    "interests": {
     "signal post": 0.78
