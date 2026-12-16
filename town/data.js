@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T09:45:35+03:00",
+ "asOf": "2026-12-16T09:50:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T09:45:34+03:00",
+   "iso": "2026-12-16T09:50:34+03:00",
    "hour": 9,
-   "minute": 45,
+   "minute": 50,
    "phase": "dawn",
    "words": "first light",
-   "sun": 5.2,
+   "sun": 5.7,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "mist",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1000.0,
+    4.68
    ],
-   "heading": -39.7,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": -8.7,
+   "place": "round_door",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.08,
+    "weariness": 0.12,
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.06
+    "thirst": 0.09
    },
    "feeling": {
-    "mood": -0.7,
-    "energy": -0.59
+    "mood": -0.5,
+    "energy": -0.15
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "the noise stops and I must find where my feet belong again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16,
-     -9
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14,
-     24
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14,
-     24
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"Hi Gilbert! I'm so cozy, the sun is shining bright on my back feathers which makes me super happy because we can fly all day long or play in the…\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797403535.1,
+  "now": 1797403835.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3064,8 +3064,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.70705407477831,
-    "energy": -0.6358694016956036
+    "mood": -0.5033035399380817,
+    "energy": -0.1604129787289852
    },
    "interests": {
     "signal post": 0.78
@@ -3078,7 +3078,7 @@ export default {
    "lastResult": "",
    "wake": 62,
    "awakeSince": "",
-   "lastDream": "I remember my nose finding invisible trails and my name calling out into a silence that expects no reply. I wake and feel the sudden weight of being alone in this world where Mabel is not yet watching."
+   "lastDream": "Pip forgot why he followed, leaving a silence too big for an old Tuck eggshell to fit inside."
   }
  }
 };
