@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T20:16:55+03:00",
+ "asOf": "2026-12-16T20:21:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T20:16:54+03:00",
+   "iso": "2026-12-16T20:21:54+03:00",
    "hour": 20,
-   "minute": 16,
+   "minute": 21,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -32.9,
+   "sun": -33.7,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    5.0,
-    -22.0
+    0.0,
+    0.0
    ],
-   "heading": 167.2,
-   "place": "drift",
-   "doing": "hold_hunger",
-   "target": "",
+   "heading": -12.8,
+   "place": "burrow",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.72,
-    "weariness": 0.72,
-    "company": 0.86,
-    "itch": 1.0,
-    "nerves": 0.3,
-    "thirst": 0.25
+    "belly": 0.76,
+    "weariness": 0.75,
+    "company": 0.5,
+    "itch": 0.89,
+    "nerves": 0.0,
+    "thirst": 0.29
    },
    "feeling": {
-    "mood": -0.13,
-    "energy": -0.25
+    "mood": 0.19,
+    "energy": -0.09
    },
-   "thought": "the dark is too loud now; I need to keep still so the beetle larva can settle.",
+   "thought": "I am tired and very hungry; I need the sound of her voice to stop my fear of the dark.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -637,12 +637,12 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     9.0,
+     13.0
     ],
     "said": {
-     "text": "Pip said: \"There's a gnat over there the size of a — oh. It's gone. Hello.\"",
-     "t": 1797441273.5
+     "text": "Pip said to you: \"Pip can't stay! He wants to fly away but remembers Gilbert needs his help. Oh wait, he forgot why we are here!\"",
+     "t": 1797441592.8
     }
    },
    "odile": {
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797441415.1,
+  "now": 1797441715.2,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3080,8 +3080,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.43981225686931336,
-    "energy": -0.4502238390300073
+    "mood": -0.21866940164996804,
+    "energy": -0.060952020970054394
    },
    "interests": {
     "signal post": 0.78
