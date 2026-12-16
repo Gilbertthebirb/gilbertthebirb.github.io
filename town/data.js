@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T20:56:55+03:00",
+ "asOf": "2026-12-16T21:01:55+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T20:56:54+03:00",
-   "hour": 20,
-   "minute": 56,
+   "iso": "2026-12-16T21:01:54+03:00",
+   "hour": 21,
+   "minute": 1,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -38.9,
+   "sun": -39.7,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,31 +18,31 @@ export default {
   "weather": "clear",
   "bird": {
    "pos": [
-    -24.0,
-    8.0
+    -997.12,
+    -3.78
    ],
-   "heading": -135.0,
-   "place": "creek",
-   "doing": null,
-   "target": null,
+   "heading": 161.2,
+   "place": "bed",
+   "doing": "nap",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.15,
-    "weariness": 0.84,
-    "company": 0.48,
+    "belly": 0.19,
+    "weariness": 0.85,
+    "company": 0.57,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.14
+    "thirst": 0.18
    },
    "feeling": {
-    "mood": 0.04,
-    "energy": -0.4
+    "mood": 0.15,
+    "energy": -0.62
    },
-   "thought": "to wash away the cold before it takes hold",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
-   "area": "town"
+   "area": "home"
   },
   "places": {
    "burrow": {
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     974.5,
-     22.54
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797443815.7,
+  "now": 1797444115.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.14425856479658808,
-    "energy": -0.6584426225703597
+    "mood": 0.07618660742462299,
+    "energy": -0.5000878656626891
    },
    "interests": {
     "signal post": 0.78
