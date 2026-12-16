@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T10:50:35+03:00",
+ "asOf": "2026-12-16T10:55:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T10:50:34+03:00",
+   "iso": "2026-12-16T10:55:34+03:00",
    "hour": 10,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "morning",
-   "sun": 10.6,
+   "sun": 10.9,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    3.0,
-    38.0
+    70.27,
+    9.42
    ],
-   "heading": 109.8,
-   "place": "gate",
-   "doing": null,
-   "target": null,
+   "heading": 113.0,
+   "place": null,
+   "doing": "walk_to",
+   "target": "ridge",
    "asleep": false,
    "needs": {
-    "belly": 0.28,
-    "weariness": 0.59,
-    "company": 0.89,
+    "belly": 0.32,
+    "weariness": 0.63,
+    "company": 0.97,
     "itch": 1.0,
     "nerves": 0.2,
-    "thirst": 0.22
+    "thirst": 0.25
    },
    "feeling": {
-    "mood": 0.03,
-    "energy": -0.47
+    "mood": 0.1,
+    "energy": -0.6
    },
-   "thought": "my feet need the ground more than my hands do right now",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797407435.8,
+  "now": 1797407735.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3064,8 +3064,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.23520730472708146,
-    "energy": -0.3159007743179786
+    "mood": 0.03013669973905464,
+    "energy": -0.574607773218563
    },
    "interests": {
     "signal post": 0.78
