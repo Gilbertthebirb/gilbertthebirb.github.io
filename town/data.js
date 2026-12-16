@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T21:46:56+03:00",
+ "asOf": "2026-12-16T21:57:26+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T21:46:56+03:00",
+   "iso": "2026-12-16T21:57:26+03:00",
    "hour": 21,
-   "minute": 46,
+   "minute": 57,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -46.2,
+   "sun": -47.6,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -999.28,
+    0.0
    ],
-   "heading": -81.6,
-   "place": "hearth",
+   "heading": 131.2,
+   "place": "table",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.57,
+    "belly": 0.59,
     "weariness": 0.49,
-    "company": 0.96,
-    "itch": 0.89,
-    "nerves": 0.0,
-    "thirst": 0.18
+    "company": 0.99,
+    "itch": 0.97,
+    "nerves": 0.05,
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.11,
-    "energy": -0.31
+    "mood": 0.09,
+    "energy": -0.37
    },
-   "thought": "the hunger is sharp here; I must make it move before it breaks my ribs.",
+   "thought": "my tummy pulls me here to poke at something",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     955.46,
+     29.17
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797446816.3,
+  "now": 1797447446.7,
   "visitors": {},
   "letters": [],
   "took": [],
