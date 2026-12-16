@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T21:36:56+03:00",
+ "asOf": "2026-12-16T21:41:56+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T21:36:56+03:00",
+   "iso": "2026-12-16T21:41:56+03:00",
    "hour": 21,
-   "minute": 36,
+   "minute": 41,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -44.8,
+   "sun": -45.5,
    "date": "2026-12-16",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -1004.14,
+    0.72
    ],
-   "heading": 27.4,
-   "place": "kitchen",
+   "heading": -152.6,
+   "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.48,
-    "weariness": 0.42,
-    "company": 0.95,
+    "belly": 0.53,
+    "weariness": 0.45,
+    "company": 0.87,
     "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.11
+    "thirst": 0.15
    },
    "feeling": {
-    "mood": 0.1,
-    "energy": -0.27
+    "mood": 0.22,
+    "energy": -0.28
    },
-   "thought": "The dark is heavy, but Mabel's voice is inside this room. I wait for it to fill the quiet before I make a sound.",
+   "thought": "The map shows places I have not been. It makes the hunger feel less like nothing and more like a place to go to. If I unfold it, maybe the song will answer agai",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"Pip can't stay! He wants to fly away but remembers Gilbert needs his help. Oh wait, he forgot why we are here!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     994.0,
-     18.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 61,
-  "now": 1797446216.2,
+  "now": 1797446516.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3087,8 +3087,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.09546112783054514,
-    "energy": -0.27217730351395747
+    "mood": 0.258956675973798,
+    "energy": -0.2763201274506709
    },
    "interests": {
     "signal post": 0.78
