@@ -1,21 +1,21 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T19:05:36+03:00",
+ "asOf": "2026-12-25T19:10:36+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T19:05:36+03:00",
+   "iso": "2026-12-25T19:10:36+03:00",
    "hour": 19,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -22.1,
+   "sun": -22.8,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "rain",
   "bird": {
    "pos": [
     -1004.14,
@@ -23,22 +23,22 @@ export default {
    ],
    "heading": -152.6,
    "place": "hearth",
-   "doing": null,
-   "target": null,
+   "doing": "stoke_stove",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.77,
+    "weariness": 0.78,
     "company": 1.0,
-    "itch": 0.88,
-    "nerves": 0.1,
-    "thirst": 0.28
+    "itch": 1.0,
+    "nerves": 0.05,
+    "thirst": 0.31
    },
    "feeling": {
-    "mood": -0.49,
-    "energy": -0.61
+    "mood": -0.57,
+    "energy": -0.51
    },
-   "thought": "the ground tells me where to stand before my stomach gets heavy enough to pull me down",
+   "thought": "the hunger needs something sharp, not just holding it still",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     971.67,
-     18.26
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798214736.7,
+  "now": 1798215036.7,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3093,8 +3093,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5785972796867414,
-    "energy": -0.38140114894405525
+    "mood": -0.557229336392986,
+    "energy": -0.5151475086079061
    },
    "interests": {
     "signal post": 0.62
