@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T17:20:35+03:00",
+ "asOf": "2026-12-25T17:25:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T17:20:34+03:00",
+   "iso": "2026-12-25T17:25:34+03:00",
    "hour": 17,
-   "minute": 20,
+   "minute": 25,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -7.1,
+   "sun": -7.7,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -997.66,
+    -1.26
    ],
-   "heading": -48.8,
-   "place": "kitchen",
+   "heading": 127.9,
+   "place": "chair",
    "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.7,
+    "weariness": 0.74,
     "company": 1.0,
-    "itch": 0.96,
+    "itch": 0.91,
     "nerves": 0.0,
-    "thirst": 0.13
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.51,
-    "energy": -0.46
+    "mood": -0.39,
+    "energy": -0.49
    },
-   "thought": "to let my body find the ground before I try again",
+   "thought": "the drum beat feels too loud; I need the quiet again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     5.51,
+     -19.42
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22.0
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798208435.5,
+  "now": 1798208735.6,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5415063274897296,
-    "energy": -0.48285330137431726
+    "mood": -0.5167783700015444,
+    "energy": -0.470506133377205
    },
    "interests": {
     "signal post": 0.62
