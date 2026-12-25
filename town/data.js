@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T14:35:33+03:00",
+ "asOf": "2026-12-25T14:40:33+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T14:35:32+03:00",
+   "iso": "2026-12-25T14:40:32+03:00",
    "hour": 14,
-   "minute": 35,
+   "minute": 40,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 10.2,
+   "sun": 9.8,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    5.0,
-    -22.0
+    9.0,
+    13.0
    ],
-   "heading": 167.2,
-   "place": "drift",
+   "heading": 6.5,
+   "place": "board",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.7,
-    "weariness": 0.64,
-    "company": 1.0,
+    "belly": 0.74,
+    "weariness": 0.65,
+    "company": 0.25,
     "itch": 1.0,
     "nerves": 0.11,
-    "thirst": 0.27
+    "thirst": 0.31
    },
    "feeling": {
-    "mood": -0.51,
-    "energy": -0.69
+    "mood": 0.27,
+    "energy": -0.04
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "to mark where I stood so the hunger stops pulling me into the dark",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -635,12 +635,12 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     5.24,
+     -15.45
     ],
     "said": {
-     "text": "Pip said to you: \"Pip can't stay! He wants to fly away but remembers Gilbert needs his help. Oh wait, he forgot why we are here!\"",
-     "t": 1797441592.8
+     "text": "Pip said to you: \"Yes! I found a shiny rock! Wait, did you see the bird? No wait...\"",
+     "t": 1798198676.9
     }
    },
    "odile": {
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     978.0,
-     14.0
+     981.5,
+     13.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -771,8 +771,8 @@ export default {
    "a marble with a twist of green"
   ],
   "board": {
-   "text": "I am Gilbert. I find my quiet here.",
-   "ts": 1797046079.5968575
+   "text": "I am Gilbert. I feel hungry and found a lantern. Pip was here.",
+   "ts": 1798198806.002863
   },
   "shelves": [
    "a domino",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798198533.8,
+  "now": 1798198833.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -824,15 +824,6 @@ export default {
  "mind": {
   "practice": false,
   "journal": [
-   {
-    "id": "j1184",
-    "ts": "2026-11-21T16:36:21-05:00",
-    "kind": "journal",
-    "wake": 28,
-    "text": "Gilbert stood very still at the workbench and closed his eyes. Rain came down against his feathers, steady as something he knew from before. After waiting in the quiet, a sound made him remember who he is without trying to be anything. He will stand like this until he knows again.",
-    "tag": "",
-    "heat": 0.56
-   },
    {
     "id": "j1188",
     "ts": "2026-11-21T16:39:17-05:00",
@@ -1903,9 +1894,18 @@ export default {
     "text": "The lantern feels heavy in my pocket when Mabel stops watching, and the silence behind my burrow is too loud for Pip to chase away. I danced until my legs told me where to stand, but now my feet feel numb inside this hollow nest I made just to catch voices that aren't coming. The car driving on the road I cannot see makes me want to run, even though I am scared of what happens if no one answers back. My nose still smells the old map and the crack of the branch, but it feels cold without the sound of rain on glass to guide my next step.",
     "tag": "bed",
     "heat": 0.4
+   },
+   {
+    "id": "j8221",
+    "ts": "2026-12-25T14:39:55+03:00",
+    "kind": "journal",
+    "wake": 63,
+    "text": "I am Gilbert. I feel hungry and found a lantern. Pip was here.",
+    "tag": "",
+    "heat": 0.33
    }
   ],
-  "journalCount": 194,
+  "journalCount": 195,
   "memory": {
    "sleeps": 34,
    "next_id": 67,
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.3577910353217615,
-    "energy": -0.7697891423118063
+    "mood": -0.08599657620408568,
+    "energy": 0.1425267820643571
    },
    "interests": {
     "signal post": 0.62
