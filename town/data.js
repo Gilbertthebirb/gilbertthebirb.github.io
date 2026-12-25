@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T21:05:38+03:00",
+ "asOf": "2026-12-25T21:10:38+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T21:05:38+03:00",
+   "iso": "2026-12-25T21:10:38+03:00",
    "hour": 21,
-   "minute": 5,
+   "minute": 10,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -40.3,
+   "sun": -41.0,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,31 +18,31 @@ export default {
   "weather": "wind",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -81.6,
-   "place": "hearth",
+   "heading": 27.4,
+   "place": "kitchen",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.5,
-    "weariness": 0.63,
-    "company": 0.24,
-    "itch": 0.97,
+    "belly": 0.54,
+    "weariness": 0.66,
+    "company": 0.07,
+    "itch": 0.92,
     "nerves": 0.1,
-    "thirst": 0.58
+    "thirst": 0.02
    },
    "feeling": {
-    "mood": 0.31,
-    "energy": -0.37
+    "mood": 0.6,
+    "energy": -0.13
    },
-   "thought": "the drum has a crack like a branch; it is heavy in my beak now and the hunger feels less sharp when I hold it tight.",
+   "thought": "it feels like a song waiting for my beak",
    "said": null,
    "wants_sleep": false,
    "carrying": [
-    "a hand drum"
+    "a backpack"
    ],
    "area": "home"
   },
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     14.0,
-     24.0
+     11.83,
+     12.91
     ],
     "said": {
      "text": "Pip said to you: \"I am not still at all! Look, did you see a shiny rock? Oh wait, that was silly.\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -701,11 +701,11 @@ export default {
     "state": "placed"
    },
    {
-    "id": "o21-4555",
-    "name": "a backpack",
+    "id": "o19-4553",
+    "name": "a hand drum",
     "pos": [
-     -1000.2801784564911,
-     1.169407437936048
+     -1003.8701635332675,
+     4.23745557634566
     ],
     "state": "placed"
    }
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798221938.4,
+  "now": 1798222238.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3093,8 +3093,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.3320828407696738,
-    "energy": -0.22557764332247177
+    "mood": 0.6246942715085808,
+    "energy": -0.10923948826180974
    },
    "interests": {
     "signal post": 0.62
