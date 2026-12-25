@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T10:55:31+03:00",
+ "asOf": "2026-12-25T11:00:31+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T10:55:30+03:00",
-   "hour": 10,
-   "minute": 55,
+   "iso": "2026-12-25T11:00:30+03:00",
+   "hour": 11,
+   "minute": 0,
    "phase": "day",
    "words": "morning",
-   "sun": 10.9,
+   "sun": 11.2,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": -39.7,
-   "place": "kitchen",
+   "heading": 131.2,
+   "place": "table",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.08,
+    "weariness": 0.12,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.95,
     "nerves": 0.05,
-    "thirst": 0.06
+    "thirst": 0.09
    },
    "feeling": {
-    "mood": -0.5,
-    "energy": -0.3
+    "mood": -0.44,
+    "energy": -0.02
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "something needs eating before i can stand still",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14,
-     24
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     988.4,
-     26.7
+     996.0,
+     29.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1016.0,
-     22
+     980.0,
+     -20.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -704,6 +704,15 @@ export default {
     "pos": [
      2.6995875223278003,
      38.97488983464977
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1003.0704084921347,
+     3.8583048412487413
     ],
     "state": "placed"
    }
@@ -785,8 +794,7 @@ export default {
    "a map of where you have not been",
    "a scrap of sailcloth",
    "a cork",
-   "a marble with a twist of green",
-   "a backpack"
+   "a marble with a twist of green"
   ],
   "chest": [],
   "kitchen": {
@@ -807,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798185331.3,
+  "now": 1798185631.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3092,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4852291556534606,
-    "energy": -0.31279480486553096
+    "mood": -0.43411171288782546,
+    "energy": -0.006095023898150975
    },
    "interests": {
     "signal post": 0.62
@@ -3106,7 +3114,7 @@ export default {
    "lastResult": "",
    "wake": 63,
    "awakeSince": "",
-   "lastDream": "Pip forgot why he followed, leaving a silence too big for an old Tuck eggshell to fit inside."
+   "lastDream": "Mabel's steady voice became a lantern while Pip ran away in sudden quiet. The twin questions waited for an answer the ground could never give."
   }
  }
 };
