@@ -1,12 +1,12 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T13:05:32+03:00",
+ "asOf": "2026-12-25T13:10:33+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T13:05:32+03:00",
+   "iso": "2026-12-25T13:10:32+03:00",
    "hour": 13,
-   "minute": 5,
+   "minute": 10,
    "phase": "day",
    "words": "the middle of the day",
    "sun": 14.0,
@@ -18,27 +18,27 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -999.28,
-    0.0
+    -1004.14,
+    0.72
    ],
-   "heading": 22.9,
-   "place": "table",
+   "heading": -152.6,
+   "place": "hearth",
    "doing": null,
    "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.32,
+    "weariness": 0.33,
     "company": 1.0,
-    "itch": 0.9,
+    "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.29
+    "thirst": 0.32
    },
    "feeling": {
-    "mood": -0.49,
-    "energy": -0.45
+    "mood": -0.29,
+    "energy": -0.38
    },
-   "thought": "the ground is too still here; I need the rhythm of my feet before I can feel hungry again",
+   "thought": "I need to feel my hunger so I can go look for food.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -704,6 +704,15 @@ export default {
     "pos": [
      2.6995875223278003,
      38.97488983464977
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1003.4194776867978,
+     1.7789854405990768
     ],
     "state": "placed"
    }
@@ -785,8 +794,7 @@ export default {
    "a map of where you have not been",
    "a scrap of sailcloth",
    "a cork",
-   "a marble with a twist of green",
-   "a backpack"
+   "a marble with a twist of green"
   ],
   "chest": [],
   "kitchen": {
@@ -807,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798193132.9,
+  "now": 1798193433.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3092,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.43941967547556954,
-    "energy": -0.3489332177435225
+    "mood": -0.2936991347863087,
+    "energy": -0.38197917878492815
    },
    "interests": {
     "signal post": 0.62
