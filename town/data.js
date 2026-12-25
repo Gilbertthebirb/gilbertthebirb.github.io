@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T19:20:36+03:00",
+ "asOf": "2026-12-25T19:25:36+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T19:20:36+03:00",
+   "iso": "2026-12-25T19:25:36+03:00",
    "hour": 19,
-   "minute": 20,
+   "minute": 25,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -24.3,
+   "sun": -25.1,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,13 +18,13 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -1000.99,
-    -4.05
+    -1001.3,
+    -2.98
    ],
-   "heading": -57.5,
-   "place": "chest",
-   "doing": null,
-   "target": null,
+   "heading": -37.5,
+   "place": null,
+   "doing": "walk_to",
+   "target": "hearth",
    "asleep": false,
    "needs": {
     "belly": 1.0,
@@ -32,16 +32,18 @@ export default {
     "company": 1.0,
     "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.38
+    "thirst": 0.41
    },
    "feeling": {
-    "mood": -0.61,
-    "energy": -0.61
+    "mood": -0.69,
+    "energy": -0.47
    },
-   "thought": "the hunger needs a shape to hold it, and Mabel's voice waits in the dark if I am not alone",
+   "thought": "the fire burns when no one watches",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a backpack"
+   ],
    "area": "home"
   },
   "places": {
@@ -613,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     16.0,
-     -9.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -704,15 +706,6 @@ export default {
     "pos": [
      -24.38593990677605,
      9.113470950383496
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     -1005.1799990691555,
-     1.5718385954479115
     ],
     "state": "placed"
    }
@@ -815,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798215636.9,
+  "now": 1798215936.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3093,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5136636183056092,
-    "energy": -0.459945528398511
+    "mood": -0.6212193693454643,
+    "energy": -0.570573253331364
    },
    "interests": {
     "signal post": 0.62
