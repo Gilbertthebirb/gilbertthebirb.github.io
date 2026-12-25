@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T17:55:35+03:00",
+ "asOf": "2026-12-25T18:00:35+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T17:55:34+03:00",
-   "hour": 17,
-   "minute": 55,
+   "iso": "2026-12-25T18:00:34+03:00",
+   "hour": 18,
+   "minute": 0,
    "phase": "night",
    "words": "evening, and dark",
-   "sun": -11.9,
+   "sun": -12.6,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1000.0,
-    4.68
+    -1004.14,
+    0.72
    ],
-   "heading": 62.0,
-   "place": "round_door",
-   "doing": "hold_hunger",
+   "heading": -152.6,
+   "place": "hearth",
+   "doing": "sit",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.8,
+    "weariness": 0.83,
     "company": 1.0,
-    "itch": 1.0,
+    "itch": 0.98,
     "nerves": 0.0,
-    "thirst": 0.1
+    "thirst": 0.13
    },
    "feeling": {
-    "mood": -0.47,
-    "energy": -0.57
+    "mood": -0.56,
+    "energy": -0.47
    },
-   "thought": "The hunger is too heavy to run from; I will let it sit in my beak like the marble until Mabel's voice brings it an edge.",
+   "thought": "the ground needs to tell me where my feet should rest first",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     984.9,
+     -11.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -711,8 +711,8 @@ export default {
     "id": "o21-4555",
     "name": "a backpack",
     "pos": [
-     -998.7301395882885,
-     1.1778936594292806
+     -1004.971034152101,
+     1.3456691305282455
     ],
     "state": "placed"
    }
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798210535.8,
+  "now": 1798210835.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5240899412922474,
-    "energy": -0.38616315581402977
+    "mood": -0.33676233196142485,
+    "energy": -0.42037402834271914
    },
    "interests": {
     "signal post": 0.62
