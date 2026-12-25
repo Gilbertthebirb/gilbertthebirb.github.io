@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T14:50:33+03:00",
+ "asOf": "2026-12-25T14:55:33+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T14:50:32+03:00",
+   "iso": "2026-12-25T14:55:32+03:00",
    "hour": 14,
-   "minute": 50,
+   "minute": 55,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 9.1,
+   "sun": 8.7,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "cloud",
+  "weather": "drizzle",
   "bird": {
    "pos": [
-    0.0,
-    0.0
+    -24.0,
+    8.0
    ],
-   "heading": -175.5,
-   "place": "burrow",
-   "doing": "dance",
-   "target": "",
+   "heading": -71.6,
+   "place": "creek",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
-    "belly": 0.53,
-    "weariness": 0.69,
-    "company": 0.2,
+    "belly": 0.27,
+    "weariness": 0.72,
+    "company": 0.02,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.37
+    "nerves": 0.15,
+    "thirst": 0.41
    },
    "feeling": {
-    "mood": 0.31,
-    "energy": -0.23
+    "mood": 0.4,
+    "energy": -0.32
    },
-   "thought": "the ground is speaking; i need to find where my feet belong before i am hungry again",
+   "thought": "Pip's voice is still close, and I feel less alone now that he stirred up the grubs.",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798199433.8,
+  "now": 1798199733.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.31907924795588793,
-    "energy": -0.2003009409323806
+    "mood": 0.36647832931654145,
+    "energy": -0.35791072583667277
    },
    "interests": {
     "signal post": 0.62
