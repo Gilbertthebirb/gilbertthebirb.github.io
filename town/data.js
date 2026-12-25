@@ -1,49 +1,47 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T15:25:34+03:00",
+ "asOf": "2026-12-25T15:30:34+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T15:25:34+03:00",
+   "iso": "2026-12-25T15:30:34+03:00",
    "hour": 15,
-   "minute": 25,
-   "phase": "day",
-   "words": "afternoon",
-   "sun": 6.1,
+   "minute": 30,
+   "phase": "dusk",
+   "words": "dusk",
+   "sun": 5.7,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "drizzle",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -2.24,
-    0.75
+    -24.0,
+    8.0
    ],
    "heading": -71.6,
-   "place": null,
-   "doing": "walk_to",
-   "target": "creek",
+   "place": "creek",
+   "doing": "hide",
+   "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.22,
-    "weariness": 0.81,
-    "company": 0.31,
+    "belly": 0.26,
+    "weariness": 0.82,
+    "company": 0.39,
     "itch": 1.0,
-    "nerves": 0.01,
-    "thirst": 0.15
+    "nerves": 0.05,
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": 0.19,
-    "energy": -0.56
+    "mood": 0.11,
+    "energy": -0.45
    },
-   "thought": "I need to beat the drum until the silence comes back to me.",
+   "thought": "I need to listen without the rain making it too loud",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a hand drum"
-   ],
+   "carrying": [],
    "area": "town"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     16.0,
+     -9.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1006.7,
-     20.36
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1010.0,
-     27.0
+     975.98,
+     29.64
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -697,6 +695,15 @@ export default {
     "pos": [
      -21.177625234832888,
      48.02291636322456
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o19-4553",
+    "name": "a hand drum",
+    "pos": [
+     -24.38593990677605,
+     9.113470950383496
     ],
     "state": "placed"
    },
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798201534.3,
+  "now": 1798201834.4,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3093,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.005563163096611257,
-    "energy": -0.6085368266445541
+    "mood": 0.10509492943850525,
+    "energy": -0.43837670316254657
    },
    "interests": {
     "signal post": 0.62
