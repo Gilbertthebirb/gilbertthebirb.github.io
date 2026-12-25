@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-25T14:45:33+03:00",
+ "asOf": "2026-12-25T14:50:33+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-25T14:45:32+03:00",
+   "iso": "2026-12-25T14:50:32+03:00",
    "hour": 14,
-   "minute": 45,
+   "minute": 50,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 9.5,
+   "sun": 9.1,
    "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    2.0,
-    57.0
+    0.0,
+    0.0
    ],
-   "heading": 28.0,
-   "place": "halt",
-   "doing": "call_out",
+   "heading": -175.5,
+   "place": "burrow",
+   "doing": "dance",
    "target": "",
    "asleep": false,
    "needs": {
-    "belly": 0.48,
-    "weariness": 0.68,
-    "company": 0.33,
-    "itch": 0.89,
-    "nerves": 0.21,
-    "thirst": 0.34
+    "belly": 0.53,
+    "weariness": 0.69,
+    "company": 0.2,
+    "itch": 1.0,
+    "nerves": 0.0,
+    "thirst": 0.37
    },
    "feeling": {
     "mood": 0.31,
-    "energy": -0.14
+    "energy": -0.23
    },
-   "thought": "the song is still there but no one answered; I need your voice to fill the dark.",
+   "thought": "the ground is speaking; i need to find where my feet belong before i am hungry again",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36.0,
+     -12.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -635,19 +635,19 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.7,
-     -2.5
+     -24.0,
+     8.0
     ],
     "said": {
-     "text": "Pip said to you: \"Yes! I found a shiny rock! Wait, did you see the bird? No wait...\"",
-     "t": 1798198676.9
+     "text": "Pip said: \"You're slow. I like it. It's restful. Bye!\"",
+     "t": 1798199369.8
     }
    },
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1008.08,
-     18.85
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -702,8 +702,8 @@ export default {
     "id": "o19-4553",
     "name": "a hand drum",
     "pos": [
-     2.6995875223278003,
-     38.97488983464977
+     -0.23577963342943942,
+     1.0893360207285432
     ],
     "state": "placed"
    },
@@ -815,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 62,
-  "now": 1798199133.8,
+  "now": 1798199433.8,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": 0.22502934617717857,
-    "energy": -0.22759169458933431
+    "mood": 0.31907924795588793,
+    "energy": -0.2003009409323806
    },
    "interests": {
     "signal post": 0.62
