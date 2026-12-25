@@ -1,44 +1,44 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-16T22:47:53+03:00",
- "live": false,
+ "asOf": "2026-12-25T10:55:31+03:00",
+ "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-16T22:48:09+03:00",
-   "hour": 22,
-   "minute": 48,
-   "phase": "night",
-   "words": "evening, and dark",
-   "sun": -54.0,
-   "date": "2026-12-16",
+   "iso": "2026-12-25T10:55:30+03:00",
+   "hour": 10,
+   "minute": 55,
+   "phase": "day",
+   "words": "morning",
+   "sun": 10.9,
+   "date": "2026-12-25",
    "shift_s": 7200,
    "offset_min": 180,
    "zone": "laptop"
   },
-  "weather": "wind",
+  "weather": "rain",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -1002.88,
+    3.15
    ],
-   "heading": 150.3,
-   "place": "bed",
+   "heading": -39.7,
+   "place": "kitchen",
    "doing": null,
    "target": null,
-   "asleep": true,
+   "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.66,
-    "company": 0.97,
+    "weariness": 0.08,
+    "company": 1.0,
     "itch": 1.0,
-    "nerves": 0.1,
-    "thirst": 0.02
+    "nerves": 0.05,
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.49,
-    "energy": -0.31
+    "mood": -0.5,
+    "energy": -0.3
    },
-   "thought": "",
+   "thought": "carrying on with what I came here for",
    "said": null,
    "wants_sleep": false,
    "carrying": [],
@@ -613,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     5.0,
-     -22.0
+     36,
+     -12
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -624,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     14,
+     24
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -635,8 +635,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     5.0,
-     -22.0
+     14,
+     24
     ],
     "said": {
      "text": "Pip said to you: \"Pip can't stay! He wants to fly away but remembers Gilbert needs his help. Oh wait, he forgot why we are here!\"",
@@ -646,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1014.0,
-     -6.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -657,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     996.0,
-     29.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -668,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     978.0,
-     14.0
+     1016.0,
+     22
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -679,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     987.88,
-     18.02
+     1010.0,
+     27
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -704,15 +704,6 @@ export default {
     "pos": [
      2.6995875223278003,
      38.97488983464977
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o21-4555",
-    "name": "a backpack",
-    "pos": [
-     0.5653925069943073,
-     1.3715410669040784
     ],
     "state": "placed"
    }
@@ -794,7 +785,8 @@ export default {
    "a map of where you have not been",
    "a scrap of sailcloth",
    "a cork",
-   "a marble with a twist of green"
+   "a marble with a twist of green",
+   "a backpack"
   ],
   "chest": [],
   "kitchen": {
@@ -812,10 +804,10 @@ export default {
   ],
   "letters_waiting": 0,
   "quiet": false,
-  "sleep_call": true,
+  "sleep_call": false,
   "bench": false,
-  "session": 61,
-  "now": 1797450489.0,
+  "session": 62,
+  "now": 1798185331.3,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3112,7 +3104,7 @@ export default {
    ],
    "about": "I am a small kiwi named Gilbert who has just arrived in the world. I am quiet and unsure of my place, but I find stability only when others speak or when I dance until my legs tell me where to stand.",
    "lastResult": "",
-   "wake": 62,
+   "wake": 63,
    "awakeSince": "",
    "lastDream": "Pip forgot why he followed, leaving a silence too big for an old Tuck eggshell to fit inside."
   }
