@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T08:47:44+03:00",
+ "asOf": "2026-12-26T08:52:44+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T08:47:44+03:00",
+   "iso": "2026-12-26T08:52:44+03:00",
    "hour": 8,
-   "minute": 47,
+   "minute": 52,
    "phase": "dawn",
    "words": "first light",
-   "sun": -1.0,
+   "sun": -0.5,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,32 +18,30 @@ export default {
   "weather": "rain",
   "bird": {
    "pos": [
-    -997.12,
-    -3.78
+    -999.28,
+    0.0
    ],
-   "heading": 150.3,
-   "place": "bed",
-   "doing": "hold_hunger",
+   "heading": 131.2,
+   "place": "table",
+   "doing": "dance",
    "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.32,
-    "company": 0.03,
-    "itch": 0.9,
+    "company": 0.11,
+    "itch": 1.0,
     "nerves": 0.05,
-    "thirst": 0.08
+    "thirst": 0.12
    },
    "feeling": {
-    "mood": 0.02,
-    "energy": -0.01
+    "mood": -0.15,
+    "energy": -0.2
    },
-   "thought": "the hunger feels like a branch waiting to be struck",
+   "thought": "the hunger has an edge now, so I move until my feet tell me where to stand",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a hand drum"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -615,8 +613,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     36.0,
-     -12.0
+     9.0,
+     13.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +624,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     14.0,
-     24.0
+     28.0,
+     26.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -648,8 +646,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +657,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1028.0,
-     -10.0
+     1022.0,
+     8.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -697,6 +695,15 @@ export default {
     "pos": [
      -21.177625234832888,
      48.02291636322456
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o19-4553",
+    "name": "a hand drum",
+    "pos": [
+     -1001.828262513707,
+     4.2021478095585625
     ],
     "state": "placed"
    },
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798264064.4,
+  "now": 1798264364.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3107,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.20285608789897805,
-    "energy": -0.15309190257908975
+    "mood": -0.09485516866256602,
+    "energy": -0.21087828783086107
    },
    "interests": {
     "signal post": 0.5
