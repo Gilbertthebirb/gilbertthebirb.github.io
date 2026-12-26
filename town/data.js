@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T10:37:46+03:00",
+ "asOf": "2026-12-26T10:42:46+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T10:37:46+03:00",
+   "iso": "2026-12-26T10:42:46+03:00",
    "hour": 10,
-   "minute": 37,
+   "minute": 42,
    "phase": "day",
    "words": "morning",
-   "sun": 9.7,
+   "sun": 10.0,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -21,28 +21,28 @@ export default {
     -1002.88,
     3.15
    ],
-   "heading": 27.4,
+   "heading": -118.0,
    "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "doing": "dance",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.75,
-    "company": 0.47,
-    "itch": 0.94,
+    "company": 0.56,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.16
+    "thirst": 0.19
    },
    "feeling": {
-    "mood": -0.09,
-    "energy": -0.76
+    "mood": -0.27,
+    "energy": -0.72
    },
-   "thought": "my beak feels empty and my hunger needs something heavy to hold",
+   "thought": "the drum is heavy and I am heavy; I need to shake off the low ground before I can find where it fits.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
-    "a hand drum"
+    "a backpack"
    ],
    "area": "home"
   },
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24.0,
-     8.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Pip said to you: \"I am not still at all! Look, did you see a shiny rock? Oh wait, that was silly.\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1000.0,
-     0.0
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     1028.0,
+     -10.0
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -701,11 +701,11 @@ export default {
     "state": "placed"
    },
    {
-    "id": "o21-4555",
-    "name": "a backpack",
+    "id": "o19-4553",
+    "name": "a hand drum",
     "pos": [
-     -1004.9116866333206,
-     1.5924751376375093
+     -1000.8663528684117,
+     5.832843566830764
     ],
     "state": "placed"
    }
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798270666.0,
+  "now": 1798270966.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.0637533127208085,
-    "energy": -0.7559235935600614
+    "mood": -0.26845362210056717,
+    "energy": -0.71961368290588
    },
    "interests": {
     "signal post": 0.5
