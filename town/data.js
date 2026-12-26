@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T11:12:46+03:00",
+ "asOf": "2026-12-26T11:17:46+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T11:12:46+03:00",
+   "iso": "2026-12-26T11:17:46+03:00",
    "hour": 11,
-   "minute": 12,
+   "minute": 17,
    "phase": "day",
    "words": "morning",
-   "sun": 11.9,
+   "sun": 12.2,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,32 +18,30 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1000.67,
+    0.49
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": null,
-   "target": null,
+   "heading": 140.3,
+   "place": null,
+   "doing": "walk_to",
+   "target": "bed",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.84,
-    "company": 0.76,
+    "weariness": 0.85,
+    "company": 0.84,
     "itch": 1.0,
-    "nerves": 0.0,
-    "thirst": 0.39
+    "nerves": 0.01,
+    "thirst": 0.42
    },
    "feeling": {
-    "mood": -0.56,
-    "energy": -0.58
+    "mood": -0.47,
+    "energy": -0.88
    },
-   "thought": "I need to hear the ground first. The drum makes my head heavy.",
+   "thought": "",
    "said": null,
    "wants_sleep": false,
-   "carrying": [
-    "a backpack"
-   ],
+   "carrying": [],
    "area": "home"
   },
   "places": {
@@ -670,8 +668,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     982.5,
-     0.75
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +679,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     985.2,
-     18.28
+     1010.0,
+     27.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -706,6 +704,15 @@ export default {
     "pos": [
      -1003.3023780383111,
      2.0643079089025322
+    ],
+    "state": "placed"
+   },
+   {
+    "id": "o21-4555",
+    "name": "a backpack",
+    "pos": [
+     -1004.3760484462124,
+     1.4476830942082408
     ],
     "state": "placed"
    }
@@ -808,7 +815,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798272766.5,
+  "now": 1798273066.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3107,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.5610386333510656,
-    "energy": -0.5758516550744187
+    "mood": -0.46117592870475455,
+    "energy": -0.8859280739715314
    },
    "interests": {
     "signal post": 0.5
