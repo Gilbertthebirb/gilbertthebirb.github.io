@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T10:32:46+03:00",
+ "asOf": "2026-12-26T10:37:46+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T10:32:44+03:00",
+   "iso": "2026-12-26T10:37:46+03:00",
    "hour": 10,
-   "minute": 32,
+   "minute": 37,
    "phase": "day",
    "words": "morning",
-   "sun": 9.3,
+   "sun": 9.7,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -23,25 +23,27 @@ export default {
    ],
    "heading": 27.4,
    "place": "kitchen",
-   "doing": "hold_hunger",
-   "target": "",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.71,
-    "company": 0.39,
-    "itch": 0.96,
+    "weariness": 0.75,
+    "company": 0.47,
+    "itch": 0.94,
     "nerves": 0.0,
-    "thirst": 0.12
+    "thirst": 0.16
    },
    "feeling": {
-    "mood": -0.23,
-    "energy": -0.62
+    "mood": -0.09,
+    "energy": -0.76
    },
-   "thought": "my tummy is too heavy for now, I need to find my quiet first.",
+   "thought": "my beak feels empty and my hunger needs something heavy to hold",
    "said": null,
    "wants_sleep": false,
-   "carrying": [],
+   "carrying": [
+    "a hand drum"
+   ],
    "area": "home"
   },
   "places": {
@@ -635,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -0.74,
-     11.52
+     -24.0,
+     8.0
     ],
     "said": {
      "text": "Pip said to you: \"I am not still at all! Look, did you see a shiny rock? Oh wait, that was silly.\"",
@@ -646,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10.0
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -679,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     952.0,
-     31.5
+     978.0,
+     14.0
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -695,15 +697,6 @@ export default {
     "pos": [
      -21.177625234832888,
      48.02291636322456
-    ],
-    "state": "placed"
-   },
-   {
-    "id": "o19-4553",
-    "name": "a hand drum",
-    "pos": [
-     -1003.2095341532174,
-     1.8172096203425845
     ],
     "state": "placed"
    },
@@ -815,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798270366.0,
+  "now": 1798270666.0,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3107,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.03291872803480411,
-    "energy": -0.5573469309971798
+    "mood": -0.0637533127208085,
+    "energy": -0.7559235935600614
    },
    "interests": {
     "signal post": 0.5
