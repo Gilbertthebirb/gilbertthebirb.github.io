@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T07:47:43+03:00",
+ "asOf": "2026-12-26T07:52:43+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T07:47:42+03:00",
+   "iso": "2026-12-26T07:52:42+03:00",
    "hour": 7,
-   "minute": 47,
+   "minute": 52,
    "phase": "night",
    "words": "the last of the night",
-   "sun": -8.7,
+   "sun": -8.0,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,27 +18,27 @@ export default {
   "weather": "drizzle",
   "bird": {
    "pos": [
-    -1002.88,
-    3.15
+    -999.28,
+    0.0
    ],
-   "heading": -39.7,
-   "place": "kitchen",
-   "doing": null,
-   "target": null,
+   "heading": 131.2,
+   "place": "table",
+   "doing": "sit",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.08,
-    "company": 0.27,
-    "itch": 1.0,
+    "weariness": 0.12,
+    "company": 0.11,
+    "itch": 0.96,
     "nerves": 0.0,
-    "thirst": 0.02
+    "thirst": 0.06
    },
    "feeling": {
-    "mood": -0.16,
-    "energy": -0.49
+    "mood": -0.02,
+    "energy": 0.06
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "The drum beats its own rhythm, and hunger is a heavy thing to hold until I find what it wants.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9,
-     13
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28,
-     26
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     -24,
-     8
+     -12.0,
+     20.0
     ],
     "said": {
      "text": "Pip said to you: \"I am not still at all! Look, did you see a shiny rock? Oh wait, that was silly.\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     1006.0,
-     10
+     982.5,
+     0.75
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     984.9,
-     -11
+     1014.0,
+     -6.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -681,8 +681,8 @@ export default {
    "kettle": {
     "name": "Sister Kettle",
     "pos": [
-     1006.0,
-     10
+     952.0,
+     31.5
     ],
     "said": {
      "text": "Sister Kettle said to you: \"The kiwi laughed softly in the garden this morning. Sister Kettle did not repeat it again.\"",
@@ -704,8 +704,8 @@ export default {
     "id": "o19-4553",
     "name": "a hand drum",
     "pos": [
-     -1001.7484769867227,
-     4.250894255199224
+     -1003.564314811592,
+     4.45676786774821
     ],
     "state": "placed"
    }
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798260463.8,
+  "now": 1798260763.9,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.14684225284246472,
-    "energy": -0.5223778712035315
+    "mood": 0.03763740548844774,
+    "energy": 0.10950477414568541
    },
    "interests": {
     "signal post": 0.5
@@ -3114,7 +3114,7 @@ export default {
    "lastResult": "",
    "wake": 64,
    "awakeSince": "",
-   "lastDream": "Mabel's steady voice became a lantern while Pip ran away in sudden quiet. The twin questions waited for an answer the ground could never give."
+   "lastDream": "A small thing ran through leaves leaving rings on water. My nose knows when we leave traces for others to follow even if they don't know why."
   }
  }
 };
