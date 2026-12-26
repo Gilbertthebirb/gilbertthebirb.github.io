@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T12:17:47+03:00",
+ "asOf": "2026-12-26T12:22:47+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T12:17:46+03:00",
+   "iso": "2026-12-26T12:22:46+03:00",
    "hour": 12,
-   "minute": 17,
+   "minute": 22,
    "phase": "day",
    "words": "the middle of the day",
-   "sun": 14.1,
+   "sun": 14.2,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -18,31 +18,31 @@ export default {
   "weather": "cloud",
   "bird": {
    "pos": [
-    -1004.14,
-    0.72
+    -1002.88,
+    3.15
    ],
-   "heading": -152.6,
-   "place": "hearth",
-   "doing": "put_down",
-   "target": "o19-4553",
+   "heading": 27.4,
+   "place": "kitchen",
+   "doing": null,
+   "target": null,
    "asleep": false,
    "needs": {
     "belly": 1.0,
-    "weariness": 0.74,
-    "company": 0.9,
+    "weariness": 0.77,
+    "company": 0.98,
     "itch": 0.95,
     "nerves": 0.0,
-    "thirst": 0.35
+    "thirst": 0.0
    },
    "feeling": {
-    "mood": -0.37,
-    "energy": -0.7
+    "mood": -0.44,
+    "energy": -0.71
    },
-   "thought": "I can't hold the hunger if I have no hands to beat against. The drum is heavy, but it fits my beak better than the backpack.",
+   "thought": "the hunger is too heavy and needs water first before I can hold it in my beak again",
    "said": null,
    "wants_sleep": false,
    "carrying": [
-    "a hand drum"
+    "a backpack"
    ],
    "area": "home"
   },
@@ -637,8 +637,8 @@ export default {
    "pip": {
     "name": "Pip",
     "pos": [
-     8.09,
-     8.72
+     5.7,
+     -2.5
     ],
     "said": {
      "text": "Pip said to you: \"I am not still at all! Look, did you see a shiny rock? Oh wait, that was silly.\"",
@@ -648,8 +648,8 @@ export default {
    "odile": {
     "name": "Odile",
     "pos": [
-     982.5,
-     0.75
+     1006.0,
+     10.0
     ],
     "said": {
      "text": "Odile said to you: \"Crunchy water suits the market, but quiet water keeps the kiwis calm.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1005.33,
-     17.63
+     1000.27,
+     23.8
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     1014.0,
-     -6.0
+     993.8,
+     -5.5
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -701,11 +701,11 @@ export default {
     "state": "placed"
    },
    {
-    "id": "o21-4555",
-    "name": "a backpack",
+    "id": "o19-4553",
+    "name": "a hand drum",
     "pos": [
-     -1004.7441401042357,
-     1.6840692307319038
+     -1003.6855370166827,
+     2.0014642307591144
     ],
     "state": "placed"
    }
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798276667.1,
+  "now": 1798276967.1,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.4197335966995891,
-    "energy": -0.7948478422687477
+    "mood": -0.3962649515829053,
+    "energy": -0.7154653251428884
    },
    "interests": {
     "signal post": 0.5
