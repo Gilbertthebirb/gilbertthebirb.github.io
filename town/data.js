@@ -1,15 +1,15 @@
 // Written when he went to sleep. A picture of the town, not a live feed.
 export default {
- "asOf": "2026-12-26T09:52:45+03:00",
+ "asOf": "2026-12-26T09:57:45+03:00",
  "live": true,
  "view": {
   "sky": {
-   "iso": "2026-12-26T09:52:44+03:00",
+   "iso": "2026-12-26T09:57:44+03:00",
    "hour": 9,
-   "minute": 52,
-   "phase": "dawn",
-   "words": "first light",
-   "sun": 5.9,
+   "minute": 57,
+   "phase": "day",
+   "words": "morning",
+   "sun": 6.4,
    "date": "2026-12-26",
    "shift_s": 7200,
    "offset_min": 180,
@@ -23,26 +23,26 @@ export default {
    ],
    "heading": -152.6,
    "place": "hearth",
-   "doing": null,
-   "target": null,
+   "doing": "hold_hunger",
+   "target": "",
    "asleep": false,
    "needs": {
     "belly": 1.0,
     "weariness": 0.56,
-    "company": 0.17,
-    "itch": 0.92,
+    "company": 0.11,
+    "itch": 1.0,
     "nerves": 0.0,
-    "thirst": 0.25
+    "thirst": 0.28
    },
    "feeling": {
-    "mood": -0.04,
-    "energy": -0.18
+    "mood": -0.1,
+    "energy": -0.39
    },
-   "thought": "carrying on with what I came here for",
+   "thought": "I am tired and loud, so I hold my hunger until Mabel speaks again.",
    "said": null,
    "wants_sleep": false,
    "carrying": [
-    "a backpack"
+    "a hand drum"
    ],
    "area": "home"
   },
@@ -615,8 +615,8 @@ export default {
    "mabel": {
     "name": "Mabel",
     "pos": [
-     9.0,
-     13.0
+     5.0,
+     -22.0
     ],
     "said": {
      "text": "Mabel said to you: \"Hey! Did you move or did something get in the way? Come inside before you starve!\"",
@@ -626,8 +626,8 @@ export default {
    "tuck": {
     "name": "Old Tuck",
     "pos": [
-     28.0,
-     26.0
+     14.0,
+     24.0
     ],
     "said": {
      "text": "Old Tuck said to you: \"Hunger is a sharp thing. Eat when you can.\"",
@@ -659,8 +659,8 @@ export default {
    "bram": {
     "name": "Bram",
     "pos": [
-     1022.0,
-     8.0
+     988.4,
+     26.7
     ],
     "said": {
      "text": "Bram said: \"You've got the look of someone carrying a thing they don't need.\"",
@@ -670,8 +670,8 @@ export default {
    "twins": {
     "name": "the Twins",
     "pos": [
-     993.8,
-     -5.5
+     1000.0,
+     0.0
     ],
     "said": {
      "text": "the Twins said to you: \"That's a great sound! Do you think it means he is happy or angry? I say angry, but perhaps happy. Let's see if we can guess right now.\"",
@@ -701,11 +701,11 @@ export default {
     "state": "placed"
    },
    {
-    "id": "o19-4553",
-    "name": "a hand drum",
+    "id": "o21-4555",
+    "name": "a backpack",
     "pos": [
-     -1003.1813473707417,
-     3.937487216788379
+     -1004.6004614699892,
+     1.6126005594814132
     ],
     "state": "placed"
    }
@@ -808,7 +808,7 @@ export default {
   "sleep_call": false,
   "bench": false,
   "session": 63,
-  "now": 1798267965.4,
+  "now": 1798268265.5,
   "visitors": {},
   "letters": [],
   "took": [],
@@ -3100,8 +3100,8 @@ export default {
   },
   "now": {
    "feeling": {
-    "mood": -0.044337254403643,
-    "energy": -0.18096910907561717
+    "mood": -0.10314548904889669,
+    "energy": -0.38820333615739727
    },
    "interests": {
     "signal post": 0.5
